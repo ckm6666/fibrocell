@@ -1,0 +1,200 @@
+[
+  {
+    "edge_id": "E01",
+    "source_node": "L_input",
+    "target_node": "M_ACTA2",
+    "direction": "increase",
+    "relationship_type": "treatment_response",
+    "evidence_context": "MRC5_direct_endpoint",
+    "source_ids": "D01",
+    "interpretation_limit": "24 h刺激组均值更高；无显著性检验",
+    "model_status": "observed_not_a_kinetic_edge"
+  },
+  {
+    "edge_id": "E02",
+    "source_node": "L_input",
+    "target_node": "M_COL1A1",
+    "direction": "increase",
+    "relationship_type": "treatment_response",
+    "evidence_context": "MRC5_direct_endpoint",
+    "source_ids": "D01",
+    "interpretation_limit": "24 h刺激组均值更高；不等于胶原沉积",
+    "model_status": "observed_not_a_kinetic_edge"
+  },
+  {
+    "edge_id": "E03",
+    "source_node": "L_input",
+    "target_node": "M_SIRT3",
+    "direction": "lower_mean",
+    "relationship_type": "treatment_response",
+    "evidence_context": "MRC5_direct_endpoint",
+    "source_ids": "D01",
+    "interpretation_limit": "描述性均值较低，非干预机制证明",
+    "model_status": "observe_only"
+  },
+  {
+    "edge_id": "E04",
+    "source_node": "L_input",
+    "target_node": "M_SIRT6",
+    "direction": "context_dependent",
+    "relationship_type": "treatment_response",
+    "evidence_context": "MRC5_direct_endpoint_and_other_context",
+    "source_ids": "D01;D02",
+    "interpretation_limit": "MRC-5均值较低；正常原代细胞均值略高，不固定符号",
+    "model_status": "observe_only"
+  },
+  {
+    "edge_id": "E05",
+    "source_node": "L_input",
+    "target_node": "M_SIRT7",
+    "direction": "lower_mean",
+    "relationship_type": "treatment_response",
+    "evidence_context": "MRC5_direct_endpoint",
+    "source_ids": "D01",
+    "interpretation_limit": "描述性均值较低，不说明具体反馈机制",
+    "model_status": "observe_only"
+  },
+  {
+    "edge_id": "E06",
+    "source_node": "L_input",
+    "target_node": "R_active",
+    "direction": "activation",
+    "relationship_type": "effective_kinetic_assumption",
+    "evidence_context": "other_context_prior",
+    "source_ids": "P01",
+    "interpretation_limit": "常见通路的降阶近似；不是已校准受体占有模型",
+    "model_status": "M1_structure_assumption"
+  },
+  {
+    "edge_id": "E07",
+    "source_node": "R_active",
+    "target_node": "S_active",
+    "direction": "activation",
+    "relationship_type": "effective_kinetic_assumption",
+    "evidence_context": "other_context_prior",
+    "source_ids": "P01",
+    "interpretation_limit": "合并SMAD通路；原研究也是部分粗粒化，不等于直接观测",
+    "model_status": "M1_structure_assumption"
+  },
+  {
+    "edge_id": "E08",
+    "source_node": "S_active",
+    "target_node": "M_ACTA2",
+    "direction": "activation",
+    "relationship_type": "lumped_transcription_assumption",
+    "evidence_context": "hypothesis",
+    "source_ids": "P01",
+    "interpretation_limit": "把多因素转录调控合并为有效驱动，缺少MRC-5干预识别",
+    "model_status": "M1_structure_assumption"
+  },
+  {
+    "edge_id": "E09",
+    "source_node": "S_active",
+    "target_node": "M_COL1A1",
+    "direction": "activation",
+    "relationship_type": "lumped_transcription_assumption",
+    "evidence_context": "hypothesis",
+    "source_ids": "P01",
+    "interpretation_limit": "不声称SMAD是唯一通路或直接结合证据",
+    "model_status": "M1_structure_assumption"
+  },
+  {
+    "edge_id": "E10",
+    "source_node": "P_SIRT3",
+    "target_node": "M_ACTA2",
+    "direction": "inhibitory_effect",
+    "relationship_type": "overexpression_response",
+    "evidence_context": "other_human_lung_cell_IMR90",
+    "source_ids": "P02",
+    "interpretation_limit": "过表达减弱纤维化指标；不是MRC-5的效应系数",
+    "model_status": "disabled_pending_target_data"
+  },
+  {
+    "edge_id": "E11",
+    "source_node": "P_SIRT3",
+    "target_node": "OGG1_mtDNA",
+    "direction": "protective_effect",
+    "relationship_type": "intervention_and_OGG1_depletion",
+    "evidence_context": "other_human_lung_cell_IMR90",
+    "source_ids": "P02",
+    "interpretation_limit": "OGG1、损伤与SIRT3效应有关，具体分量待拆分",
+    "model_status": "disabled_pending_target_data"
+  },
+  {
+    "edge_id": "E12",
+    "source_node": "P_SIRT6",
+    "target_node": "S_active",
+    "direction": "inhibitory_effect",
+    "relationship_type": "reported_pathway_intervention",
+    "evidence_context": "other_human_lung_cell_HFL1",
+    "source_ids": "P03",
+    "interpretation_limit": "摘要支持Smad2/NF-κB，不改写为MRC-5 Smad3直接作用",
+    "model_status": "disabled_pending_target_data"
+  },
+  {
+    "edge_id": "E13",
+    "source_node": "P_SIRT7",
+    "target_node": "SMAD3_total",
+    "direction": "lower_total_expression",
+    "relationship_type": "overexpression_and_knockdown",
+    "evidence_context": "adult_primary_human_lung_fibroblasts",
+    "source_ids": "P04",
+    "interpretation_limit": "调节总Smad3；总蛋白和磷酸化比例不同",
+    "model_status": "disabled_pending_target_data"
+  },
+  {
+    "edge_id": "E14",
+    "source_node": "P_SIRT7",
+    "target_node": "P_COL1",
+    "direction": "inhibitory_effect",
+    "relationship_type": "overexpression_and_knockdown",
+    "evidence_context": "adult_primary_human_lung_fibroblasts",
+    "source_ids": "P04",
+    "interpretation_limit": "胶原、α-SMA效应来自原代背景",
+    "model_status": "disabled_pending_target_data"
+  },
+  {
+    "edge_id": "E15",
+    "source_node": "SMAD3_4_HDAC8",
+    "target_node": "M_SIRT7",
+    "direction": "repression",
+    "relationship_type": "promoter_and_intervention",
+    "evidence_context": "cancer_and_other_cell_prior",
+    "source_ids": "P05",
+    "interpretation_limit": "机制主要由乳腺癌细胞支持，不写成MRC-5已知反馈",
+    "model_status": "disabled_cross_context"
+  },
+  {
+    "edge_id": "E16",
+    "source_node": "M_ACTA2",
+    "target_node": "P_ACTA2",
+    "direction": "translation",
+    "relationship_type": "gene_product_relation",
+    "evidence_context": "structural_definition",
+    "source_ids": "D01",
+    "interpretation_limit": "基因与蛋白对应；不提供翻译/降解率",
+    "model_status": "disabled_no_protein_parameters"
+  },
+  {
+    "edge_id": "E17",
+    "source_node": "M_COL1A1",
+    "target_node": "P_COL1",
+    "direction": "contributes_to_synthesis",
+    "relationship_type": "gene_product_relation",
+    "evidence_context": "structural_definition",
+    "source_ids": "D01",
+    "interpretation_limit": "需要其他链及加工/分泌，不等号映射",
+    "model_status": "disabled_no_protein_parameters"
+  },
+  {
+    "edge_id": "E18",
+    "source_node": "P_COL1",
+    "target_node": "ECM_collagen",
+    "direction": "secretion_and_deposition",
+    "relationship_type": "proposed_process",
+    "evidence_context": "hypothesis",
+    "source_ids": "P01",
+    "interpretation_limit": "成熟、沉积与降解尚未建模",
+    "model_status": "disabled_no_phenotype_data"
+  }
+]

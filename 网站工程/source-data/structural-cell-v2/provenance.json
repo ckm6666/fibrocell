@@ -1,0 +1,52 @@
+{
+  "date": "2026-11-28",
+  "visual_model_version": "2.0",
+  "platform_version": "1.3.0",
+  "source": "original procedural geometry",
+  "reference": {
+    "title": "How to build the virtual cell with artificial intelligence: Priorities and opportunities",
+    "journal": "Cell",
+    "year": 2024,
+    "doi": "10.1016/j.cell.2024.11.015",
+    "url": "https://doi.org/10.1016/j.cell.2024.11.015",
+    "examined_reference": "Figures 1 and 2; Stanford-hosted preprint display-item pages 15 and 16",
+    "preprint_url": "https://cs.stanford.edu/people/jure/pubs/howto-arxiv24.pdf",
+    "use": "Multi-scale structural communication; no paper images copied"
+  },
+  "geometry": {
+    "mesh_objects": 116,
+    "triangles_including_instances_and_hidden_shell": 254140,
+    "instanced_structural_particles": 1644,
+    "all_instance_matrices_finite": true,
+    "geometry_sha256": "974e72b11b3bb8ef0c9c66490d10fca26a32beac6440943bd35a4581e8c91b8b"
+  },
+  "features": [
+    "corrugated sheet ER with ribosomes",
+    "rounded stacked Golgi cisternae with vesicles",
+    "mitochondrial double membrane and corrugated cristae",
+    "nuclear cutaway, pore complexes and chromatin fibers",
+    "smooth asymmetric spindle membrane and longitudinal cytoskeleton",
+    "six structure focus camera targets",
+    "fullscreen and current-view PNG export"
+  ],
+  "verification": {
+    "geometry_and_focus_targets": "passed",
+    "offline_geometry_render": "overall_and_closeup_visually_reviewed",
+    "webgl_visual_and_mobile_QA": "not_completed_preview_relay_unavailable",
+    "computational_model_biological_validation": "not_completed"
+  },
+  "scope": "Conceptual morphology; organelle counts, size, positions, shading and particles are not measured or calibrated biology",
+  "cell3d_sha256": "4a64ae0af72f796e9de1e37a1d1e9c07888769a02c23d561120e02241c24b2d0",
+  "offline_images": [
+    {
+      "file": "fibrocell-refined-overview.png",
+      "sha256": "308a0172d5a1cf3a3ed531d7c081440fbc00d88d26a69f7207c7942c3920e03b",
+      "scope": "Blender structural preview; not browser screenshot"
+    },
+    {
+      "file": "fibrocell-refined-closeup.png",
+      "sha256": "b259baca991e75ce9763a1086539d65605eac2576f8da4fa6c1d58bbf46a7f41",
+      "scope": "Blender structural preview; not browser screenshot"
+    }
+  ]
+}

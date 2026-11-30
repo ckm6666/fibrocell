@@ -1,0 +1,997 @@
+{
+  "publication": {
+    "date": "2026-11-30",
+    "site_version": 15,
+    "platform_version": "2.4.0",
+    "commit_sha": "ab39df2f4ccaf7b87c8059c87e7fe8fa5195e881",
+    "version_id": "appgprj_6b097e30f890819192b0cf593f1ad727~appgver_282f6462b38c819189276b1db5714023",
+    "deployment_id": "appgdep_6b0cf9d2721481919a1bfa89b8f98161",
+    "status": "succeeded",
+    "url": "https://fibrocell-lab-2026.thankfultetra4.chatgpt.site",
+    "audience": "owner_private",
+    "functional_baseline_site_version": 14,
+    "change": "current README and software handoff documentation; scientific results and runtime files unchanged"
+  },
+  "files": [
+    {
+      "path": "网站工程/.gitignore",
+      "bytes": 531,
+      "sha256": "9b64340413d1294fda4f16616395f9243a6dc7ae0480b7a1e2d630048fa66a11"
+    },
+    {
+      "path": "网站工程/.openai/hosting.json",
+      "bytes": 116,
+      "sha256": "d8368d472905015ff7f763820729bda2098886acb87f8ea55175f129dd6f97d1"
+    },
+    {
+      "path": "网站工程/ASSETS.md",
+      "bytes": 3366,
+      "sha256": "042d9db0f8efdfa8375a5171051984d604b109f8a6d4b15f6c37db785a932c63"
+    },
+    {
+      "path": "网站工程/README.md",
+      "bytes": 5182,
+      "sha256": "b79a1791d731df534d2590f42438ddf7070ad010c0e06df454f890ac87e72a4b"
+    },
+    {
+      "path": "网站工程/dist/assets/apoptosis-data.js",
+      "bytes": 103272,
+      "sha256": "d7ae5d4bf1bf26ad70a2d12ce7ed06bd4bd8a9a58ba37749b3aa9610ffd5b832"
+    },
+    {
+      "path": "网站工程/dist/assets/apoptosis-engine.js",
+      "bytes": 1935,
+      "sha256": "56799bc570845cd665bfd05a28c4d77a87aeb92ae07b55b7091e48f771717a25"
+    },
+    {
+      "path": "网站工程/dist/assets/apoptosis-workbench.js",
+      "bytes": 5440,
+      "sha256": "c8f8f75202fca3fb913a3d71bdf3237fd5e44b165f67181f1124f678e61323d5"
+    },
+    {
+      "path": "网站工程/dist/assets/app.js",
+      "bytes": 25969,
+      "sha256": "7554057d8971b4f81680e2a7dbcda100f690a3bc031f521428cde1f924da4d4b"
+    },
+    {
+      "path": "网站工程/dist/assets/asset-runtime.js",
+      "bytes": 1460,
+      "sha256": "0041a73caf56a99850f98dff4a11d1f96d616e801ea198c8bef9eed4bbd81d3d"
+    },
+    {
+      "path": "网站工程/dist/assets/cell3d.js",
+      "bytes": 26593,
+      "sha256": "c03ff6a2de2e5f0b1c5115da3a8b22c5fa23cd0c54f78313e98f5cdde5d8b524"
+    },
+    {
+      "path": "网站工程/dist/assets/core.js",
+      "bytes": 1863,
+      "sha256": "4e55f9e964b769856dae10fd2cec5a99db59f92e7a8233352453328ab346ccd3"
+    },
+    {
+      "path": "网站工程/dist/assets/culture-data.js",
+      "bytes": 12359,
+      "sha256": "45adaa0dd601c660ed60dd9cc31bc439bc9935214ac21471d97e9eb212450c64"
+    },
+    {
+      "path": "网站工程/dist/assets/culture-engine.js",
+      "bytes": 2213,
+      "sha256": "11b068a6c29835c94dfa9c49b851de32e60dd008382153efbf6aefb964566b0e"
+    },
+    {
+      "path": "网站工程/dist/assets/culture-workbench.js",
+      "bytes": 5759,
+      "sha256": "bf4e7c07169a3f9e309a0d03594215d84a20795771aa58b3e9a741e98f564200"
+    },
+    {
+      "path": "网站工程/dist/assets/data.js",
+      "bytes": 29365,
+      "sha256": "6887b3d876e5a8e2b24479f0e311d82dfcfe260f125ecdd1d4049c0ddbbcf299"
+    },
+    {
+      "path": "网站工程/dist/assets/fibroblast-illustration.png",
+      "bytes": 1151087,
+      "sha256": "c43df1887a3da6f681a979c1851889e03e3aa447b6fa30c60fc761a3c16e48dd"
+    },
+    {
+      "path": "网站工程/dist/assets/fibrocell-refined-overview.png",
+      "bytes": 1406117,
+      "sha256": "308a0172d5a1cf3a3ed531d7c081440fbc00d88d26a69f7207c7942c3920e03b"
+    },
+    {
+      "path": "网站工程/dist/assets/five-gene-cross-study.png",
+      "bytes": 80708,
+      "sha256": "3cedaed801a744589f166fe47a74444a63995ecd9c0bc10c4f4c5f21aea65ec2"
+    },
+    {
+      "path": "网站工程/dist/assets/icon.svg",
+      "bytes": 343,
+      "sha256": "a49d02edafc6ba1de38125005ed0c710f6c25fbec06369f725a1266af10c505b"
+    },
+    {
+      "path": "网站工程/dist/assets/identification-data.js",
+      "bytes": 22231,
+      "sha256": "dfbccd7bcf5a46287abb53d1715b02d18ce980612846fbae080452ef75f632f1"
+    },
+    {
+      "path": "网站工程/dist/assets/identification-workbench.js",
+      "bytes": 4449,
+      "sha256": "c1dc93e7ff358cc82a75551a2f2d9d6e65c63d6fc0f3ddc8abe261f4bcfdeec9"
+    },
+    {
+      "path": "网站工程/dist/assets/model-data.js",
+      "bytes": 79192,
+      "sha256": "6a7f732f7dd3a4aa98fa4af032748a617e41a1dbee1e6bf38f61e56eed971a0f"
+    },
+    {
+      "path": "网站工程/dist/assets/model-engine.js",
+      "bytes": 3406,
+      "sha256": "0f17becbb98cad490df53a8a5cc18c4d40e9453f493f0c4d03b65dea2dc44fbc"
+    },
+    {
+      "path": "网站工程/dist/assets/model-review.js",
+      "bytes": 2786,
+      "sha256": "f37534631e98fd0b5b6e8bbc6dca8eefd792ba4bb714c0ecf193b1812ca1aae6"
+    },
+    {
+      "path": "网站工程/dist/assets/model-workbench.js",
+      "bytes": 6989,
+      "sha256": "c8dabbe5cb423b908af8d4ad53eb7c2a40badeb00e7ad20b7897055041a1787d"
+    },
+    {
+      "path": "网站工程/dist/assets/nutrient-data.js",
+      "bytes": 15884,
+      "sha256": "23ff1c2c21172c495df8e57ff7d2322082734915030c368a9a458aac1067eff5"
+    },
+    {
+      "path": "网站工程/dist/assets/nutrient-engine.js",
+      "bytes": 2111,
+      "sha256": "40a27c12b0efcd069ff3a8c40e3b3e1219611db2f97d21c6d87a2099a80229d7"
+    },
+    {
+      "path": "网站工程/dist/assets/nutrient-workbench.js",
+      "bytes": 2948,
+      "sha256": "ab49621d153211c26c648e4622ce3f69267a55005875efe56053143e2f6cbddc"
+    },
+    {
+      "path": "网站工程/dist/assets/response-domain.js",
+      "bytes": 2822,
+      "sha256": "0bdbb80b00c315c5c42db8aaaff9de30918f73cdbf29b28496ec370944862d08"
+    },
+    {
+      "path": "网站工程/dist/assets/review-data.js",
+      "bytes": 15254,
+      "sha256": "75e3c684550b57ee267207ced32d0d05979a3ae7d2f0231ef8a38896b77a1a30"
+    },
+    {
+      "path": "网站工程/dist/assets/rna-data.js",
+      "bytes": 38126,
+      "sha256": "3ae71be18f079c8ded88ebe4ffda8f59a0bb43e8152fbc45d81ec4fdc7ea5342"
+    },
+    {
+      "path": "网站工程/dist/assets/rna-engine.js",
+      "bytes": 1828,
+      "sha256": "6803fff9cbabcd489f0d60aca2a866ae709b6ecb016f0c4e0c3bf6205931be8f"
+    },
+    {
+      "path": "网站工程/dist/assets/rna-workbench.js",
+      "bytes": 4469,
+      "sha256": "fe533567aa132ba5d48eeefbfe57d243504b1b17f18219a3e742958011b3abcf"
+    },
+    {
+      "path": "网站工程/dist/assets/scientific-data.js",
+      "bytes": 12785,
+      "sha256": "46a1441b8902bbbff62ced8d2c3bc3f37ac9b30b8913cf070e214bab2b561e0b"
+    },
+    {
+      "path": "网站工程/dist/assets/scientific-figures.js",
+      "bytes": 13720,
+      "sha256": "539e3612ad5d23cc6ffc97aa01570085cb00316da61d88799914dcc082c132ae"
+    },
+    {
+      "path": "网站工程/dist/assets/styles.css",
+      "bytes": 51159,
+      "sha256": "5528224961732ef04666b6f6f9d50215da73007bb7c27dfbcaa2376146c40d2b"
+    },
+    {
+      "path": "网站工程/dist/assets/vendor/THREE-LICENSE.txt",
+      "bytes": 1081,
+      "sha256": "852e0e8699169bf9f6fdc6bda3e682d078dcbc738b5d33e74df594721bff271d"
+    },
+    {
+      "path": "网站工程/dist/assets/vendor/provenance.json",
+      "bytes": 372,
+      "sha256": "dff21f8d63205782e8ba9fd19e0a799979056c429c3e14fd74d3147eab12ab7b"
+    },
+    {
+      "path": "网站工程/dist/assets/vendor/three-0.160.1.min.js",
+      "bytes": 669884,
+      "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+    },
+    {
+      "path": "网站工程/dist/cell-diagram.svg",
+      "bytes": 1540085,
+      "sha256": "a2e38cf1e4724a8f699f2e69b48687625ca2ee5bc8a8f0b9ae6a11152876de8e"
+    },
+    {
+      "path": "网站工程/dist/downloads/PCA-sample-scores.csv",
+      "bytes": 416,
+      "sha256": "01f9ff7bcb885a660167aac2eae4e7a4e0cbe9c1c1410c26b7f58f4d55b81652"
+    },
+    {
+      "path": "网站工程/dist/downloads/ai-validation.xlsx",
+      "bytes": 24020,
+      "sha256": "59a6753db9add7ab8f41bc0bbd14464f5033d7f1638e093c7fc3f912ac22a2cb"
+    },
+    {
+      "path": "网站工程/dist/downloads/apoptosis-assay-source.zip",
+      "bytes": 95085,
+      "sha256": "ff82dbddae9967d9357c605c649298901e4859fa8ffcf6a507c74a321ac95497"
+    },
+    {
+      "path": "网站工程/dist/downloads/apoptosis-assay.json",
+      "bytes": 150421,
+      "sha256": "13d3a9976e405c3c2b10c94bb76fcc39999ae1abb83c288e15c208070776e5ef"
+    },
+    {
+      "path": "网站工程/dist/downloads/apoptosis-assay.xlsx",
+      "bytes": 31277,
+      "sha256": "3fe03d510d9da36b93e1bdc28cc450d3bf7d15b2b835fc6c9237e375e43581fb"
+    },
+    {
+      "path": "网站工程/dist/downloads/apoptosis-observations.csv",
+      "bytes": 28453,
+      "sha256": "cbfd6465a4c57260be969fce0beba13d995fe113cff616d80509a27fddcfdacb"
+    },
+    {
+      "path": "网站工程/dist/downloads/apoptosis-summary.csv",
+      "bytes": 7230,
+      "sha256": "017e4948908e4ad45c7d033eae13a330d2b89995cb8ab1fa59bdcb7913fea0f1"
+    },
+    {
+      "path": "网站工程/dist/downloads/cell-mechanism-edges.csv",
+      "bytes": 3194,
+      "sha256": "c43c912695caf1e1218a37b82a4a82c608a7d09d66f3f6ef1c44203ebcab7068"
+    },
+    {
+      "path": "网站工程/dist/downloads/cell-model-guide.pdf",
+      "bytes": 158508,
+      "sha256": "78a7ea7b001450f917fd32486449c50d7f923a436b4cdf6d67fd19fa22cb6fc5"
+    },
+    {
+      "path": "网站工程/dist/downloads/cell-model-source.zip",
+      "bytes": 16200010,
+      "sha256": "a2065279f2105cad5e646652a0c3e743caaaa54cd734bf782f46c15af178e8f5"
+    },
+    {
+      "path": "网站工程/dist/downloads/cell-model-spec.json",
+      "bytes": 1314,
+      "sha256": "068996a7a71c07af4c5017a53a375d7169c04296a0be371dce2652764d5d8fe0"
+    },
+    {
+      "path": "网站工程/dist/downloads/cell-model-workbook.xlsx",
+      "bytes": 38595,
+      "sha256": "4779fde41eca711c10c95286401969a4b3a4bf7c465fbd77ad6bf0c910831a0c"
+    },
+    {
+      "path": "网站工程/dist/downloads/cell-state-variables.csv",
+      "bytes": 3222,
+      "sha256": "2604522b7f3278f6619b1379ff461506eefb32732f4e4e6fa7eb100673683df2"
+    },
+    {
+      "path": "网站工程/dist/downloads/cell-structure-v2.zip",
+      "bytes": 2819446,
+      "sha256": "a9f27698366e04c6709370592588138683c133f7abfb3100c48cfc11a2846325"
+    },
+    {
+      "path": "网站工程/dist/downloads/culture-growth-source.zip",
+      "bytes": 72534,
+      "sha256": "0419a9fa63ec3a719d5ad4cdd21d16c2fb58ee3f6bfd02c651f5a5154cf3e23a"
+    },
+    {
+      "path": "网站工程/dist/downloads/culture-growth.json",
+      "bytes": 17528,
+      "sha256": "b6da755e65e78d2d6fa1b4164cc869bd05100f002b7ba9b5e264792c9fae85e1"
+    },
+    {
+      "path": "网站工程/dist/downloads/culture-original-rows.csv",
+      "bytes": 669,
+      "sha256": "401b862d903ed36a5f6bae0987156ca34bec00063c703dbceff65302d13625d1"
+    },
+    {
+      "path": "网站工程/dist/downloads/differential-expression.csv",
+      "bytes": 2322505,
+      "sha256": "a896bdaeac1e187354449f7629ed397570680da18868fd3eb77080c0b2f4bc8a"
+    },
+    {
+      "path": "网站工程/dist/downloads/dynamics-audit-source.zip",
+      "bytes": 72976,
+      "sha256": "573545f514a085e5a410e582dbdcdb5394a42fb4e84be2b5bce81617bcb53c64"
+    },
+    {
+      "path": "网站工程/dist/downloads/endpoint-equivalent-curves.csv",
+      "bytes": 98125,
+      "sha256": "1ad99e24e180ac84ff840ee86b0ee8d170b9589ef6e0fd3eb714092b608cb035"
+    },
+    {
+      "path": "网站工程/dist/downloads/experiment-card.pdf",
+      "bytes": 190043,
+      "sha256": "51559173d3945a4a435f95dfd03f43e05ec5da321621bc476ddd7f27593daa31"
+    },
+    {
+      "path": "网站工程/dist/downloads/expression-long.csv",
+      "bytes": 3207,
+      "sha256": "86bc7dbe3f64b2b9811438287c09690c9e835becc22a445889bf75fa67262e91"
+    },
+    {
+      "path": "网站工程/dist/downloads/expression.xlsx",
+      "bytes": 18706,
+      "sha256": "976a0eef870e4ef24f71b4b7ad3b7ea4dbfcb5c7b5725c3b50cb3875bf825ebe"
+    },
+    {
+      "path": "网站工程/dist/downloads/five-gene-CPM.csv",
+      "bytes": 2098,
+      "sha256": "3f41c551676a19da4bfca2e524ca297c2e1712db3b38e5ab05e4183eb015fe4e"
+    },
+    {
+      "path": "网站工程/dist/downloads/five-gene-VST.csv",
+      "bytes": 1700,
+      "sha256": "6d3283f6e1fec66f7f41d7292eafb538849f3292f05d29715080f03ede2e7da1"
+    },
+    {
+      "path": "网站工程/dist/downloads/gene-cards.pdf",
+      "bytes": 398812,
+      "sha256": "1d0d042eaf3b1195f5ed6339d94a0b9c4c47f23c5937d858f8e1cd99a658c76f"
+    },
+    {
+      "path": "网站工程/dist/downloads/identifiability-source.zip",
+      "bytes": 616674,
+      "sha256": "3e37fd0639ff78fd089c79bf9acdc5947c330062d63653ac4172a173712148d4"
+    },
+    {
+      "path": "网站工程/dist/downloads/identifiability.json",
+      "bytes": 8452,
+      "sha256": "47b90b5abc63f8bf71a7d3c84a97c5e447ec2f578f99512c421635300d460c7c"
+    },
+    {
+      "path": "网站工程/dist/downloads/model-card.json",
+      "bytes": 4992,
+      "sha256": "ba187629062d0a806e0c530b705cb85ee681c260a89e4a0b04d93335ae538ace"
+    },
+    {
+      "path": "网站工程/dist/downloads/model-review-v02-source.zip",
+      "bytes": 2030788,
+      "sha256": "f16976b135f5acd84bdb2c0b6f9ea9e383c591d60179c109d4d07b7024afd0d1"
+    },
+    {
+      "path": "网站工程/dist/downloads/model-review-v02.json",
+      "bytes": 17737,
+      "sha256": "55ec24fdd1dd6dcb363a0ec8326d528af3c2ebb0998d7a488677d464f7d5eb9c"
+    },
+    {
+      "path": "网站工程/dist/downloads/model-review-v02.pdf",
+      "bytes": 99607,
+      "sha256": "38f279d339569944ea1d5ece47a361975ed58ec50f26c61aa424bbc7fbfd73fa"
+    },
+    {
+      "path": "网站工程/dist/downloads/model-review-v02.xlsx",
+      "bytes": 35844,
+      "sha256": "d66656b5f687417862c4bfecee525ecb25331faa599714586d2bd9c57d219e5d"
+    },
+    {
+      "path": "网站工程/dist/downloads/nutrient-response-source.zip",
+      "bytes": 221117,
+      "sha256": "556d966c50d7240c6d2c7f975a432e3989efb3a79198e83db5ed7b7f297873ea"
+    },
+    {
+      "path": "网站工程/dist/downloads/nutrient-response.json",
+      "bytes": 30385,
+      "sha256": "024197b29d5ff9d36ec09fd124813b00786a9ef337dd25f7b18345103525a8d6"
+    },
+    {
+      "path": "网站工程/dist/downloads/nutrient-source-and-cv.csv",
+      "bytes": 3683,
+      "sha256": "9045f228cb7ba4af83ac81687cbe23cef8e087cd7078a3395d209d708e23416a"
+    },
+    {
+      "path": "网站工程/dist/downloads/rna-group-summary.csv",
+      "bytes": 1320,
+      "sha256": "69fbefd34ca7944c57befe4ce68b80794fc94f71404f7aeca4af89002c8ea37b"
+    },
+    {
+      "path": "网站工程/dist/downloads/rna-observations.csv",
+      "bytes": 7085,
+      "sha256": "a53908ddddc72dbae6339794ff40f2a2384558bb01c761580c301bc39e7e463f"
+    },
+    {
+      "path": "网站工程/dist/downloads/rna-sample-mapping.csv",
+      "bytes": 1891,
+      "sha256": "cc3ac321d3cde2cd9d27c91ba97212b7a65f92b1dc07d51a7e7edc05ea6e68dd"
+    },
+    {
+      "path": "网站工程/dist/downloads/rna-states-source.zip",
+      "bytes": 106000,
+      "sha256": "8daaf1197c2bf5cc7b8cda0875acdb868ffec2f053497810bd55a2d6179ef105"
+    },
+    {
+      "path": "网站工程/dist/downloads/rna-states.json",
+      "bytes": 56996,
+      "sha256": "abb85b8f1eb33377791dddcb30c8d425fec6d391c15c8f80a5f5c074c7273ce8"
+    },
+    {
+      "path": "网站工程/dist/downloads/rna-states.xlsx",
+      "bytes": 15355,
+      "sha256": "23e773c5275424a91edcb311f46d7e6faae855dd0d62c4a03c1b7daf010839cb"
+    },
+    {
+      "path": "网站工程/dist/downloads/scientific-figures.zip",
+      "bytes": 1690129,
+      "sha256": "e0b1c4bdc6059cdeb23b4cffecad1c3bdc852ed7ed2830a7c2f10bd667424dba"
+    },
+    {
+      "path": "网站工程/dist/downloads/scientific-methods.json",
+      "bytes": 8852,
+      "sha256": "bf6fb4ae957f277b6b49a5d568a0e24332f1acd297305a70191f4856dda7df4a"
+    },
+    {
+      "path": "网站工程/dist/downloads/target-data-audit.json",
+      "bytes": 16518,
+      "sha256": "d7558e34d4924e2fe60e631e807d6a7df7bf2899553e522497cb01077d14b35e"
+    },
+    {
+      "path": "网站工程/dist/downloads/target-evidence-catalog.csv",
+      "bytes": 3471,
+      "sha256": "704869cb10f28b9d585acbcb3e504898b7b76153f9bc2c530f9df3a1361d86ac"
+    },
+    {
+      "path": "网站工程/dist/figures/caspase-timecourse.pdf",
+      "bytes": 60509,
+      "sha256": "74ff939b87441a4fb1174323f661da522b0b391b6676e2bcd89dde11c6e5c357"
+    },
+    {
+      "path": "网站工程/dist/figures/caspase-timecourse.svg",
+      "bytes": 95247,
+      "sha256": "d094b4d798b839825272ddbc131cc9207e7d59c06d4d200d2c4ea8e5c6724f8c"
+    },
+    {
+      "path": "网站工程/dist/figures/culture-growth.pdf",
+      "bytes": 16946,
+      "sha256": "b89dd33880729dad179e3283c819dced1d2486cdf437eb6842665b9f169487bb"
+    },
+    {
+      "path": "网站工程/dist/figures/culture-growth.svg",
+      "bytes": 26240,
+      "sha256": "f23d8d9919b2637e0ca033751cecfe56c41700dcb2349145c7a41a4d985864de"
+    },
+    {
+      "path": "网站工程/dist/figures/endpoint-nonidentifiability.pdf",
+      "bytes": 20856,
+      "sha256": "854b69ef2c3fddbdd58cef60fd4630828388ee80d73179ee48073012f5b5782c"
+    },
+    {
+      "path": "网站工程/dist/figures/endpoint-nonidentifiability.svg",
+      "bytes": 29130,
+      "sha256": "93974d5fa8d36d712e0dcde207f3b6ae0647d597b203920a6d70de2979174e01"
+    },
+    {
+      "path": "网站工程/dist/figures/expression.pdf",
+      "bytes": 23352,
+      "sha256": "629619646cdd123fcba9a174a259f1f57eaf6eda24b3c82fecb65e67c8f014c6"
+    },
+    {
+      "path": "网站工程/dist/figures/expression.png",
+      "bytes": 288150,
+      "sha256": "423d60d1f64e9d5b3eadc5aa30c8358a73143105b67c77914fed4e78bbf012d7"
+    },
+    {
+      "path": "网站工程/dist/figures/expression.svg",
+      "bytes": 32866,
+      "sha256": "63963add8b094106446d14382f7aa0dcd4223170d33387f575110fcf8786a340"
+    },
+    {
+      "path": "网站工程/dist/figures/heatmap.pdf",
+      "bytes": 57103,
+      "sha256": "68a8dbd4f8e1e7dd57b2806f69bddee9e12f93e7461b7dea3d55fea7e45bf547"
+    },
+    {
+      "path": "网站工程/dist/figures/heatmap.png",
+      "bytes": 195077,
+      "sha256": "4608324f6937de41a994eebee63d142e936862153e17d9a2cbad7e0e4ae311c8"
+    },
+    {
+      "path": "网站工程/dist/figures/heatmap.svg",
+      "bytes": 48079,
+      "sha256": "8c85f115a459c33f29f5c5d666c44374c64325bd40469a67fb28740d103517d6"
+    },
+    {
+      "path": "网站工程/dist/figures/nutrient-surface.pdf",
+      "bytes": 50793,
+      "sha256": "024c5c3a8496782c8d52f643d0449ee735cd77cf87893533fc8d2124df3afb46"
+    },
+    {
+      "path": "网站工程/dist/figures/nutrient-surface.svg",
+      "bytes": 235156,
+      "sha256": "0d9e088e6e8fb4de11678d42769e7157e8a27a61994ceed4557f07daef1252e6"
+    },
+    {
+      "path": "网站工程/dist/figures/nutrient-validation.pdf",
+      "bytes": 15062,
+      "sha256": "b13d02d73cebb27433365d0045cf387102c3489f39542e6a618cf412f6be26a5"
+    },
+    {
+      "path": "网站工程/dist/figures/nutrient-validation.svg",
+      "bytes": 29014,
+      "sha256": "2bdb97b3989c9db0d0987afe5abe5b0c97d8aa5b47099e339ab2856d58b5b6b3"
+    },
+    {
+      "path": "网站工程/dist/figures/pca-2d.pdf",
+      "bytes": 14713,
+      "sha256": "b4dd717e2d54f7c6d98300124ba5f5e47149ea2b419aa54579951742e40983e2"
+    },
+    {
+      "path": "网站工程/dist/figures/pca-2d.png",
+      "bytes": 199890,
+      "sha256": "19c9b637ba19bb5377832c84bf15793dd4cb59fae89d6778b83d4aba962bf13b"
+    },
+    {
+      "path": "网站工程/dist/figures/pca-2d.svg",
+      "bytes": 13059,
+      "sha256": "1cb531670af9cb796a113a7ba02e5a113e3cc3159923a3cbedc4062b3b7dd1f3"
+    },
+    {
+      "path": "网站工程/dist/figures/pca-3d.pdf",
+      "bytes": 16761,
+      "sha256": "bb60621be311245b0d07c1143df511972a358603312b83f9871412c97f736f4c"
+    },
+    {
+      "path": "网站工程/dist/figures/pca-3d.png",
+      "bytes": 730386,
+      "sha256": "ab145cff609250a5d7b016f91ed34d96a9b9ae145a3e583121afa4b3b82b6bd3"
+    },
+    {
+      "path": "网站工程/dist/figures/pca-3d.svg",
+      "bytes": 18697,
+      "sha256": "bc4921f161b822c88c84fc379735bf60fc4c83653de3eb8733462517966c02bc"
+    },
+    {
+      "path": "网站工程/dist/figures/rna-five-genes.pdf",
+      "bytes": 17795,
+      "sha256": "1205d685314ff3f1d4fcb8e3ef6f6dc55933cc928406a46c09cf3e876e7ca859"
+    },
+    {
+      "path": "网站工程/dist/figures/rna-five-genes.svg",
+      "bytes": 29471,
+      "sha256": "d60ce90df4c3885ca5b70bfb474ccd3b2f6ba4888684f58c329debcf094583f2"
+    },
+    {
+      "path": "网站工程/dist/figures/rna-sample-pca.pdf",
+      "bytes": 13902,
+      "sha256": "fb377cec0323a0d6e28c74019ef2c0c6163992d10d92a21ac8b64c9e27813e37"
+    },
+    {
+      "path": "网站工程/dist/figures/rna-sample-pca.svg",
+      "bytes": 11227,
+      "sha256": "0bafe33cf94650836d847638f665610c8b79e4aa0a7ec94b588ffc724f78acbb"
+    },
+    {
+      "path": "网站工程/dist/figures/rna-state-heatmap.pdf",
+      "bytes": 70921,
+      "sha256": "b1b023f5ee34752f42903762664dd16b6c6218cebbc5f88d682f4756f85194a7"
+    },
+    {
+      "path": "网站工程/dist/figures/rna-state-heatmap.svg",
+      "bytes": 75781,
+      "sha256": "b79b33ed3e3cea06cead19ec958d7b202185e895c526e1244235da5355d5a805"
+    },
+    {
+      "path": "网站工程/dist/figures/volcano.pdf",
+      "bytes": 612316,
+      "sha256": "e2bbe251a8a78ab4135f8290585b1ca3fcb6a9ab8375f41010df1661e5f99369"
+    },
+    {
+      "path": "网站工程/dist/figures/volcano.png",
+      "bytes": 1096129,
+      "sha256": "c0ace66fd778b354d8fa373bcc82f29e4d94a23758db64031cbe9a8488c29aae"
+    },
+    {
+      "path": "网站工程/dist/figures/volcano.svg",
+      "bytes": 4452175,
+      "sha256": "106ef94f8e944bb9a185034fbbaa4f6973d4f11520801a78f9a1da9e9557dd4c"
+    },
+    {
+      "path": "网站工程/dist/index.html",
+      "bytes": 53193,
+      "sha256": "13341dde3ca764738d616dd643d3b31a62ec4dd395620843368ec440ffb406b1"
+    },
+    {
+      "path": "网站工程/docs/HANDOFF.md",
+      "bytes": 3608,
+      "sha256": "7ca1aa4363bd750b42315cfa7472c059eac261bd4a5c823ca4f99cb2854a8603"
+    },
+    {
+      "path": "网站工程/docs/HISTORY.md",
+      "bytes": 9017,
+      "sha256": "d69b480f9688060ab8cb5306cb640bf03b78b68ad0fb4fee43ec1c70303511dc"
+    },
+    {
+      "path": "网站工程/docs/MODEL_STATUS.md",
+      "bytes": 2304,
+      "sha256": "f36c250529bc765166e77fe12d78a2365b850fbd46a9cd3083879ee06593716e"
+    },
+    {
+      "path": "网站工程/package.json",
+      "bytes": 627,
+      "sha256": "b19bee747412e0c275c7968551de635cb273259c90e3edb20accc49c79f1ffda"
+    },
+    {
+      "path": "网站工程/scripts/build_self_contained.py",
+      "bytes": 5308,
+      "sha256": "1481c4c4f74909520ec98f7cf1cfa5c8061317103fb842b19fa16cec8d22cbe8"
+    },
+    {
+      "path": "网站工程/scripts/check-apoptosis.cjs",
+      "bytes": 5754,
+      "sha256": "e77abc37d7691250eb5a979e93e7b72c01dd7628edc743eb6c5519bb90ff2e00"
+    },
+    {
+      "path": "网站工程/scripts/check-cell-model.cjs",
+      "bytes": 3517,
+      "sha256": "7764525d1152bcfb9818a8b1b0a6cefc6d8a5aa63d605940f5b8d871d33f75bc"
+    },
+    {
+      "path": "网站工程/scripts/check-culture.cjs",
+      "bytes": 3561,
+      "sha256": "e40dab9d71040e8ff62e84f6a8c21982b2744e387284786d2ac274ad4c477ad9"
+    },
+    {
+      "path": "网站工程/scripts/check-data.cjs",
+      "bytes": 3782,
+      "sha256": "b83b633e6d607f9eaf9a3a4871b4cdb0379d40cdeea821cb43f081be8bab7a41"
+    },
+    {
+      "path": "网站工程/scripts/check-identification.cjs",
+      "bytes": 4161,
+      "sha256": "204eee9edc185e562e593f0c8b06e2069c4411759aff00969aa0360a38f35073"
+    },
+    {
+      "path": "网站工程/scripts/check-nutrient.cjs",
+      "bytes": 3436,
+      "sha256": "01026d01e58d0cbd28b03443bfe678aa59218db1ffc625c32742233a87e5ffdf"
+    },
+    {
+      "path": "网站工程/scripts/check-research-review.cjs",
+      "bytes": 3719,
+      "sha256": "5f72d9abb1018bd23667a17b07eb79edd2c20e07493e88de4a3a237073b10a76"
+    },
+    {
+      "path": "网站工程/scripts/check-rna.cjs",
+      "bytes": 5945,
+      "sha256": "e93eaa0a7c5e205f820104d6e3030f71cbff4a0cf086bf5bbe8ea07c7e31303a"
+    },
+    {
+      "path": "网站工程/scripts/check-scientific-figures.cjs",
+      "bytes": 2940,
+      "sha256": "c07952212c11952e22e283576cda8b52cf32cb223b5b84218be703e2b375aa04"
+    },
+    {
+      "path": "网站工程/scripts/check-self-contained.cjs",
+      "bytes": 3790,
+      "sha256": "fac48568e90193f4dbeb8b67825f6adc5b84324254391297c97ce8f70b946836"
+    },
+    {
+      "path": "网站工程/scripts/export-cell-geometry.cjs",
+      "bytes": 1647,
+      "sha256": "603de806a058bf569aca268e5852fad1561ed88f107b630198e4d75346a11e8e"
+    },
+    {
+      "path": "网站工程/scripts/prepare_data.py",
+      "bytes": 781,
+      "sha256": "123746d4fb7fc4d73f6599a8b94c2e09092205773c63ab619afe5ba32f90da60"
+    },
+    {
+      "path": "网站工程/scripts/record-cell-geometry.cjs",
+      "bytes": 2573,
+      "sha256": "10710c624a7432a5d6e709ec4e84edb923fb56e5bac3b8d67039326d25f8a029"
+    },
+    {
+      "path": "网站工程/scripts/render-cell-preview.py",
+      "bytes": 4042,
+      "sha256": "b8e4ca085a19169cfc80b938605a070fdd418c8aba8842e56a34c9a6841ee25d"
+    },
+    {
+      "path": "网站工程/scripts/sync_apoptosis.py",
+      "bytes": 4035,
+      "sha256": "31977fc00d6dabff1711502a53057c3d0c5181eb100c9631bb432cdcbffeefa4"
+    },
+    {
+      "path": "网站工程/scripts/sync_cell_model.py",
+      "bytes": 2546,
+      "sha256": "8eb7d0fa7d5cfb5b4a2a46d2061aea09396e9f6390e33bc28a3f3697fcb15071"
+    },
+    {
+      "path": "网站工程/scripts/sync_culture.py",
+      "bytes": 3311,
+      "sha256": "257c28252876601679162b017feea650689a24c3c0161bac91eda4d745992334"
+    },
+    {
+      "path": "网站工程/scripts/sync_identification.py",
+      "bytes": 7322,
+      "sha256": "a923fa95137722448d8ad8c16b3f76e7026e8bcfd6a268357fa8e147f82a3238"
+    },
+    {
+      "path": "网站工程/scripts/sync_nutrient.py",
+      "bytes": 3172,
+      "sha256": "ca0e4cfbac2e5be78ca2293d1ece4cd438db332c62b405948bd4bf266e70b39c"
+    },
+    {
+      "path": "网站工程/scripts/sync_research_review.py",
+      "bytes": 3161,
+      "sha256": "efb199b4950d31a7ad8ab9c21da717450edf515168d61ad77446616adf15d7a5"
+    },
+    {
+      "path": "网站工程/scripts/sync_rna.py",
+      "bytes": 4202,
+      "sha256": "a28665b7ce4cbf2747398a14e192777ec28c7fe12a50c8f432534543439fb9f4"
+    },
+    {
+      "path": "网站工程/scripts/sync_scientific_figures.py",
+      "bytes": 2229,
+      "sha256": "52cc401916b189873dd7deedb353ecd0603412b3e421c49a78386ed5b46e312f"
+    },
+    {
+      "path": "网站工程/source-data/apoptosis/analysis_plan.json",
+      "bytes": 2044,
+      "sha256": "d42e9a6b8aa3c63a3c2d28dfece6b2f333dab4ed7d35b4e93ef3c0e5ede44438"
+    },
+    {
+      "path": "网站工程/source-data/apoptosis/assay.json",
+      "bytes": 150421,
+      "sha256": "13d3a9976e405c3c2b10c94bb76fcc39999ae1abb83c288e15c208070776e5ef"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/acquisition_plan.json",
+      "bytes": 2344,
+      "sha256": "ff3344a478d1fdc4ce971d1bdfeedeaaf54b083b6e04be6857335b3b3805d987"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/edges.json",
+      "bytes": 7013,
+      "sha256": "5d3bdacf66151f9b9378a768ed01b006a68d19d6df6cc818fc59d95e41bb7f8b"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/holdout_quality.json",
+      "bytes": 1237,
+      "sha256": "63d1e97e0db0afcc6c564326b73882c2521b7e492e6b72f465c1121e4bddb94c"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/parameter_gaps.json",
+      "bytes": 3791,
+      "sha256": "1125450434a4e18149c65f74a9004298d606e76cb525ae2b4234bf1968ba95be"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/provenance.json",
+      "bytes": 2121,
+      "sha256": "38d3d781136dfb698ea3f34644d3d92b803e0795483c8b510564205f909fb5a0"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/quality_findings.json",
+      "bytes": 2428,
+      "sha256": "b9467e4ce1ae542811aa4b54e25266b245e93a14459d6effb0fdd60c1d530e81"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/reference_software_check.csv",
+      "bytes": 22697,
+      "sha256": "74aac554a0570787989c817c48d0b2fda0de8d389a2a57dd7295dd2410c69c85"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/samples.json",
+      "bytes": 55379,
+      "sha256": "74a6d4bc7bd786959537cceb5e7592f2878cdcd5286d7c13fb883c7b52009e53"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/software_profile.json",
+      "bytes": 589,
+      "sha256": "bd8759ea72c13611f2e808f2f87affc6626ac922d4b0b436f784a3f69b69d499"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/sources.json",
+      "bytes": 6748,
+      "sha256": "957c3a5bf02f50c24c1f415d2ea673c582a9e7ee5bb0f13040d05e1cc6872437"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/spec.json",
+      "bytes": 1314,
+      "sha256": "068996a7a71c07af4c5017a53a375d7169c04296a0be371dce2652764d5d8fe0"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/states.json",
+      "bytes": 6063,
+      "sha256": "b6460b03c1eba9117b8e497bace4af5917b0b8f791138cec28c43f63e8c5c32d"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/target_profile.json",
+      "bytes": 546,
+      "sha256": "9b2df831bee0276059a6df4324b5720ddeae6505406cca82c8ba5d46425beee6"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/validation.json",
+      "bytes": 1777,
+      "sha256": "cecc02f362aa4a36323ba3a3c5c1806d3352f9ac7774f6c3f935eec93a1fa5a1"
+    },
+    {
+      "path": "网站工程/source-data/cell-model/verification.json",
+      "bytes": 683,
+      "sha256": "d727aaa40d3a49e92a3cd90385846aa655191bd6fafca70e98153e8347b3dbbf"
+    },
+    {
+      "path": "网站工程/source-data/culture/growth.json",
+      "bytes": 17528,
+      "sha256": "b6da755e65e78d2d6fa1b4164cc869bd05100f002b7ba9b5e264792c9fae85e1"
+    },
+    {
+      "path": "网站工程/source-data/culture/interpolation_reference.json",
+      "bytes": 14292,
+      "sha256": "be4d6dc6250e3f2d3f087bef151a10a407b2ba2e88d145e8977b844b980ac16c"
+    },
+    {
+      "path": "网站工程/source-data/culture/nutrient.json",
+      "bytes": 30385,
+      "sha256": "024197b29d5ff9d36ec09fd124813b00786a9ef337dd25f7b18345103525a8d6"
+    },
+    {
+      "path": "网站工程/source-data/expression.json",
+      "bytes": 10783,
+      "sha256": "779d68289fdf501333ad2271d7664178317a249ac57531cabe19d0b422910be1"
+    },
+    {
+      "path": "网站工程/source-data/genes.json",
+      "bytes": 12053,
+      "sha256": "018802b9108c53f43f81be74e07c261d73c315f72b9c4df2ce1857b911b74910"
+    },
+    {
+      "path": "网站工程/source-data/heldout_models.json",
+      "bytes": 7253,
+      "sha256": "e193474553f7a391bc60e9c342e30601c51cc927fac805c720cbfc612730a20c"
+    },
+    {
+      "path": "网站工程/source-data/identification/identifiability.json",
+      "bytes": 8452,
+      "sha256": "47b90b5abc63f8bf71a7d3c84a97c5e447ec2f578f99512c421635300d460c7c"
+    },
+    {
+      "path": "网站工程/source-data/identification/observation_registry.json",
+      "bytes": 4210,
+      "sha256": "f1778dd1360adc36294ae0afb4d9bf042246a24125f7dad8addf63287c439ee5"
+    },
+    {
+      "path": "网站工程/source-data/identification/target_data_audit.json",
+      "bytes": 16518,
+      "sha256": "d7558e34d4924e2fe60e631e807d6a7df7bf2899553e522497cb01077d14b35e"
+    },
+    {
+      "path": "网站工程/source-data/release/delivery.json",
+      "bytes": 13350,
+      "sha256": "e4957980cca82c453f9595d88e20230d4348b38774adfe8a734e1ede712cbdbc"
+    },
+    {
+      "path": "网站工程/source-data/release/investigation.json",
+      "bytes": 728,
+      "sha256": "e540cd46da47f6e26db34ad1ab35923a620ba5017c199713ef0d79b2140078f3"
+    },
+    {
+      "path": "网站工程/source-data/research-review/PAR_evidence.json",
+      "bytes": 19738,
+      "sha256": "e4325a426225ec19fabe37e8041d35e962048267d4d97aae2f33da47901a423a"
+    },
+    {
+      "path": "网站工程/source-data/research-review/endpoint_plan.json",
+      "bytes": 3109,
+      "sha256": "8ed4874966623f345c613ac7ace3d0cb85f42031849a1ff5ed819e49abe2d5b9"
+    },
+    {
+      "path": "网站工程/source-data/research-review/followup_plan.json",
+      "bytes": 2119,
+      "sha256": "752c26e7220087b5bdd73ab17399ccc8384dc9705b18fbfb6c02b3c0da423b13"
+    },
+    {
+      "path": "网站工程/source-data/research-review/mapping_clarification.json",
+      "bytes": 2322,
+      "sha256": "8f9ca850c6c8d2f14fbdd3cc151826399445755b06bf805907ce0ef509bd598c"
+    },
+    {
+      "path": "网站工程/source-data/research-review/provenance.json",
+      "bytes": 899,
+      "sha256": "3276acb6b484dd174dfbd9d719852bbd19a1409f34791613a98eb0023be4503a"
+    },
+    {
+      "path": "网站工程/source-data/research-review/summary.json",
+      "bytes": 17737,
+      "sha256": "55ec24fdd1dd6dcb363a0ec8326d528af3c2ebb0998d7a488677d464f7d5eb9c"
+    },
+    {
+      "path": "网站工程/source-data/rna/analysis_plan.json",
+      "bytes": 2392,
+      "sha256": "b0f83b205c4d111e18196f618f216c01058e576868f45512bd0db504c082371c"
+    },
+    {
+      "path": "网站工程/source-data/rna/states.json",
+      "bytes": 56996,
+      "sha256": "abb85b8f1eb33377791dddcb30c8d425fec6d391c15c8f80a5f5c074c7273ce8"
+    },
+    {
+      "path": "网站工程/source-data/samples.json",
+      "bytes": 6182,
+      "sha256": "b590c5dfb16a3bb7e4c50d2b3b1ebf9e6ff3b46418d671b8bed71be2f3d4ad4b"
+    },
+    {
+      "path": "网站工程/source-data/scientific-figures/analysis_plan.json",
+      "bytes": 2223,
+      "sha256": "4e47311abf34ae61ca0fe9320dfc923f2acefc95a82e717a5704e1ef2ca25dc2"
+    },
+    {
+      "path": "网站工程/source-data/scientific-figures/analysis_summary.json",
+      "bytes": 17762,
+      "sha256": "31d592bd0f1f1080f99016fdd70416b9db3b7c57064cf09b581158bc44ee7445"
+    },
+    {
+      "path": "网站工程/source-data/scientific-figures/analyze_transcriptome.py",
+      "bytes": 8325,
+      "sha256": "8f9d64c2bb39c115ef4fe6ba0586ef74b8524bb1aadbad73d6740265189e79e2"
+    },
+    {
+      "path": "网站工程/source-data/scientific-figures/figure_manifest.json",
+      "bytes": 4877,
+      "sha256": "b9957fae10187dd997e1df0391261f11e0999be22835d8920e901cd294de1e2c"
+    },
+    {
+      "path": "网站工程/source-data/scientific-figures/package_versions.json",
+      "bytes": 138,
+      "sha256": "fabeff4d36609bfe201836bdccf7187de7ae30327e5e40c722ef52bdb69199e3"
+    },
+    {
+      "path": "网站工程/source-data/scientific-figures/render_figures.py",
+      "bytes": 9455,
+      "sha256": "103ae6bacb7260d42209ba0115f0fcee755716f16fc1774417086ef820106ab8"
+    },
+    {
+      "path": "网站工程/source-data/scientific-figures/verification.json",
+      "bytes": 584,
+      "sha256": "0b97d17503bfa2888bd882a860f4703348ca5711154a1f8f7db58ef883e39a67"
+    },
+    {
+      "path": "网站工程/source-data/scientific-figures/verify_analysis.py",
+      "bytes": 2710,
+      "sha256": "1cab1815b14900995ff811777f7f5b11043e1c697a674d2ef841df05aa7520a2"
+    },
+    {
+      "path": "网站工程/source-data/scope.json",
+      "bytes": 869,
+      "sha256": "27d119f5cdcf8bf8a197d1cd03869f48c96b51d4e3e3a1cd6ba3b3eaa311daeb"
+    },
+    {
+      "path": "网站工程/source-data/structural-cell-v2/provenance.json",
+      "bytes": 2290,
+      "sha256": "d2ace0be4268e4b6e18979c76151eaf063ba49310a3aa895c724d2b932e8aa62"
+    },
+    {
+      "path": "网站工程/source-data/structural-cell-v2/reference-audit.json",
+      "bytes": 659,
+      "sha256": "d8872b24d42d3f38824b98a25ad39810643979ede3adcef2a02aabad1267d205"
+    },
+    {
+      "path": "网站工程/verification.json",
+      "bytes": 3563,
+      "sha256": "e047cf8968f2625c847e7959c71c6185934a5de0032ab362aaeeb270792a9730"
+    },
+    {
+      "path": "verify_backup.py",
+      "bytes": 985,
+      "sha256": "80fd2dea23dba0d8bb6c094d701e815447d679d8fa20f8b6c584ac3de387820a"
+    },
+    {
+      "path": "开始阅读.txt",
+      "bytes": 573,
+      "sha256": "70e96f10c5e4b4c01b06d70e096fe7ad58ab07b3cdefc5cc247646b051e061cd"
+    }
+  ]
+}

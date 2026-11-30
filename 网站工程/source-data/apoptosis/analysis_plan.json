@@ -1,0 +1,63 @@
+{
+  "analysis": "MRC5_MYC_Gln_withdrawal_published_assay_replay",
+  "date": "2026-11-29",
+  "pre_registered": false,
+  "scope_decision": "Selected after inspecting metadata and workbook layout; descriptive evidence reuse, no confirmatory hypothesis tests.",
+  "source_sha256": "8b64e5b8adee068aca0107d12b3275680859172e4539c5e9bfc0d67da3cb4b61",
+  "timecourse_sheet": "Figure 1",
+  "header_row": 34,
+  "data_rows": [
+    35,
+    51
+  ],
+  "time_column": "A",
+  "selected_column_groups": {
+    "VEC DMEM": [
+      "B",
+      "C",
+      "D"
+    ],
+    "MYC DMEM": [
+      "E",
+      "F",
+      "G"
+    ],
+    "VEC+All": [
+      "H",
+      "I",
+      "J"
+    ],
+    "MYC+All": [
+      "K",
+      "L",
+      "M"
+    ],
+    "VEC-Gln": [
+      "N",
+      "O",
+      "P"
+    ],
+    "MYC-Gln": [
+      "Q",
+      "R",
+      "S"
+    ]
+  },
+  "exclusions": [
+    "Other amino-acid withdrawals outside this glutamine module",
+    "Figure1A AnnexinV/PI endpoint: apparent VEC-GLN vs MYC+GLN source/figure ordering discrepancy retained; not quantitatively incorporated",
+    "Supplementary5 CPI613 stress uses a different intervention, not fused"
+  ],
+  "measurement": "Caspase3/7 activity source values; method describes positive image area as proportion of phase-contrast cell area. Not cell fraction or survival complement.",
+  "missing_policy": "Do not impute or drop silently; fail extraction on incomplete selected range.",
+  "time_policy": "Query original 17 timepoints only; connected lines are guides to the eye, not calibrated continuous dynamics.",
+  "replicate_policy": "3 source columns per condition; figures call n=3 biological replicates. No donor identities or independently matched wells established. Timepoints are not independent replicates.",
+  "forbidden_inferences": [
+    "native MRC5 survival under arbitrary nutrition",
+    "single-cell death probability",
+    "TGF or SIRT perturbation response",
+    "temperature, gas, nutrient consumption effects",
+    "DNA/RNA trajectories",
+    "M1 transcription/degradation parameters"
+  ]
+}

@@ -1,0 +1,1678 @@
+{
+  "version": "0.4.1",
+  "date": "2026-11-29",
+  "checkpoint": "04_culture_factor_endpoint",
+  "model_type": "quadratic_source_assay_response_not_kinetics",
+  "source": {
+    "doi": "10.1186/s13036-025-00606-9",
+    "publication_year": 2026,
+    "table": 2,
+    "url": "https://link.springer.com/article/10.1186/s13036-025-00606-9/tables/2",
+    "sha256": "ed55548b9cd769b99e0a8a2f6d155306a80deef6516f25cf70e033ec33227f61"
+  },
+  "factors": [
+    {
+      "id": "EGF",
+      "label": "EGF",
+      "unit": "ng/mL",
+      "center": 5.0,
+      "scale": 5.0,
+      "minimum": 0,
+      "maximum": 10.0
+    },
+    {
+      "id": "IGF1",
+      "label": "IGF-1",
+      "unit": "ng/mL",
+      "center": 5.0,
+      "scale": 5.0,
+      "minimum": 0,
+      "maximum": 10.0
+    },
+    {
+      "id": "IGF2",
+      "label": "IGF-2",
+      "unit": "ng/mL",
+      "center": 5.0,
+      "scale": 5.0,
+      "minimum": 0,
+      "maximum": 10.0
+    },
+    {
+      "id": "ITS",
+      "label": "ITS",
+      "unit": "µg/mL",
+      "center": 2.5,
+      "scale": 2.5,
+      "minimum": 0,
+      "maximum": 5.0
+    },
+    {
+      "id": "PDGFCC",
+      "label": "PDGF-CC（按表2标签）",
+      "unit": "ng/mL",
+      "center": 5.0,
+      "scale": 5.0,
+      "minimum": 0,
+      "maximum": 10.0
+    }
+  ],
+  "response": {
+    "name": "论文表2的WST-8相关响应读数",
+    "unit": "表内百分比标度",
+    "time_h": 48,
+    "meaning": "作者称proliferation；测量为WST-8吸光读出，不能当作活细胞比例、绝对数量或凋亡率。归一化参考未从表2独立确认。"
+  },
+  "context": {
+    "cell": "MRC-5",
+    "temperature_c": 37,
+    "co2_percent": 5,
+    "fbs": "serum_free_experiment",
+    "medium": "论文DMEM/SFM措辞待核实",
+    "o2_percent": null,
+    "other_stimuli": "no_added_TGF_or_drug_in_Table2",
+    "compatible_with_growth_trajectory": false
+  },
+  "rows": [
+    {
+      "run": 1,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 0.0,
+        "PDGFCC": 10.0
+      },
+      "response": 108.63
+    },
+    {
+      "run": 2,
+      "factors": {
+        "EGF": 0.0,
+        "IGF1": 10.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 133.57
+    },
+    {
+      "run": 3,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 0.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 0.0
+      },
+      "response": 133.44
+    },
+    {
+      "run": 4,
+      "factors": {
+        "EGF": 10.0,
+        "IGF1": 0.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 147.59
+    },
+    {
+      "run": 5,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 0.0,
+        "IGF2": 0.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 134.4
+    },
+    {
+      "run": 6,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 0.0,
+        "ITS": 2.5,
+        "PDGFCC": 0.0
+      },
+      "response": 121.48
+    },
+    {
+      "run": 7,
+      "factors": {
+        "EGF": 0.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 10.0
+      },
+      "response": 126.45
+    },
+    {
+      "run": 8,
+      "factors": {
+        "EGF": 10.0,
+        "IGF1": 5.0,
+        "IGF2": 10.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 153.05
+    },
+    {
+      "run": 9,
+      "factors": {
+        "EGF": 10.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 0.0,
+        "PDGFCC": 5.0
+      },
+      "response": 125.03
+    },
+    {
+      "run": 10,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 10.0,
+        "ITS": 2.5,
+        "PDGFCC": 0.0
+      },
+      "response": 137.04
+    },
+    {
+      "run": 11,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 10.0,
+        "IGF2": 0.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 128.71
+    },
+    {
+      "run": 12,
+      "factors": {
+        "EGF": 0.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 0.0,
+        "PDGFCC": 5.0
+      },
+      "response": 110.92
+    },
+    {
+      "run": 13,
+      "factors": {
+        "EGF": 0.0,
+        "IGF1": 0.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 132.93
+    },
+    {
+      "run": 14,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 130.79
+    },
+    {
+      "run": 15,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 0.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 10.0
+      },
+      "response": 130.23
+    },
+    {
+      "run": 16,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 5.0,
+        "PDGFCC": 10.0
+      },
+      "response": 144.95
+    },
+    {
+      "run": 17,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 0.0,
+        "ITS": 0.0,
+        "PDGFCC": 5.0
+      },
+      "response": 101.36
+    },
+    {
+      "run": 18,
+      "factors": {
+        "EGF": 10.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 5.0,
+        "PDGFCC": 5.0
+      },
+      "response": 153.79
+    },
+    {
+      "run": 19,
+      "factors": {
+        "EGF": 0.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 5.0,
+        "PDGFCC": 5.0
+      },
+      "response": 121.66
+    },
+    {
+      "run": 20,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 10.0,
+        "ITS": 2.5,
+        "PDGFCC": 10.0
+      },
+      "response": 125.83
+    },
+    {
+      "run": 21,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 0.0,
+        "PDGFCC": 0.0
+      },
+      "response": 118.02
+    },
+    {
+      "run": 22,
+      "factors": {
+        "EGF": 0.0,
+        "IGF1": 5.0,
+        "IGF2": 0.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 126.73
+    },
+    {
+      "run": 23,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 10.0,
+        "IGF2": 5.0,
+        "ITS": 0.0,
+        "PDGFCC": 5.0
+      },
+      "response": 115.42
+    },
+    {
+      "run": 24,
+      "factors": {
+        "EGF": 0.0,
+        "IGF1": 5.0,
+        "IGF2": 10.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 125.4
+    },
+    {
+      "run": 25,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 0.0,
+        "IGF2": 10.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 124.14
+    },
+    {
+      "run": 26,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 143.61
+    },
+    {
+      "run": 27,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 139.2
+    },
+    {
+      "run": 28,
+      "factors": {
+        "EGF": 10.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 0.0
+      },
+      "response": 148.84
+    },
+    {
+      "run": 29,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 5.0,
+        "PDGFCC": 0.0
+      },
+      "response": 128.78
+    },
+    {
+      "run": 30,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 10.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 10.0
+      },
+      "response": 130.43
+    },
+    {
+      "run": 31,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 10.0,
+        "IGF2": 5.0,
+        "ITS": 5.0,
+        "PDGFCC": 5.0
+      },
+      "response": 144.4
+    },
+    {
+      "run": 32,
+      "factors": {
+        "EGF": 10.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 10.0
+      },
+      "response": 154.13
+    },
+    {
+      "run": 33,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 10.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 0.0
+      },
+      "response": 141.43
+    },
+    {
+      "run": 34,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 0.0,
+        "ITS": 2.5,
+        "PDGFCC": 10.0
+      },
+      "response": 146.1
+    },
+    {
+      "run": 35,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 10.0,
+        "IGF2": 10.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 145.1
+    },
+    {
+      "run": 36,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 0.0,
+        "IGF2": 5.0,
+        "ITS": 0.0,
+        "PDGFCC": 5.0
+      },
+      "response": 128.09
+    },
+    {
+      "run": 37,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 10.0,
+        "ITS": 5.0,
+        "PDGFCC": 5.0
+      },
+      "response": 133.66
+    },
+    {
+      "run": 38,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 131.77
+    },
+    {
+      "run": 39,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 0.0,
+        "IGF2": 5.0,
+        "ITS": 5.0,
+        "PDGFCC": 5.0
+      },
+      "response": 140.47
+    },
+    {
+      "run": 40,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 123.18
+    },
+    {
+      "run": 41,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 10.0,
+        "ITS": 0.0,
+        "PDGFCC": 5.0
+      },
+      "response": 131.96
+    },
+    {
+      "run": 42,
+      "factors": {
+        "EGF": 0.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 0.0
+      },
+      "response": 133.85
+    },
+    {
+      "run": 43,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 127.51
+    },
+    {
+      "run": 44,
+      "factors": {
+        "EGF": 5.0,
+        "IGF1": 5.0,
+        "IGF2": 0.0,
+        "ITS": 5.0,
+        "PDGFCC": 5.0
+      },
+      "response": 155.24
+    },
+    {
+      "run": 45,
+      "factors": {
+        "EGF": 10.0,
+        "IGF1": 10.0,
+        "IGF2": 5.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 152.51
+    },
+    {
+      "run": 46,
+      "factors": {
+        "EGF": 10.0,
+        "IGF1": 5.0,
+        "IGF2": 0.0,
+        "ITS": 2.5,
+        "PDGFCC": 5.0
+      },
+      "response": 150.15
+    }
+  ],
+  "fit": {
+    "coefficients": [
+      132.67666666666673,
+      10.848750000000008,
+      1.2675000000000034,
+      0.750625000000001,
+      11.470000000000004,
+      0.24187499999999548,
+      1.0700000000000023,
+      1.057500000000005,
+      4.5049999999999955,
+      3.1725000000000017,
+      6.662499999999999,
+      4.150000000000005,
+      -1.9475000000000002,
+      -13.045000000000009,
+      -8.957500000000016,
+      6.3900000000000095,
+      5.3385416666666785,
+      2.526874999999983,
+      0.651041666666676,
+      -5.846458333333341,
+      -0.24229166666666288
+    ],
+    "term_order": [
+      "intercept",
+      "EGF",
+      "IGF1",
+      "IGF2",
+      "ITS",
+      "PDGFCC",
+      "0:1",
+      "0:2",
+      "0:3",
+      "0:4",
+      "1:2",
+      "1:3",
+      "1:4",
+      "2:3",
+      "2:4",
+      "3:4",
+      "EGF^2",
+      "IGF1^2",
+      "IGF2^2",
+      "ITS^2",
+      "PDGFCC^2"
+    ],
+    "pairs": [
+      [
+        0,
+        1
+      ],
+      [
+        0,
+        2
+      ],
+      [
+        0,
+        3
+      ],
+      [
+        0,
+        4
+      ],
+      [
+        1,
+        2
+      ],
+      [
+        1,
+        3
+      ],
+      [
+        1,
+        4
+      ],
+      [
+        2,
+        3
+      ],
+      [
+        2,
+        4
+      ],
+      [
+        3,
+        4
+      ]
+    ],
+    "design_rank": 21,
+    "parameters": 21,
+    "training_r2": 0.8885981490598018,
+    "training_mae": 3.408559782608696,
+    "hull_equations": [
+      [
+        -1.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      [
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.0,
+        -1.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        -1.0,
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      [
+        0.0,
+        0.0,
+        0.0,
+        -1.0,
+        -0.0,
+        -1.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        -0.0,
+        0.0,
+        -1.0,
+        -1.0
+      ],
+      [
+        0.0,
+        -0.0,
+        -0.0,
+        0.0,
+        1.0,
+        -1.0
+      ],
+      [
+        -0.0,
+        -0.0,
+        -0.0,
+        1.0,
+        0.0,
+        -1.0
+      ],
+      [
+        -0.0,
+        0.0,
+        1.0,
+        0.0,
+        0.0,
+        -1.0
+      ],
+      [
+        -0.0,
+        1.0,
+        -0.0,
+        -0.0,
+        -0.0,
+        -1.0
+      ],
+      [
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.4472135955,
+        -0.894427191
+      ],
+      [
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        0.4472135955,
+        -0.894427191
+      ],
+      [
+        1.0,
+        0.0,
+        0.0,
+        0.0,
+        0.0,
+        -1.0
+      ]
+    ],
+    "inference_status": "conditional_mathematical_approximation_only"
+  },
+  "grouped_cv": {
+    "protocol": "retrospective_leave_one_unique_formulation_out",
+    "unique_formulations": 41,
+    "total_rows": 46,
+    "evaluable_rows": 40,
+    "evaluable_formulations": 40,
+    "unsupported_center_rows": 6,
+    "MAE": 6.094020833333322,
+    "RMSE": 7.209558296687337,
+    "mean_baseline_MAE": 10.776066666666667,
+    "folds": [
+      {
+        "coded_formulation": [
+          -1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          13
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          -1.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          22
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          -1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "test_rows": [
+          12
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "test_rows": [
+          42
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          -1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "test_rows": [
+          7
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          -1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "test_rows": [
+          19
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          -1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          24
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          -1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          2
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          -1.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          5
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          -1.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "test_rows": [
+          36
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "test_rows": [
+          3
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          -1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "test_rows": [
+          15
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          -1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "test_rows": [
+          39
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          -1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          25
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          -1.0,
+          -1.0,
+          0.0
+        ],
+        "test_rows": [
+          17
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          -1.0
+        ],
+        "test_rows": [
+          6
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          -1.0,
+          0.0,
+          1.0
+        ],
+        "test_rows": [
+          34
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          -1.0,
+          1.0,
+          0.0
+        ],
+        "test_rows": [
+          44
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          -1.0
+        ],
+        "test_rows": [
+          21
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          0.0,
+          -1.0,
+          1.0
+        ],
+        "test_rows": [
+          1
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          14,
+          26,
+          27,
+          38,
+          40,
+          43
+        ],
+        "training_design_rank": 20,
+        "parameters": 21,
+        "supported": false
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          -1.0
+        ],
+        "test_rows": [
+          29
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          0.0,
+          1.0,
+          1.0
+        ],
+        "test_rows": [
+          16
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          1.0,
+          -1.0,
+          0.0
+        ],
+        "test_rows": [
+          41
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          -1.0
+        ],
+        "test_rows": [
+          10
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          1.0,
+          0.0,
+          1.0
+        ],
+        "test_rows": [
+          20
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          0.0,
+          1.0,
+          1.0,
+          0.0
+        ],
+        "test_rows": [
+          37
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          1.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          11
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          1.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "test_rows": [
+          23
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "test_rows": [
+          33
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          1.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "test_rows": [
+          30
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          1.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "test_rows": [
+          31
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          0.0,
+          1.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          35
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          1.0,
+          -1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          4
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          1.0,
+          0.0,
+          -1.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          46
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          1.0,
+          0.0,
+          0.0,
+          -1.0,
+          0.0
+        ],
+        "test_rows": [
+          9
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          -1.0
+        ],
+        "test_rows": [
+          28
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          1.0,
+          0.0,
+          0.0,
+          0.0,
+          1.0
+        ],
+        "test_rows": [
+          32
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          1.0,
+          0.0,
+          0.0,
+          1.0,
+          0.0
+        ],
+        "test_rows": [
+          18
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          1.0,
+          0.0,
+          1.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          8
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      },
+      {
+        "coded_formulation": [
+          1.0,
+          1.0,
+          0.0,
+          0.0,
+          0.0
+        ],
+        "test_rows": [
+          45
+        ],
+        "training_design_rank": 21,
+        "parameters": 21,
+        "supported": true
+      }
+    ],
+    "limitation": "同研究回顾性检查，非独立或前瞻验证；整组中心点留出后训练矩阵秩20<21，故该折不输出估计。"
+  },
+  "findings": [
+    {
+      "id": "NQ01",
+      "text": "原表46行、41种配方；6行中心配方不自动视为6个已确认独立生物重复。"
+    },
+    {
+      "id": "NQ02",
+      "text": "正文称最低值位于run1，表2最低101.36实际位于run17；原表保留，未擅改。"
+    },
+    {
+      "id": "NQ03",
+      "text": "材料段列出PDGF-BB，而表1/表2和模型称PDGF-CC；具体试剂尚待核实。"
+    },
+    {
+      "id": "NQ04",
+      "text": "培养基DMEM/SFM措辞和表2响应归一化参考尚未独立确认；本模型限于表内数值近似，不解释为其他培养方案响应。"
+    },
+    {
+      "id": "NQ05",
+      "text": "WST-8读数可超过100%；这不表示超过100%的细胞存活，也不证明细胞实际分裂倍数。"
+    }
+  ],
+  "supports_survival": false,
+  "supports_apoptosis": false,
+  "supports_RNA": false,
+  "supports_DNA": false,
+  "independent_validation": false
+}

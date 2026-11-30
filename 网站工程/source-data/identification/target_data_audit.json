@@ -1,0 +1,523 @@
+{
+  "version": "0.3.0",
+  "checkpoint": "01_target_data_audit",
+  "date": "2026-11-29",
+  "scope": "public_data_only",
+  "status": "audit_completed_calibration_blocked",
+  "title": "目标细胞数据覆盖与拟合准入",
+  "registered_evidence_count": 16,
+  "new_excel_files": 5,
+  "kinetic_parameters_identified": 0,
+  "initial_conditions_identified": 0,
+  "target_profile_unchanged": true,
+  "target_cell": "MRC-5",
+  "datasets": [
+    {
+      "dataset": "GSE97829",
+      "cell": "MRC-5",
+      "conditions": "10 ng/mL · 24 h",
+      "role": "开发终点",
+      "decision": "原有固定效应来源；同一研究内部切分不能验证跨研究预测",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE225159",
+      "cell": "MRC-5",
+      "conditions": "10 ng/mL · 48 h",
+      "role": "条件性探索检验",
+      "decision": "44组PAR重复已解释注释背景；原始比对参考仍未核实；现已查看结果，不能再当全新留出集",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225159",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE298860",
+      "cell": "MRC-5",
+      "conditions": "10 ng/mL · 24 h",
+      "role": "独立24 h复核",
+      "decision": "3对照+3TGF；排除EIPA与联合处理；后续选择，非预先联合确证检验",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298860",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE135065",
+      "cell": "正常/IPF原代肺成纤维细胞",
+      "conditions": "10 ng/mL · 24 h / 5天",
+      "role": "背景时间条件候选",
+      "decision": "mRNA表达芯片，非MRC-5；甲基化在GSE135097；不同背景不能拼成MRC-5时间轨迹",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135065",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE339072",
+      "cell": "MRC-5",
+      "conditions": "多EV条件；含TGF组",
+      "role": "未入建模",
+      "decision": "50个文库不等于50个TGF时间点；TGF1/2/3不能直接视为三个生物重复",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE339072",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE299164",
+      "cell": "MRC-5",
+      "conditions": "对照/TGF/APOE",
+      "role": "待补条件",
+      "decision": "12样本；时间信息尚未核实，不进入当前预测检验",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299164",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE313754",
+      "cell": "MRC-5",
+      "conditions": "24 h；TGF剂量写4 ng",
+      "role": "机制背景候选",
+      "decision": "8样本、MTHFD2干预；剂量缺体积单位且部分基因型字段可疑",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313754",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE25200",
+      "cell": "MRC-5",
+      "conditions": "3 ng/mL · 48 h",
+      "role": "不同剂量背景",
+      "decision": "表达芯片；非当前10 ng/mL匹配时间点，不直接合并",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE25200",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE124780",
+      "cell": "MRC-5/NHLF",
+      "conditions": "periostin siRNA",
+      "role": "未入建模",
+      "decision": "4样本，条件重复不足，缺合适MRC-5未刺激组",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124780",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE124782",
+      "cell": "MRC-5/NHLF",
+      "conditions": "包含关联子研究",
+      "role": "去重登记",
+      "decision": "超系列，不能与子系列重复计作独立证据",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124782",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE305412",
+      "cell": "IMR-90",
+      "conditions": "2 ng/mL · 24 h及shRNA条件",
+      "role": "异细胞背景",
+      "decision": "61文库不是61个时间点；刺激/未刺激培养条件不同",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305412",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE17518",
+      "cell": "IMR-90",
+      "conditions": "2 ng/mL · 18 h",
+      "role": "异细胞背景",
+      "decision": "3对照+3刺激，单一终点表达芯片，不识别MRC-5时间动力学",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17518",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE43992",
+      "cell": "MRC-5",
+      "conditions": "48 h / 96 h",
+      "role": "非本轮mRNA读出",
+      "decision": "miRNA芯片，不检测五个蛋白编码基因mRNA",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43992",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "GSE297776",
+      "cell": "MRC-5",
+      "conditions": "48 h；mRNA/miRNA各3条件文库",
+      "role": "终点候选",
+      "decision": "mRNA对照、TGF、联合干预各1个文库；不是重复时间序列，不用于本轮拟合",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297776",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "Gong 2021 · 原始补充材料",
+      "cell": "MRC-5",
+      "conditions": "0/1/2/5/10 ng/mL，24 h；2 ng/mL，0/3/6/12/24/48 h",
+      "role": "新下载，质量问题待核实",
+      "decision": "剂量qPCR为ACTA2/FN1；时间序列为SIRT2蛋白。5份Excel中未发现对应Fig1F/G数值时间表；原始WB以图像提供。qPCR字段不一致，暂不拟合",
+      "url": "https://doi.org/10.3389/fphar.2021.756131",
+      "kinetic_fit_admitted": false
+    },
+    {
+      "dataset": "Wu 2020 · miR-30a/FAP",
+      "cell": "MRC-5",
+      "conditions": "TGF-β1剂量/时间实验",
+      "role": "文献候选，未获原始数值",
+      "decision": "全文声明数值需向通讯作者索取；公开补充为DOCX。本轮未从图片估读为精确测量，也未联系作者",
+      "url": "https://doi.org/10.1111/jcmm.15020",
+      "kinetic_fit_admitted": false
+    }
+  ],
+  "findings": [
+    {
+      "id": "DQ01",
+      "severity": "blocks_fit",
+      "finding": "21个孔的Cq Mean与同一Sample Name/Gene Name分组重算均值相差超过0.011 Cq",
+      "evidence_rows": [
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        31,
+        32,
+        33,
+        34,
+        35,
+        36,
+        37,
+        38,
+        39,
+        40,
+        41,
+        42,
+        43,
+        44,
+        45
+      ],
+      "interpretation": "可能包含手工字段或分组问题；原因未获核实。不擅自替换字段并声称复现原论文。"
+    },
+    {
+      "id": "DQ02",
+      "severity": "blocks_fit",
+      "finding": "10 ng/mL参考GAPDH有2个孔，其余4条件各3个孔",
+      "interpretation": "缺少的孔没有补造；表内未提供完整生物实验编号，技术孔不能当作独立生物重复。"
+    },
+    {
+      "id": "DQ03",
+      "severity": "needs_review",
+      "finding": "五条件GAPDH平均Cq跨度为1.973333",
+      "interpretation": "Cq差异可能涉及上样量、参考稳定性或其他因素；不是已经证明GAPDH被TGF调控。缺乏校准信息，不能据此取得可靠剂量参数。"
+    },
+    {
+      "id": "DQ04",
+      "severity": "readout_mismatch",
+      "finding": "0–48 h序列测量SIRT2蛋白，非M1的ACTA2/COL1A1 RNA或SIRT3/6/7",
+      "interpretation": "SIRT2不等于SIRT3/6/7。只有图像、未找到本轮需要的对应数值时间表，不能直接填入M1速率。"
+    }
+  ],
+  "qpcr": {
+    "wells": 44,
+    "groups": 15,
+    "inconsistent_cq_mean_rows": 21,
+    "cq_mean_tolerance": 0.011,
+    "reference_cq_span": 1.9733333333333327,
+    "groups_detail": [
+      {
+        "condition": "con",
+        "source_gene": "sma",
+        "n_wells": 3,
+        "recomputed_cq_mean": 27.71,
+        "stored_cq_means": [
+          27.71,
+          27.71,
+          27.71
+        ],
+        "inconsistent_source_rows": []
+      },
+      {
+        "condition": "1ng/ml",
+        "source_gene": "sma",
+        "n_wells": 3,
+        "recomputed_cq_mean": 25.8,
+        "stored_cq_means": [
+          25.8,
+          25.8,
+          25.8
+        ],
+        "inconsistent_source_rows": []
+      },
+      {
+        "condition": "2ng/ml",
+        "source_gene": "sma",
+        "n_wells": 3,
+        "recomputed_cq_mean": 24.866666666666667,
+        "stored_cq_means": [
+          24.86666667,
+          24.86666667,
+          24.86666667
+        ],
+        "inconsistent_source_rows": []
+      },
+      {
+        "condition": "5ng/ml",
+        "source_gene": "sma",
+        "n_wells": 3,
+        "recomputed_cq_mean": 24.183333333333334,
+        "stored_cq_means": [
+          24.12666667,
+          24.12666667,
+          24.06666667
+        ],
+        "inconsistent_source_rows": [
+          11,
+          12,
+          13
+        ]
+      },
+      {
+        "condition": "10ng/ml",
+        "source_gene": "sma",
+        "n_wells": 3,
+        "recomputed_cq_mean": 24.01,
+        "stored_cq_means": [
+          24.12666667,
+          24.06666667,
+          24.06666667
+        ],
+        "inconsistent_source_rows": [
+          14,
+          15,
+          16
+        ]
+      },
+      {
+        "condition": "con",
+        "source_gene": "GAPDH",
+        "n_wells": 3,
+        "recomputed_cq_mean": 15.923333333333334,
+        "stored_cq_means": [
+          15.92333333,
+          15.92333333,
+          15.92333333
+        ],
+        "inconsistent_source_rows": []
+      },
+      {
+        "condition": "1ng/ml",
+        "source_gene": "GAPDH",
+        "n_wells": 3,
+        "recomputed_cq_mean": 13.950000000000001,
+        "stored_cq_means": [
+          13.95,
+          13.95,
+          13.95
+        ],
+        "inconsistent_source_rows": []
+      },
+      {
+        "condition": "2ng/ml",
+        "source_gene": "GAPDH",
+        "n_wells": 3,
+        "recomputed_cq_mean": 15.276666666666667,
+        "stored_cq_means": [
+          15.27666667,
+          15.27666667,
+          15.27666667
+        ],
+        "inconsistent_source_rows": []
+      },
+      {
+        "condition": "5ng/ml",
+        "source_gene": "GAPDH",
+        "n_wells": 3,
+        "recomputed_cq_mean": 14.113333333333333,
+        "stored_cq_means": [
+          14.11333333,
+          14.11333333,
+          14.11333333
+        ],
+        "inconsistent_source_rows": []
+      },
+      {
+        "condition": "10ng/ml",
+        "source_gene": "GAPDH",
+        "n_wells": 2,
+        "recomputed_cq_mean": 14.129999999999999,
+        "stored_cq_means": [
+          14.13,
+          14.13
+        ],
+        "inconsistent_source_rows": []
+      },
+      {
+        "condition": "con",
+        "source_gene": "fn",
+        "n_wells": 3,
+        "recomputed_cq_mean": 17.358333333333334,
+        "stored_cq_means": [
+          25.24666667,
+          25.24666667,
+          25.24666667
+        ],
+        "inconsistent_source_rows": [
+          31,
+          32,
+          33
+        ]
+      },
+      {
+        "condition": "1ng/ml",
+        "source_gene": "fn",
+        "n_wells": 3,
+        "recomputed_cq_mean": 15.899666666666667,
+        "stored_cq_means": [
+          24.62,
+          24.62,
+          24.62
+        ],
+        "inconsistent_source_rows": [
+          34,
+          35,
+          36
+        ]
+      },
+      {
+        "condition": "2ng/ml",
+        "source_gene": "fn",
+        "n_wells": 3,
+        "recomputed_cq_mean": 15.788,
+        "stored_cq_means": [
+          26.19,
+          26.19,
+          26.19
+        ],
+        "inconsistent_source_rows": [
+          37,
+          38,
+          39
+        ]
+      },
+      {
+        "condition": "5ng/ml",
+        "source_gene": "fn",
+        "n_wells": 3,
+        "recomputed_cq_mean": 15.309,
+        "stored_cq_means": [
+          25.32666667,
+          25.32666667,
+          25.32666667
+        ],
+        "inconsistent_source_rows": [
+          40,
+          41,
+          42
+        ]
+      },
+      {
+        "condition": "10ng/ml",
+        "source_gene": "fn",
+        "n_wells": 3,
+        "recomputed_cq_mean": 15.078333333333333,
+        "stored_cq_means": [
+          25.74333333,
+          25.74333333,
+          25.74333333
+        ],
+        "inconsistent_source_rows": [
+          43,
+          44,
+          45
+        ]
+      }
+    ]
+  },
+  "direct_endpoint_coverage": [
+    {
+      "dataset": "GSE97829",
+      "dose_ng_ml": 10,
+      "time_h": 24,
+      "n_control": 3,
+      "n_tgf": 3,
+      "measured_time_zero": false,
+      "culture": "本轮已读GEO元数据未给出培养基/血清浓度",
+      "use": "真实RNA终点；保留样本元数据冲突"
+    },
+    {
+      "dataset": "GSE298860",
+      "dose_ng_ml": 10,
+      "time_h": 24,
+      "n_control": 3,
+      "n_tgf": 3,
+      "measured_time_zero": false,
+      "culture": "DMEM + 1% FBS；37°C、5% CO2；传代、密度等尚不完整",
+      "use": "真实RNA终点复核；不等于相同培养背景"
+    },
+    {
+      "dataset": "GSE225159",
+      "dose_ng_ml": 10,
+      "time_h": 48,
+      "n_control": 3,
+      "n_tgf": 3,
+      "measured_time_zero": false,
+      "culture": "生长DMEM + 10% FBS；无血清DMEM过夜后诱导；刺激期血清比例未独立确认",
+      "use": "条件性探索终点；保留mm10/GRCh38原始描述冲突"
+    }
+  ],
+  "initial_state_rule": "未刺激终点对照不是0 h；归一化基线=1属于坐标约定，不属于初值测量。",
+  "prediction_rule": "目前无通过参数校准与独立验证的MRC-5连续响应域；既有结果展示真实终点，不输出任意条件预测。",
+  "source_urls": [
+    "https://www.frontiersin.org/journals/pharmacology/articles/10.3389/fphar.2021.756131/full",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8672210/fullTextXML",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC8672210/supplementaryFiles",
+    "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC7131934/fullTextXML"
+  ],
+  "source_manifest": [
+    {
+      "file": "evidence/Gong2021.html",
+      "bytes": 747379,
+      "sha256": "c3519497381f7dded9b201736adc4cd2660ebcda511d6eee93512d7d68b4d02b"
+    },
+    {
+      "file": "evidence/Gong2021_DataSheet1.zip",
+      "bytes": 20476961,
+      "sha256": "3407454a68a0a1b3c2564e40c1875645ae76b84804f64cc615544b7733529350"
+    },
+    {
+      "file": "evidence/Gong2021_supplementary.zip",
+      "bytes": 21381881,
+      "sha256": "f82d57ed2fee3dc60d9e6eaebce517f7b550596404690566e87bcbfb84691920"
+    },
+    {
+      "file": "evidence/Gong2021_tables/Densitometric analysis of WB in Fig2A and Fig4A.xlsx",
+      "bytes": 11957,
+      "sha256": "1129358882cde9a870aa7f2ffc4904ac7eebe475546abf6ecd14a8b3158eb416"
+    },
+    {
+      "file": "evidence/Gong2021_tables/Densitometric analysis of WB in Fig3G.xlsx",
+      "bytes": 10394,
+      "sha256": "cd6c9336f7ad91aac147bfcc65679c7554769b26a58927a687b5c54499b2f290"
+    },
+    {
+      "file": "evidence/Gong2021_tables/Densitometric analysis of WB inFig3D and Fig4C.xlsx",
+      "bytes": 12325,
+      "sha256": "ef85755ac6e62bfbbc6a78d62f5e13d48b67cc064977ff3857f68446d8a96d9d"
+    },
+    {
+      "file": "evidence/Gong2021_tables/Fig 2C and Fig3E(RT-PCR).xlsx",
+      "bytes": 21389,
+      "sha256": "0e08c08d3516c9b601d801eba0237a4b07e101de7442e712699c054110b1dc4d"
+    },
+    {
+      "file": "evidence/Gong2021_tables/Fig1B(RT-PCR).xlsx",
+      "bytes": 17161,
+      "sha256": "c6a17f596944790b20ddac049a2926740add7ab1bfed702ee70a29a590a2c212"
+    },
+    {
+      "file": "evidence/Gong2021_western_blots.docx",
+      "bytes": 5482955,
+      "sha256": "f296d38f24b896bb8791d703cfea3bf504d0ef590f43d5238cdc86b6c17d4d09"
+    },
+    {
+      "file": "evidence/PMC7131934.xml",
+      "bytes": 41608,
+      "sha256": "d324e98d942887e3126c42b4a3deb33c93ef639460cf45ebe96ff361ff9c91a6"
+    },
+    {
+      "file": "evidence/PMC8672210.xml",
+      "bytes": 88057,
+      "sha256": "70467d149ec2a858bf7db61e740bf29fd16c827e63817a003e7aa5eec29fa384"
+    }
+  ],
+  "next": "完成参数可识别性推导与响应域检查；继续寻找同研究、同培养背景、含0 h与信号读出的数值时间序列。搜索为定向筛查，非穷尽检索。"
+}

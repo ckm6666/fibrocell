@@ -1,0 +1,207 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#080f1c">
+  <title>纤胞智演 · FibroCell</title>
+  <meta name="description" content="探索肺纤维化中的细胞结构与分子响应。交互三维细胞、真实RNA-seq数据与可导出的科研图谱。">
+  <link rel="icon" href="assets/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/styles.css?v=2.0.1">
+  <script defer src="assets/asset-runtime.js?v=2.0.1"></script><script defer src="assets/data.js"></script><script defer src="assets/core.js"></script><script defer src="assets/vendor/three-0.160.1.min.js"></script><script defer src="assets/cell3d.js?v=2.0.1"></script><script defer src="assets/model-data.js"></script><script defer src="assets/model-engine.js"></script><script defer src="assets/review-data.js?v=2.0.1"></script><script defer src="assets/model-workbench.js?v=2.0.1"></script><script defer src="assets/model-review.js?v=2.0.1"></script><script defer src="assets/scientific-data.js?v=2.0.1"></script><script defer src="assets/scientific-figures.js?v=2.0.1"></script><script defer src="assets/identification-data.js?v=2.1.1"></script><script defer src="assets/response-domain.js?v=2.1.1"></script><script defer src="assets/identification-workbench.js?v=2.1.1"></script><script defer src="assets/culture-data.js?v=2.2"></script><script defer src="assets/culture-engine.js?v=2.2"></script><script defer src="assets/culture-workbench.js?v=2.2"></script><script defer src="assets/nutrient-data.js?v=2.2.1"></script><script defer src="assets/nutrient-engine.js?v=2.2.1"></script><script defer src="assets/nutrient-workbench.js?v=2.2.1"></script><script defer src="assets/rna-data.js?v=2.3"></script><script defer src="assets/rna-engine.js?v=2.3"></script><script defer src="assets/rna-workbench.js?v=2.3"></script><script defer src="assets/apoptosis-data.js?v=2.4"></script><script defer src="assets/apoptosis-engine.js?v=2.4"></script><script defer src="assets/apoptosis-workbench.js?v=2.4"></script><script defer src="assets/app.js?v=2.4"></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">跳到主要内容</a>
+  <header class="topbar">
+    <a class="brand" href="#cell" aria-label="纤胞智演首页"><span class="brand-mark" aria-hidden="true"><svg viewBox="0 0 40 40"><path d="M4 24C9 7 25 4 36 16C31 32 15 37 4 24Z"/><ellipse cx="21" cy="20" rx="7" ry="5" transform="rotate(-25 21 20)"/><circle cx="22" cy="19" r="1.5"/></svg></span><span><strong>纤胞智演</strong><small>FIBROCELL / RESEARCH ATLAS</small></span></a>
+    <nav aria-label="主要导航">
+      <a href="#cell" data-route="cell" class="nav-link active">细胞图谱</a>
+      <a href="#model" data-route="model" class="nav-link">模型与证据</a>
+      <a href="#culture" data-route="culture" class="nav-link">培养与生长</a>
+      <a href="#rna" data-route="rna" class="nav-link">RNA状态</a>
+      <a href="#experiment" data-route="experiment" class="nav-link">实验与制图</a>
+      <a href="#ai" data-route="ai" class="nav-link">数据判别</a>
+    </nav>
+    <button class="outline-button small" id="open-sources">方法与资料</button>
+  </header>
+  <main id="main" tabindex="-1">
+    <section id="page-cell" class="page active" aria-labelledby="cell-heading">
+      <div class="page-heading atlas-heading"><div><span class="eyebrow">CELL BIOLOGY / LUNG FIBROSIS</span><h1 id="cell-heading">解读纤维化中的细胞响应</h1><p>交互观察肺成纤维细胞的内部结构，结合真实RNA-seq数据，理解纤维化刺激下的分子响应。</p></div><a class="editorial-link" href="#experiment">进入实验与科研制图</a></div>
+      <div class="atlas-meta"><span>MRC-5</span><span>人肺成纤维细胞</span><span>交互结构图谱</span></div>
+      <div class="cell-layout">
+        <div class="cell-canvas panel">
+          <div class="panel-top"><div><span class="eyebrow">STRUCTURAL ATLAS</span><span class="mini-title">MRC-5 · 人肺成纤维细胞</span></div><span class="label teal" id="cell-render-status" role="status">正在载入三维视图</span></div>
+          <div id="cell-drawing" class="cell3d-stage">
+            <img class="cell3d-fallback" src="assets/fibrocell-refined-overview.png" alt="WebGL不可用时显示同款三维几何的离线渲染：仅为结构示意">
+            <div class="stage-kicker"><span>肺成纤维细胞</span><small>STRUCTURAL CUTAWAY · 3D</small></div>
+            <div class="stage-views" role="group" aria-label="三维观察角度"><button type="button" id="cell-camera-overall" data-view-control>整体</button><button type="button" id="cell-camera-inside" data-view-control>内部</button><button type="button" id="cell-focus-stage" data-view-control>聚焦</button><button type="button" id="cell-fullscreen" data-view-control>全屏</button></div>
+            <div class="cell3d-annotations"><svg id="cell-label-lines" aria-hidden="true"><line data-line="nucleus"/><line data-line="nucleolus"/><line data-line="mitochondria"/><line data-line="membrane"/></svg>
+              <button class="cell3d-tag tag-nucleus" data-structure="nucleus"><i></i><span>细胞核<small>SIRT6</small></span></button>
+              <button class="cell3d-tag tag-nucleolus" data-structure="nucleolus"><i></i><span>核仁<small>SIRT7</small></span></button>
+              <button class="cell3d-tag tag-mitochondria" data-structure="mitochondria"><i></i><span>线粒体<small>SIRT3</small></span></button>
+              <button class="cell3d-tag tag-membrane" data-structure="membrane"><i></i><span>细胞膜<small>信号入口</small></span></button>
+            </div>
+            <div class="stage-hint"><span class="orbit-icon" aria-hidden="true">⟳</span><span>拖动旋转 · 滚轮 / 双指缩放</span><small>三维概念结构</small></div>
+          </div>
+          <div class="cell-view-controls"><label><input type="checkbox" id="cell-cutaway" data-view-control checked> 剖切观察</label><label><input type="checkbox" id="cell-labels-toggle" data-view-control checked> 结构标注</label><label><input type="checkbox" id="cell-autospin" data-view-control> 自动旋转</label><label class="membrane-opacity">膜不透明度<input type="range" id="cell-opacity" data-view-control min="0.08" max="0.75" step="0.01" value="0.42" aria-label="细胞膜不透明度，向右更不透明"></label></div>
+          <div class="structure-toolbar" role="group" aria-label="选择细胞结构">
+            <button data-structure="membrane" class="structure-button">细胞膜</button><button data-structure="nucleus" class="structure-button active">细胞核</button><button data-structure="nucleolus" class="structure-button">核仁</button><button data-structure="mitochondria" class="structure-button">线粒体</button><button data-structure="reticulum" class="structure-button">内质网</button><button data-structure="golgi" class="structure-button">高尔基体</button>
+          </div>
+          <div class="canvas-footer"><span>原创几何结构示意；细胞器数量、大小及位置未作显微标定。</span><button class="text-button" id="reset-cell">重置视图</button></div>
+        </div>
+        <aside class="structure-info panel" aria-live="polite"><span class="eyebrow">SELECTED STRUCTURE</span><h2 id="structure-title"></h2><p id="structure-description"></p><div class="structure-view-actions"><button id="cell-focus-structure" class="outline-button" data-view-control>聚焦此结构</button><button id="cell-save-view" class="text-button" title="导出当前三维结构，透明背景，不含网页标注" data-view-control>保存三维视图</button></div><div class="info-divider"></div><span class="mini-title">相关研究分子</span><div id="structure-genes"></div><p class="muted note">定位描述的是编码蛋白。RNA计数不会直接显示蛋白的位置或活性。</p><a class="primary-button" href="#model">查看细胞计算模型</a></aside>
+      </div>
+      <p class="cell-reference-note">结构表达参考 <a href="https://doi.org/10.1016/j.cell.2024.11.015" target="_blank" rel="noopener noreferrer">Bunne等 · Cell 2024</a> 的多尺度虚拟细胞理念，采用原创三维几何；视觉精细度不代表计算模型已完成生物学验证。</p>
+      <section class="reading-path" aria-label="从细胞到实验数据"><article><span>刺激条件</span><h2>TGF-β</h2><p>在公开实验中，对MRC-5施加10 ng/mL刺激，并在24 h采集RNA。</p></article><article><span>分子读出</span><h2>五个关注基因</h2><p>利用RNA-seq观察基因转录表达的变化，重点关注SIRT3/6/7、ACTA2和COL1A1。</p></article><article><span>数据比较</span><h2>对照与刺激</h2><p>比较两组各三个样本。表达差异帮助提出研究问题，仍需结合实验背景理解。</p></article></section>
+      <div class="section-title"><h2>从结构到分子</h2><p>三个研究线索，两个细胞响应读出。</p></div>
+      <div class="gene-grid" id="gene-cards"></div>
+    </section>
+
+    <section id="page-model" class="page" aria-labelledby="model-heading" hidden>
+      <div class="page-heading"><div><span class="eyebrow">MODEL / EVIDENCE</span><h1 id="model-heading">模型与证据</h1><p>四状态计算框架、公开数据与独立研究检验。每项结论都保留其证据来源和适用范围。</p></div><span class="version-pill">模型 v0.1 · 参数待校准</span></div>
+      <div class="model-overview"><article class="panel"><span>已实现的动态状态</span><strong>4</strong><p>受体、信号与两个RNA读出</p></article><article class="panel"><span>目标细胞动力学参数</span><strong>9 <small>项待识别</small></strong><p>另有4个初值尚未测定</p></article><article class="panel"><span>当前验证状态</span><strong class="status-text">数值检查通过</strong><p>生物学预测验证尚未完成</p></article></div>
+      <section class="panel research-review identification-review" aria-labelledby="identification-heading">
+        <div class="model-section-heading"><div><span class="eyebrow">动力学识别 · 分阶段成果 01 / 2026.11.29</span><h2 id="identification-heading">先确定：哪些真实数据可以进入拟合？</h2></div><span class="label purple">数据审计已保存</span></div>
+        <p>目标是用真实MRC-5数据识别响应速率与刺激前状态。已完成第一批数据准入核查；目前没有通过生物学验证的连续剂量、时间或培养背景预测。</p>
+        <div id="identification-audit-metrics" class="identification-metrics"></div>
+        <div class="identification-summary"><h3>新取得一套剂量/时间研究的原始材料</h3><p><a href="https://doi.org/10.3389/fphar.2021.756131" target="_blank" rel="noopener noreferrer">Gong等，2021</a>：MRC-5剂量实验覆盖0、1、2、5、10 ng/mL（24 h）；时间实验覆盖0、3、6、12、24、48 h（2 ng/mL）。两种设计测量的分子不同，不能拼接为当前五基因的剂量—时间矩阵。</p><p>原始qPCR表有44个孔，21个孔的Cq Mean与同条件同基因重算均值不一致；原因尚待核实。原文件保留，暂不估计EC50或动力学速率。</p></div>
+        <details class="model-details"><summary>查看4项原始数据核查发现</summary><div id="identification-quality"></div><p class="note">以Sample Name和Gene Name分组重算均值；差异阈值0.011 Cq。技术孔不视为独立生物重复；不修改作者原表。SIRT2蛋白时间序列不属于SIRT3/6/7。</p></details>
+        <details class="model-details"><summary>查看已分析RNA终点及培养背景</summary><div class="table-wrap"><table><caption>研究内的真实终点；各研究不是同一条时间轨迹</caption><thead><tr><th>研究</th><th>已测条件</th><th>培养信息</th><th>用途与缺口</th></tr></thead><tbody id="identification-endpoints"></tbody></table></div><p class="note">未刺激终点对照不能用作刺激前0 h实测初值。设相对基线=1属于归一化约定，不能据此宣称测得了细胞初始状态。</p></details>
+        <details class="model-details"><summary>查看16项证据登记与取舍</summary><div class="table-wrap"><table><thead><tr><th>证据</th><th>细胞与条件</th><th>当前用途</th><th>拟合准入判断</th></tr></thead><tbody id="identification-catalog"></tbody></table></div><p class="note">定向筛查记录，不是对所有公开数据的穷尽检索。候选登记不代表已完成原始数据质量审核。</p></details>
+        <p class="review-next"><strong>下一阶段：</strong>已完成可识别性与响应依据检查，见下一部分；后续继续寻找可准入的数值序列。</p>
+        <div class="review-downloads"><a class="outline-button" href="downloads/target-data-audit.json" download>完整核查 · JSON</a><a class="outline-button" href="downloads/target-evidence-catalog.csv" download>证据目录 · CSV</a><a class="outline-button" href="downloads/dynamics-audit-source.zip" download>5份原始Excel与脚本 · ZIP</a></div>
+      </section>
+      <section class="panel research-review identification-review" aria-labelledby="identifiability-heading">
+        <div class="model-section-heading"><div><span class="eyebrow">动力学识别 · 分阶段成果 02 / 2026.11.29</span><h2 id="identifiability-heading">能画出曲线，能否确定细胞的响应速度？</h2></div><span class="label purple">可识别性检验已保存</span></div>
+        <p>当前结果是“哪些量无法由现有观测唯一确定”的检验。尚未完成MRC-5的真实动力学校准。下方反例有明确公式、源数据和复算脚本。</p>
+        <details class="model-details"><summary>固定剂量下，两个受体参数无法分别识别</summary><div class="identification-summary"><h3>受体方程只看到一个参数组合</h3><p><code>a_R(L) = k_r_on × L / (K_L + L)</code></p><p>在10 ng/mL时，示例组合（K_L=2，k_r_on=1.2）与（K_L=20，k_r_on=3）都得到a_R=1。在其他参数与初值相同的前提下，四个状态的整条轨迹完全相同；换成2 ng/mL后则不同。这些数值只用于数学反例，没有拟合真实细胞。</p><p>因此，即使单剂量轨迹无噪声，也不能分别识别这两个参数。多剂量本身仍不保证成功，还需要匹配测量、观测模型与识别性检验。</p></div></details>
+        <figure class="identification-figure"><img src="figures/endpoint-nonidentifiability.svg" width="810" height="320" loading="lazy" alt="ACTA2与COL1A1：三条人为选择速率的示例函数都经过真实24小时组均值差，但在其他时刻不同。这是不可识别反例，不是响应预测。"><figcaption>黑点：GSE97829真实24 h的研究内组均值差。虚线：任意选择三种速率后构造的函数，均精确经过黑点；不是拟合速率、预测区间或独立实验结果。示例假设z(0)=0，不代表测得了M1初值。纵轴为mean(log2(CPM+1))差，不是DESeq2 log2FC。</figcaption></figure>
+        <details class="model-details"><summary>查看9项参数、4个初值各自缺少什么</summary><div class="table-wrap"><table><thead><tr><th>参数 / 初值</th><th>识别状态</th><th>当前问题</th><th>所需公开数值证据</th></tr></thead><tbody id="identification-parameters"></tbody></table></div><p class="note">只有上述固定剂量的参数组合给出了精确结构不可识别证明；其他项标记为现有观测不足。状态到RNA、信号测量的观测映射也尚未校准。</p></details>
+        <div class="response-domain-layout">
+          <form id="response-domain-form" class="control-panel response-domain-form">
+            <h3>检查所选条件的响应依据</h3>
+            <label class="field-label" for="response-kind">查询内容</label><select id="response-kind"><option value="observation">查询真实终点观测</option><option value="prediction">检查连续响应预测支持</option></select>
+            <label class="field-label" for="response-cell">细胞</label><select id="response-cell"><option value="MRC-5">MRC-5</option><option value="IMR-90">IMR-90（未校准）</option><option value="primary">原代肺成纤维细胞（未校准）</option></select>
+            <label class="field-label" for="response-context">培养方案记录（按来源查询）</label><select id="response-context"><option value="GSE97829">GSE97829 · 原24 h研究</option><option value="GSE298860">GSE298860 · 独立24 h研究</option><option value="GSE225159">GSE225159 · 48 h条件性研究</option><option value="custom">其他 / 不同培养背景</option></select>
+            <div class="response-numbers"><div><label class="field-label" for="response-dose">TGF-β（ng/mL）</label><input id="response-dose" type="number" min="0" step="any" value="10" required></div><div><label class="field-label" for="response-time">时间（h）</label><input id="response-time" type="number" min="0" step="any" value="24" required></div></div>
+            <button class="primary-button" type="submit">检查并查看依据</button><p class="note">按来源选择只查询原研究，不证明你的培养条件与它一致。未测条件不插值。GSE225159仅开放10 ng/mL、48 h刺激终点；对照采样时刻未单独核实。</p>
+          </form>
+          <div class="response-domain-output"><div id="response-domain-result" aria-live="polite"></div><button class="outline-button" id="response-domain-export" type="button" disabled>导出本次检查 · JSON</button></div>
+        </div>
+        <details class="model-details"><summary>下一阶段公开数据的准入条件</summary><ol id="identification-requirements" class="identification-requirements"></ol><p class="note">当前没有新湿实验计划。能否取得满足条件的公开数据仍未确定；在此之前保留识别失败结果，缩减模型，或继续寻找数据。</p></details>
+        <div class="review-downloads"><a class="outline-button" href="downloads/identifiability.json" download>识别性结果 · JSON</a><a class="outline-button" href="figures/endpoint-nonidentifiability.pdf" download>反例图 · PDF</a><a class="outline-button" href="figures/endpoint-nonidentifiability.svg" download>反例图 · SVG</a><a class="outline-button" href="downloads/identifiability-source.zip" download>数值与复算脚本 · ZIP</a></div>
+      </section>
+      <section class="panel research-review" aria-labelledby="review-heading">
+        <div class="model-section-heading"><div><span class="eyebrow">公开数据研究进展 · v0.2</span><h2 id="review-heading">先检验：能否预测独立研究的响应？</h2></div><span class="label purple">基线检验 · 非M1机制验证</span></div>
+        <p>将原24 h处理效应保持不变，用于两个独立研究，与“刺激后无变化”的零响应参考比较。细胞自身的动力学参数仍未拟合。</p>
+        <div id="review-baseline-cards" class="baseline-grid"></div>
+        <p class="note muted">MAE越低，两个主要读出的平均误差越小。仅评价预先指定的ACTA2与COL1A1；单位为组内平均log2(CPM+1)差，不是总体准确率。</p>
+        <details class="model-details"><summary>查看五基因观测、完整误差与方法</summary>
+          <div class="table-wrap"><table><caption>研究内TGF − 对照：mean(log2(CPM+1))差</caption><thead><tr><th>基因</th><th>原24 h效应<br>GSE97829</th><th>独立24 h观测<br>GSE298860</th><th>独立48 h观测<br>GSE225159</th></tr></thead><tbody id="review-gene-table"></tbody></table></div>
+          <figure class="review-figure"><img src="assets/five-gene-cross-study.png" width="1780" height="860" loading="lazy" alt="五基因跨研究处理效应对照。SIRT3、6、7均值降低，ACTA2及COL1A1升高；幅度随研究而异，具体数值见前表。"><figcaption>各研究分别归一化。不同研究的终点不能连接成同一批细胞的时间轨迹。</figcaption></figure>
+          <div class="table-wrap"><table><caption>ACTA2与COL1A1两项主要读出的误差</caption><thead><tr><th>研究</th><th>方法</th><th>MAE</th><th>RMSE</th></tr></thead><tbody id="review-metric-table"></tbody></table></div>
+          <p class="note">每项检验3对照、3刺激，仅用非药物、非共培养组。原始计数按全部提供特征行计算CPM，再作log2(CPM+1)；没有混合计数训练。样本标签不证明独立供体或配对。五基因方向一致是均值观测，未进行显著性或因果检验。</p>
+          <p class="note">冻结计划保留原件。24 h列名省略了组别后缀，因此在提取靶基因前另行冻结唯一OY编号_S编号的GEO样本映射澄清。两项输入、计划与澄清均有哈希；完整记录见源码包。</p>
+        </details>
+        <div class="review-annotation"><h3>44组重复ID：注释背景已澄清，原始比对仍待核实</h3><p>GENCODE v34对44组重复均存在X/Y伪常染色体区记录，五靶基因均唯一且属常染色体。三种分母政策的五基因效应最大差异为0.000255。此结果不能确定每行的X/Y来源，也不能证明原始注释版本或修复mm10 / GRCh38描述冲突。</p><p><a href="https://www.gencodegenes.org/pages/data_format.html" target="_blank" rel="noopener noreferrer">GENCODE官方格式</a> · <a href="https://useast.ensembl.org/info/genome/genebuild/human_PARS.html" target="_blank" rel="noopener noreferrer">Ensembl PAR注释</a></p></div>
+        <details class="model-details"><summary>查看13项数据取舍与资料纠正</summary><p>GSE135065是mRNA表达芯片，含24 h和5天条件；甲基化在GSE135097。原代肺细胞、IMR-90、不同剂量或miRNA数据分别登记，当前不拼接成MRC-5时间曲线。</p><div class="table-wrap model-table"><table><thead><tr><th>数据集</th><th>细胞与条件</th><th>用途</th><th>取舍依据</th></tr></thead><tbody id="review-catalog-table"></tbody></table></div></details>
+        <p class="review-next"><strong>下一步：</strong>寻找同一研究内的MRC-5时间/剂量序列与信号读出，再判断能识别哪些参数。两项已查看研究不再作为后续调参后的全新盲法留出。</p>
+        <div class="review-downloads"><a class="outline-button" href="downloads/model-review-v02.pdf" download>研究进展 · PDF</a><a class="outline-button" href="downloads/model-review-v02.xlsx" download>观测与误差 · Excel</a><a class="outline-button" href="downloads/model-review-v02-source.zip" download>原始计数与脚本 · ZIP</a></div>
+      </section>
+      <div class="panel model-architecture"><div class="model-section-heading"><div><span class="eyebrow">最小工作模型 M1</span><h2>从输入到响应的计算框架</h2></div><a class="text-link" href="downloads/cell-model-guide.pdf" target="_blank" rel="noopener">阅读构建说明</a></div><div class="model-flow"><div><small>外部输入</small><strong>TGF-β刺激</strong><span>剂量与作用时程</span></div><span class="flow-connector" aria-hidden="true">→</span><div><small>动态状态</small><strong>有效受体激活</strong><span>R_active · 待测</span></div><span class="flow-connector" aria-hidden="true">→</span><div><small>动态状态</small><strong>SMAD信号</strong><span>S_active · 待测</span></div><span class="flow-connector" aria-hidden="true">→</span><div><small>动态状态</small><strong>ACTA2 / COL1A1</strong><span>mRNA相对状态</span></div></div><p class="note muted">连线表示当前方程采用的计算依赖；中间机制与速率仍需目标细胞数据检验。模型描述群体平均响应，三维视图展示概念结构。</p><details class="model-details"><summary>查看四个状态的方程</summary><div id="model-equations" class="model-equations"></div><p class="note">当前使用有效受体与SMAD的降阶近似；受体循环、其他通路、蛋白和基质反馈尚未显式计算。</p></details></div>
+      <div class="panel solver-panel"><div class="model-section-heading"><div><span class="eyebrow">先检查方程的数值行为</span><h2>求解器检查工作台</h2></div><span class="label purple">人为检查参数</span></div><p>用一组人为设定的数值，查看刺激传递和撤除时的方程响应。目标MRC-5参数尚未识别，此工作台不生成可信的细胞实验预测。</p><div class="solver-controls"><label for="model-check-scenario">检查情景<select id="model-check-scenario"><option value="withdraw">24 h撤除输入 · 观察至48 h</option><option value="constant">持续输入 · 观察至48 h</option></select></label><button type="button" class="primary-button" id="run-model-check">运行软件检查</button><button type="button" class="outline-button" id="export-model-check" disabled>导出检查记录</button></div><details class="model-details"><summary>查看本次人为参数与初值</summary><div id="model-software-parameters" class="software-parameter-list"></div><p class="note">初值：R = 0，S = 0，两个RNA状态均为1；输入设为10 ng/mL。数值没有经过目标细胞拟合。时间单位为h，模型状态为归一化代理量。</p></details><div id="model-check-results" aria-live="polite"></div></div>
+      <div class="section-title"><h2>每个变量，都有证据与缺口</h2><p>以公开数据推进，SIRT干预分支暂不参与预测。</p></div>
+      <div class="panel evidence-panel"><div class="evidence-note"><strong>SIRT3 / SIRT6 / SIRT7</strong><p>现有MRC-5数据提供RNA终点。IMR-90、HFL1和成人原代肺细胞中的干预研究分别登记为跨背景先验，待有足够依据后接入目标细胞模型。</p></div><details class="model-details"><summary>16项输入、状态与待扩展变量</summary><div class="table-wrap model-table"><table><thead><tr><th>变量</th><th>模型角色</th><th>单位</th><th>当前证据与缺口</th><th>来源</th></tr></thead><tbody id="model-state-table"></tbody></table></div></details><details class="model-details"><summary>18条观测或机制关系及证据背景</summary><div class="table-wrap model-table"><table><thead><tr><th>关系</th><th>方向 / 效应</th><th>证据背景</th><th>解释边界</th><th>来源</th></tr></thead><tbody id="model-edge-table"></tbody></table></div></details><details class="model-details"><summary>9个待识别参数与4个待测初值</summary><div class="table-wrap model-table"><table><thead><tr><th>参数 / 初值</th><th>单位</th><th>状态</th><th>所需证据</th></tr></thead><tbody id="model-parameter-table"></tbody></table></div></details></div>
+      <div class="section-title"><h2>公开数据，按适用范围使用</h2><p>初版模型登记8个数据集；新增13项筛选与检验记录见上方研究进展。当前没有混合计数训练。</p></div><div id="model-dataset-cards" class="dataset-grid"></div>
+      <details class="panel quality-panel model-details"><summary>查看数据质量问题与处理要求</summary><div id="model-quality-list"></div></details>
+      <div class="panel validation-roadmap"><div><span class="eyebrow">当前建设路线</span><h2>公开证据、参数识别、独立检验</h2><p>重复ID的PAR注释背景已核对，最简单的跨研究效应预测已检验。接下来寻找目标细胞同一研究内的时间序列、剂量响应与信号读出；完成可识别性评估并冻结模型后，再检验新留出数据。</p><p class="note muted">当前尚未完成生物学预测验证，不能代替qPCR、WB或胶原沉积实验。只使用公开数据，不安排团队新增湿实验。</p></div><div class="model-downloads"><a href="downloads/cell-model-guide.pdf" download>构建说明 · PDF</a><a href="downloads/cell-model-workbook.xlsx" download>模型与证据工作簿 · Excel</a><a href="downloads/cell-model-source.zip" download>完整模型源码与数据 · ZIP</a><a href="downloads/cell-model-spec.json" download>模型定义 · JSON</a></div></div>
+    </section>
+
+    <section id="page-experiment" class="page" aria-labelledby="experiment-heading" hidden>
+      <div class="page-heading"><div><span class="eyebrow">EXPERIMENT / SCIENTIFIC FIGURES</span><h1 id="experiment-heading">实验与科研制图</h1><p>基于GSE97829的真实RNA-seq观测，查看全基因火山图、样本PCA与五基因表达图谱。</p></div><span class="label teal">GSE97829 · RNA-seq</span></div>
+      <div class="experiment-layout">
+        <form class="control-panel panel" id="experiment-form">
+          <div class="card-heading"><h2>实验条件</h2><button type="button" class="text-button" id="reset-experiment">重置</button></div>
+          <label class="field-label" for="cell-type">细胞类型</label><select id="cell-type"><option>MRC-5 人肺成纤维细胞</option></select>
+          <fieldset><legend>表达点图范围</legend><div class="radio-options"><label><input type="radio" name="group" value="both" checked> 两组比较</label><label><input type="radio" name="group" value="control"> 仅对照组</label><label><input type="radio" name="group" value="tgf"> 仅刺激组</label></div></fieldset>
+          <div class="fixed-field"><span>刺激条件</span><strong>TGF-β · 10 ng/mL</strong><small>对照组未添加TGF-β</small></div>
+          <fieldset><legend>观察时间</legend><div class="time-options"><label class="time-option"><input type="radio" name="time" value="24" checked> 24 h</label><label class="time-option unavailable" title="当前数据未包含48 h"><input type="radio" name="time" value="48" disabled> 48 h <small>待补数据</small></label></div></fieldset>
+          <fieldset><legend>表达点图指标 <span>可多选</span></legend><div id="gene-checkboxes" class="gene-checkboxes"></div></fieldset>
+          <p class="form-error" id="experiment-error" role="alert" hidden></p>
+          <button class="primary-button run-button" type="submit">生成实验图谱</button>
+          <p class="note muted">火山图与PCA使用完整六样本比较；所选指标和组别用于表达点图。</p>
+        </form>
+        <div class="experiment-results" id="experiment-results" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <section id="page-culture" class="page" aria-labelledby="culture-heading" hidden>
+      <div class="page-heading"><div><span class="eyebrow">CULTURE / POPULATION HISTORY</span><h1 id="culture-heading">培养条件与细胞生长</h1><p>从真实MRC-5传代记录开始，观察累积倍增随时间变化。条件改变后的生存、凋亡和分子响应仍待校准。</p></div><span class="version-pill">已接入32个真实时间点</span></div>
+      <div class="apop-intro"><span>新增参考实验 · 17个时点的营养撤除与凋亡信号</span><button class="outline-button" id="apop-jump" type="button">查看凋亡信号实验</button></div>
+      <div class="culture-layout">
+        <div class="panel culture-controls"><h2>参考培养方案</h2><label class="field-label" for="culture-medium">培养基</label><select id="culture-medium"><option value="DMEM_21885108">DMEM · 原研究21885108</option><option value="EMEM">EMEM · 其他方案</option><option value="custom">其他 / 未指定</option></select>
+          <div class="culture-input-grid"><div><label class="field-label" for="culture-temp">温度（℃）</label><input id="culture-temp" type="number" value="37" step="any"></div><div><label class="field-label" for="culture-fbs">FBS（%）</label><input id="culture-fbs" type="number" value="10" min="0" max="100" step="any"></div><div><label class="field-label" for="culture-co2">CO₂（%）</label><input id="culture-co2" type="number" value="5" min="0" max="100" step="any"></div><div><label class="field-label" for="culture-o2">O₂（%）</label><input id="culture-o2" type="number" value="5" min="0" max="100" step="any"></div></div>
+          <label class="field-label" for="culture-ph">pH记录（原研究未给出匹配值）</label><input id="culture-ph" type="number" placeholder="未记录" min="0" max="14" step="any">
+          <p class="note">当前模型为DMEM、10% FBS、37℃、5% CO₂、5% O₂下的持续传代记录。条件相符只允许查看此来源；不证明新培养具有相同进程。</p><button class="outline-button" id="culture-reset" type="button">恢复参考方案并回到起点</button>
+        </div>
+        <div class="panel culture-timeline"><div class="model-section-heading"><div><span class="eyebrow">MRC-5 / SERIAL PASSAGING</span><h2>随培养时间变化的累积倍增</h2></div><a href="https://doi.org/10.1038/s43587-024-00776-z" target="_blank" rel="noopener noreferrer">原始研究</a></div><div id="culture-plot"></div><label class="field-label" id="culture-time-label" for="culture-time">回放第0天</label><input type="range" id="culture-time" min="0" max="139" value="0" step="0.5"><div class="culture-actions"><button class="primary-button" id="culture-play" type="button" aria-pressed="false">播放参考培养进程</button><button class="outline-button" id="culture-export" type="button">保存条件与回放记录</button></div><p class="note">回放起点对应原研究第1天、实测PDL=19；不是TGF实验0 h。区间值为PCHIP插值，播放速度不代表真实时间。图中连线仅帮助阅读。</p><div id="culture-result" aria-live="polite"></div></div>
+      </div>
+      <div class="culture-limit-grid"><article class="panel"><span>存活与死亡</span><h3>尚无本轨迹的配对测量</h3><p>不由PDL推算存活率或凋亡比例。细胞停止增殖也不能直接解释为死亡。</p></article><article class="panel"><span>DNA与RNA</span><h3>等待同条件分子数据</h3><p>此记录没有每个时间点的DNA损伤、细胞周期或RNA测量。当前三维细胞仍用于结构示意。</p></article></div>
+      <details class="panel model-details"><summary>查看数据质量与经验模型检验</summary><ul id="culture-findings"></ul><p>两参数饱和经验曲线对最后6个时间点的回顾性MAE约6.115 PDL，线性参考约17.087 PDL。没有独立培养批次验证；本页使用观测和来源内插值，不把拟合参数解释为通用细胞寿命或分子速率。M1的9项参数、4个初值仍未识别。</p><div class="review-downloads"><a class="outline-button" href="figures/culture-growth.pdf" download>科研图 · PDF</a><a class="outline-button" href="figures/culture-growth.svg" download>科研图 · SVG</a><a class="outline-button" href="downloads/culture-original-rows.csv" download>原始点与排除标记 · CSV</a><a class="outline-button" href="downloads/culture-growth-source.zip" download>原始Excel与脚本 · ZIP</a></div></details>
+      <section class="panel nutrient-panel" aria-labelledby="nutrient-heading"><div class="model-section-heading"><div><span class="eyebrow">另一项独立研究 / 48 H ENDPOINT</span><h2 id="nutrient-heading">培养因子与检测读数</h2></div><a href="https://link.springer.com/article/10.1186/s13036-025-00606-9/tables/2" target="_blank" rel="noopener noreferrer">查看原表2</a></div>
+        <p>调整五种培养补充因子，查询已测配方，或计算原实验组合范围内的48 h读数近似。这是一项无血清培养研究，<strong>不与上方长期传代轨迹相连，也不共享其培养条件</strong>。</p><p class="nutrient-scope">输出为论文表内的WST-8相关响应标度。高于100%的读数不代表超过100%的细胞存活。试剂、培养基措辞和归一化参考仍待核实，暂不作为真实培养响应预测。</p>
+        <div id="nutrient-metrics" class="nutrient-metrics"></div>
+        <div class="response-domain-layout"><form id="nutrient-form" class="control-panel response-domain-form"><div id="nutrient-factors" class="culture-input-grid nutrient-factor-grid"></div><label class="field-label" for="nutrient-time">检测时间</label><select id="nutrient-time"><option value="48">48 h · 表2终点</option><option value="24">24 h · 未接入数值表</option></select><label class="field-label" for="nutrient-stimulus">额外干预</label><select id="nutrient-stimulus"><option value="none">无额外干预 · 原表背景</option><option value="tgf">额外TGF-β · 尚未校准</option></select><button class="primary-button" type="submit">计算表内经验近似</button><p class="note">各因子单独在范围内，不代表其任意组合都有数据支持。</p></form><div class="response-domain-output"><div id="nutrient-result" aria-live="polite"></div><button class="outline-button" id="nutrient-export" type="button" disabled>导出本次结果 · JSON</button></div></div>
+        <figure class="identification-figure"><img src="figures/nutrient-surface.svg" width="600" height="470" loading="lazy" alt="EGF与ITS的48小时检测读数经验曲面，其他三因子固定为5 ng/mL；红点是对应原表记录。不是存活率或细胞命运预测。"><figcaption>曲面为二次经验模型，红点为原表相应配方记录。IGF-1、IGF-2与表内PDGF-CC固定为5 ng/mL；纵轴为论文表2响应标度，不是存活率。</figcaption></figure>
+        <details class="model-details"><summary>查看分组留出结果与5项资料限制</summary><p>全部相同配方放在同一测试组。40条留出记录可评价；中心配方6条记录整体留出后，剩余训练矩阵秩20，小于21个系数，因此该折不输出估计。误差只针对可评价的40条记录，不是全部46条或独立研究的准确率。</p><ul id="nutrient-findings"></ul><figure class="identification-figure"><img src="figures/nutrient-validation.svg" width="800" height="340" loading="lazy" alt="全部46条训练拟合与40条可评价分组留出估计；六条中心记录留出后模型无法唯一识别。"></figure></details>
+        <div class="review-downloads"><a class="outline-button" href="figures/nutrient-surface.pdf" download>三维曲面 · PDF</a><a class="outline-button" href="figures/nutrient-surface.svg" download>三维曲面 · SVG</a><a class="outline-button" href="downloads/nutrient-source-and-cv.csv" download>46条原始响应与留出结果 · CSV</a><a class="outline-button" href="downloads/nutrient-response-source.zip" download>来源表与复算脚本 · ZIP</a></div>
+      </section>
+      <section class="panel apop-panel" aria-labelledby="apop-heading">
+        <div class="model-section-heading"><div><span class="eyebrow">NUTRITION / OBSERVED APOPTOTIC SIGNAL</span><h2 id="apop-heading" tabindex="-1">营养撤除与凋亡信号</h2></div><a href="https://doi.org/10.1038/s41467-022-32368-z" target="_blank" rel="noopener noreferrer">原始研究 · Figure 1E</a></div>
+        <p>回放MRC-5衍生细胞切换培养基后0–48小时的Caspase-3/7图像读出。6种细胞/培养组合、17个原时点、每组3个源数据列，共306条真实观测。</p>
+        <p class="rna-source-note">本实验的VEC是空载体对照，MYC是MYC-ERT2改造背景；两者均接受200 nM 4-OHT预处理24小时。读出是凋亡相关图像信号，<strong>不能换算成普通MRC-5的存活率或某个细胞的死亡概率</strong>，也不与上方PDL曲线、培养因子模型或RNA状态联动。</p>
+        <div class="apop-layout"><div class="apop-controls"><label class="field-label" for="apop-background">来源细胞背景</label><select id="apop-background"><option value="MYC">MYC-ERT2 · 4-OHT处理</option><option value="VEC">VEC空载体 · 4-OHT处理</option></select><label class="field-label" for="apop-medium">来源培养条件</label><select id="apop-medium"><option value="GLN_MINUS">撤除谷氨酰胺 · GLN−</option><option value="ALL">ALL · 来源完整氨基酸对照</option><option value="DMEM">DMEM · 来源培养基对照</option></select><div id="apop-result" aria-live="polite"></div><button class="outline-button" id="apop-export" type="button">导出当前原观测</button></div>
+        <div class="apop-timeline"><div class="apop-legend"><span>··· DMEM</span><span>— — ALL</span><span>━━ 撤除谷氨酰胺</span></div><div id="apop-plot"></div><label class="field-label" id="apop-time-label" for="apop-time">原观测时点 · 0 h</label><input id="apop-time" type="range" min="0" max="48" step="3" value="0"><button class="primary-button" id="apop-play" type="button" aria-pressed="false">播放原观测时点</button><p class="note">每次前进3小时，仅回放原时点。连线辅助阅读，未拟合连续动力学。纵轴随细胞背景调整；当前白色圆点为3个源值，不是3个细胞。</p><div class="table-wrap"><table><thead><tr><th>原始Excel位置</th><th>Caspase-3/7来源值</th></tr></thead><tbody id="apop-values"></tbody></table></div></div></div>
+        <details class="model-details"><summary>比较当前时点的6种来源条件</summary><div class="table-wrap"><table><thead><tr><th>来源条件</th><th>均值</th><th>源值标准差 SD</th></tr></thead><tbody id="apop-comparison"></tbody></table></div><p class="note">保留来源组别，不把17个时间点当作17次独立实验。ALL与DMEM标签分别保留，没有据此定义任意谷氨酰胺浓度。</p></details>
+        <figure class="identification-figure"><img src="figures/caspase-timecourse.svg" width="900" height="360" loading="lazy" alt="VEC和MYC-ERT2背景中DMEM、ALL与撤除谷氨酰胺的0至48小时Caspase3/7来源读数，点为观测，线为均值，阴影为源值标准差，不是存活曲线。"><figcaption>6种来源条件的描述性时间曲线。线为均值、阴影为±1 SD、淡点为源值。两面板纵轴范围不同；图像信号不等于细胞死亡比例，下降也不表示死亡细胞复活。</figcaption></figure>
+        <details class="model-details"><summary>查看背景、测量含义与6项核查记录</summary><ul id="apop-findings"></ul><p>温度、O₂、CO₂、原始谷氨酰胺浓度及本图切换后的血清比例没有在所用方法段逐项核实，保留未知。没有从惯用培养条件补填参数。三维细胞不根据这项面积信号假装发生已校准的凋亡。</p></details>
+        <div class="review-downloads"><a class="outline-button" href="downloads/apoptosis-assay.xlsx" download>306条观测与核查 · Excel</a><a class="outline-button" href="downloads/apoptosis-observations.csv" download>原值与单元格 · CSV</a><a class="outline-button" href="figures/caspase-timecourse.pdf" download>时间曲线 · PDF</a><a class="outline-button" href="figures/caspase-timecourse.svg" download>时间曲线 · SVG</a><a class="outline-button" href="downloads/apoptosis-assay-source.zip" download>复算脚本与结果 · ZIP</a><a class="text-link" href="https://static-content.springer.com/esm/art%3A10.1038%2Fs41467-022-32368-z/MediaObjects/41467_2022_32368_MOESM3_ESM.xlsx" target="_blank" rel="noopener noreferrer">完整原始工作簿 · 出版社</a></div>
+      </section>
+      <details class="panel model-details"><summary>查看跨来源材料目录及后续用途</summary><div class="table-wrap"><table><thead><tr><th>来源</th><th>用途</th><th>取得情况</th><th>适用限制</th></tr></thead><tbody id="culture-catalog"></tbody></table></div><p class="note">定向跨网站检索，不代表已穷尽全部公开资料。论文、数据目录、数值表及图像分别登记；其他方案不会自动并入同一细胞轨迹。</p></details>
+    </section>
+
+    <section id="page-rna" class="page" aria-labelledby="rna-heading" hidden>
+      <div class="page-heading"><div><span class="eyebrow">RNA STATES / GSE262856</span><h1 id="rna-heading">细胞状态与RNA观测</h1><p>切换MRC-5增殖期与复制性衰老的RNA参考状态，查看真实样本中五个关注基因及六个状态背景指标。</p></div><span class="version-pill">6个样本 · 66条RNA观测</span></div>
+      <p class="rna-source-note">独立来源背景：GEO记录DMEM、5% FBS、5% O₂、37℃；论文通用方法写10% FBS，差异未核实。本模块不与上一培养轨迹逐日联动，也不从温度或气体设置推算RNA。</p>
+      <div class="rna-layout"><aside class="panel rna-controls"><label class="field-label" for="rna-state">RNA参考状态</label><select id="rna-state"><option value="young">增殖期 · PDL30</option><option value="replicative_senescent">复制性衰老</option></select><label class="field-label" for="rna-gene">关注基因</label><select id="rna-gene"></select><label class="field-label" for="rna-scale">观察尺度</label><select id="rna-scale"><option value="log2_TPM1">log2(TPM + 1)</option><option value="TPM">来源TPM</option></select><div id="rna-current" aria-live="polite"></div><button class="outline-button" id="rna-export" type="button">导出当前状态观测</button><p class="note">TPM为相对丰度，不是每细胞RNA拷贝数。状态选择查询原研究中的观测，不生成转录或降解速率。</p></aside>
+      <div class="panel rna-observations"><div class="model-section-heading"><div><span class="eyebrow">THREE SAMPLES PER STATE</span><h2>逐样本表达与组均值</h2></div><a href="https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262856" target="_blank" rel="noopener noreferrer">GEO来源</a></div><div id="rna-gene-plot"></div><p class="note">圆点为提交样本，横线为组均值。没有将同编号样本连接为配对，也没有在此图做显著性检验。</p><div class="table-wrap"><table><thead><tr><th>当前状态样本</th><th>所选尺度数值</th></tr></thead><tbody id="rna-current-samples"></tbody></table></div></div></div>
+      <section class="panel rna-comparison"><div class="model-section-heading"><div><span class="eyebrow">OBSERVATIONS / TWO DISTINCT STATES</span><h2>状态差异不等于纤维化进展</h2></div></div><p>在这6个样本中，复制性衰老组SIRT3均值较高，ACTA2与COL1A1均值较低。它们与此前TGF-β刺激属于不同生物学比较；均值方向不代表显著性、因果作用或蛋白活性变化。</p><figure class="identification-figure"><img src="figures/rna-five-genes.svg" width="940" height="300" loading="lazy" alt="SIRT3、SIRT6、SIRT7、ACTA2、COL1A1两状态各3样本的log2(TPM+1)点图，横线为均值，没有显著性标记。"><figcaption>原项目五基因的描述性RNA观测。每个面板按该基因数值定纵轴；请结合单位和下表中的幅度阅读。</figcaption></figure>
+      <details class="model-details"><summary>查看全部11基因组均值与幅度</summary><div class="table-wrap"><table><caption>组内mean(log2(TPM+1))及衰老 − 增殖的均值差；不是DESeq2 log2FC</caption><thead><tr><th>基因</th><th>增殖期 PDL30</th><th>复制性衰老</th><th>描述性均值差</th></tr></thead><tbody id="rna-summary-table"></tbody></table></div></details></section>
+      <div class="rna-figure-grid"><figure class="panel identification-figure"><img src="figures/rna-state-heatmap.svg" width="730" height="500" loading="lazy" alt="11个基因的六样本RNA行标准化热图，Y为增殖期、S为复制性衰老。"><figcaption>逐基因行标准化的相对模式。颜色不能比较不同基因的绝对表达，也不代表差异显著性。</figcaption></figure><figure class="panel identification-figure"><img src="figures/rna-sample-pca.svg" width="580" height="410" loading="lazy" alt="六个bulk RNA样本的探索性PCA，每点为一个测序样本，不是单个细胞。"><figcaption id="rna-pca-caption"></figcaption></figure></div>
+      <details class="panel rna-quality model-details"><summary>查看数据质量、样本映射与适用范围</summary><div id="rna-findings"></div><div class="table-wrap"><table><thead><tr><th>GEO样本</th><th>提交标题</th><th>矩阵列名映射</th><th>本轮用途</th></tr></thead><tbody id="rna-mapping"></tbody></table></div><p class="note">处理的是公开的表达矩阵；本轮没有重新比对原始测序读段，也没有补齐缺失、整数化RSEM读数或计算新的差异检验p值。</p></details>
+      <section class="panel rna-downloads"><h2>数据与科研图</h2><div class="review-downloads"><a class="outline-button" href="downloads/rna-states.xlsx" download>样本、观测与核查 · Excel</a><a class="outline-button" href="downloads/rna-observations.csv" download>66条逐样本观测 · CSV</a><a class="outline-button" href="figures/rna-five-genes.pdf" download>五基因点图 · PDF</a><a class="outline-button" href="figures/rna-five-genes.svg" download>五基因点图 · SVG</a><a class="outline-button" href="figures/rna-state-heatmap.pdf" download>热图 · PDF</a><a class="outline-button" href="figures/rna-sample-pca.pdf" download>PCA · PDF</a><a class="outline-button" href="downloads/rna-states-source.zip" download>分析脚本与结果 · ZIP</a><a class="text-link" href="https://ftp.ncbi.nlm.nih.gov/geo/series/GSE262nnn/GSE262856/suppl/GSE262856_MRC5_Senescence_Transcriptomics.txt.gz" target="_blank" rel="noopener noreferrer">完整表达矩阵 · GEO</a></div><p class="note">尚未校准连续RNA变化、绝对分子数或细胞命运。M1的9项动力学参数与4个初值保持未识别。</p></section>
+    </section>
+
+    <section id="page-ai" class="page" aria-labelledby="ai-heading" hidden>
+      <div class="page-heading"><div><span class="eyebrow">CLASSIFICATION / METHODS</span><h1 id="ai-heading">表达数据的组别判别</h1><p>用逻辑回归学习五个表达特征与实验组别的关系。查看留出样本的结果及各特征贡献。</p></div><span class="label purple">留出分类演示</span></div>
+      <div class="ai-layout">
+        <form class="panel control-panel" id="ai-form">
+          <div class="card-heading"><h2>分析设置</h2><button class="text-button" id="reset-ai" type="button">重置</button></div>
+          <label class="field-label" for="ai-sample">选择内置样本</label><select id="ai-sample"></select>
+          <label class="field-label" for="ai-scheme">验证方式</label><select id="ai-scheme"><option value="leave_one_out">留一法 · 5个训练／1个测试</option><option value="replicate_label_holdout">同编号整体留出 · 4个训练／2个测试</option></select>
+          <p class="note muted" id="scheme-note">标准化只在该次训练数据上拟合，测试样本不参与拟合。</p>
+          <div class="fixed-field"><span>输入特征</span><strong>SIRT3 · SIRT6 · SIRT7<br>ACTA2 · COL1A1</strong><small>单位：log2(CPM + 1)</small></div>
+          <button type="submit" class="primary-button run-button">运行留出预测</button>
+          <p class="note muted">模型已离线训练，本页使用对应留出参数进行计算。分类标签是实验组别。</p>
+        </form>
+        <div id="ai-results" aria-live="polite"></div>
+      </div>
+      <div class="section-title"><h2>先看验证范围，再看正确数量</h2><p>仅有同一研究的六个样本，没有独立数据验证。</p></div>
+      <div class="validation-grid"><div class="panel validation-card"><span>留一法</span><strong>6 / 6</strong><p>六个样本均识别正确。每次使用其余五个样本训练。</p></div><div class="panel validation-card"><span>同编号整体留出</span><strong>6 / 6</strong><p>保守分组检查；同编号是否属于配对或共同批次尚未确认。</p></div><div class="panel validation-card limitation"><span>适用边界</span><h3>实验组别 ≠ 临床诊断</h3><p>不能把结果表述为新数据准确率100%，或解释为患者患病概率。</p></div></div>
+      <details class="panel detail-panel"><summary>查看完整逐样本结果与简单基线</summary><div id="all-predictions"></div><p class="note">留一法中，按训练多数类猜测的基线为0/6：每次留出的样本恰好属于训练折中的少数类。这不是随机猜测的准确率。按编号整体留出时，该基线为3/6；固定0.5得分参考的Brier分数为0.25。完整指标见下载资料。</p><a href="downloads/ai-validation.xlsx" download class="text-link">下载完整验证表</a></details>
+    </section>
+    <footer class="site-footer"><span>FIBROCELL / 纤胞智演</span><span>细胞结构 · 公开转录组 · 可追溯研究</span><button class="text-button" id="footer-sources">查看来源与边界</button></footer>
+  </main>
+  <dialog id="source-dialog" aria-labelledby="sources-heading"><div class="dialog-heading"><div><span class="eyebrow">SOURCES / METHODS</span><h2 id="sources-heading">数据、资料与适用范围</h2></div><button class="icon-button" id="close-sources" aria-label="关闭资料窗口">×</button></div><div id="source-content"></div></dialog>
+  <div id="toast" class="toast" role="status" hidden></div>
+  <noscript><p>此工作台需要浏览器启用JavaScript以显示细胞交互与实验数据。</p></noscript>
+</body></html>

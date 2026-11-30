@@ -1,0 +1,35 @@
+{
+  "version": "0.1",
+  "target": "MRC-5 TGFβ response",
+  "representation": "deterministic population-average proxy, not individual-cell digital twin",
+  "state_order": [
+    "R_active",
+    "S_active",
+    "M_ACTA2",
+    "M_COL1A1"
+  ],
+  "input": "prescribed TGFβ ng/mL with optional withdrawal",
+  "equations": {
+    "R_active": "k_r_on*(L/(K_L+L))*(1-R)-k_r_off*R",
+    "S_active": "k_s_on*R*(1-S)-k_s_off*S",
+    "M_ACTA2": "d_acta2*(1-M_ACTA2)+a_acta2*S",
+    "M_COL1A1": "d_col1a1*(1-M_COL1A1)+a_col1a1*S"
+  },
+  "observation_model": "not_calibrated; normalized states are not CPM, qPCR deltaCt, protein or ECM",
+  "structural_assumptions": [
+    "externally prescribed stimulus; no explicit ligand depletion",
+    "effective receptor activation; no explicit recycling",
+    "effective pooled SMAD activation; not total SMAD protein",
+    "linear extra transcription drive; other pathways not explicitly modeled",
+    "RNA baseline equilibrium at 1 only for unstimulated software check",
+    "deterministic mean; no individual-cell heterogeneity"
+  ],
+  "disabled_interventions": [
+    "SIRT3 knockdown/overexpression",
+    "SIRT6 knockdown/overexpression",
+    "SIRT7 knockdown/overexpression",
+    "drug effects"
+  ],
+  "biological_validation": "not_performed",
+  "can_replace_wet_experiment": false
+}

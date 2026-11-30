@@ -1,0 +1,25 @@
+{
+  "model": "M1_reduced_TGF_response",
+  "status": "unparameterized_target_cell",
+  "cell_context": "MRC-5",
+  "parameters": {
+    "K_L": null,
+    "k_r_on": null,
+    "k_r_off": null,
+    "k_s_on": null,
+    "k_s_off": null,
+    "d_acta2": null,
+    "a_acta2": null,
+    "d_col1a1": null,
+    "a_col1a1": null
+  },
+  "initial": {
+    "r0": null,
+    "s0": null,
+    "m_acta2_0": null,
+    "m_col1a1_0": null
+  },
+  "calibration_datasets": [],
+  "validation_datasets": [],
+  "note": "空值表示未识别，不以软件检查数值替代。"
+}

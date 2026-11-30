@@ -1,0 +1,18 @@
+{
+  "publication_title": "How to build the virtual cell with artificial intelligence: Priorities and opportunities",
+  "article_doi": "10.1016/j.cell.2024.11.015",
+  "pmc": "PMC12148494",
+  "official_xml_url": "https://www.ebi.ac.uk/europepmc/webservices/rest/PMC12148494/fullTextXML",
+  "official_xml_sha256": "d1d0fa06669c280cbbd94daa1c4388e3d234e074c01e425c29d80a8ee159f18c",
+  "checked_figures": [
+    {
+      "id": "F1",
+      "review_scope": "Multimodal state and applications diagram"
+    },
+    {
+      "id": "F2",
+      "review_scope": "Connections among biological scales and virtual instruments"
+    }
+  ],
+  "paper_figure_images_in_site": false
+}

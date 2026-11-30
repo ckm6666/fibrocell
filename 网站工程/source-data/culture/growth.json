@@ -1,0 +1,737 @@
+{
+  "version": "0.4.0",
+  "date": "2026-11-29",
+  "checkpoint": "03_culture_history",
+  "result_type": "source_trajectory_playback_and_interpolation",
+  "profile": {
+    "id": "NatAging_MRC5_passaged_PDL",
+    "cell": "MRC-5",
+    "medium": "DMEM_21885108",
+    "fbs_percent": 10,
+    "temperature_c": 37,
+    "co2_percent": 5,
+    "o2_percent": 5,
+    "passaging": "continuous_passaging",
+    "ph": null,
+    "glucose_mM": null,
+    "source_day_start": 1,
+    "source_day_end": 140,
+    "initial_pdl_observed": 19,
+    "cell_count_initial": null,
+    "culture_note": "原论文：DMEM+10% FBS+1%青链霉素；37℃、5% CO2；复制性衰老培养明确为5% O2。密度与逐次传代细节不完整。"
+  },
+  "source": {
+    "doi": "10.1038/s43587-024-00776-z",
+    "url": "https://www.nature.com/articles/s43587-024-00776-z",
+    "excel_url": "https://static-content.springer.com/esm/art%3A10.1038%2Fs43587-024-00776-z/MediaObjects/43587_2024_776_MOESM19_ESM.xlsx",
+    "file": "NatAging_extended1.xlsx",
+    "sha256": "7269a4a2e9592f24b49234b99a6e4c753aa0476b99dbfa2b86e8d127d1a58997",
+    "sheet": "Ext Fig 1 A",
+    "experiment_label": "#22",
+    "trajectory_replicates_available": 1
+  },
+  "raw_rows": [
+    {
+      "source_row": 3,
+      "source_day": 0.0,
+      "pdl": 0.0,
+      "included": false
+    },
+    {
+      "source_row": 4,
+      "source_day": 1.0,
+      "pdl": 19.0,
+      "included": true
+    },
+    {
+      "source_row": 5,
+      "source_day": 3.0,
+      "pdl": 19.75,
+      "included": true
+    },
+    {
+      "source_row": 6,
+      "source_day": 5.0,
+      "pdl": 22.0,
+      "included": true
+    },
+    {
+      "source_row": 7,
+      "source_day": 7.0,
+      "pdl": 23.4,
+      "included": true
+    },
+    {
+      "source_row": 8,
+      "source_day": 9.0,
+      "pdl": 25.0,
+      "included": true
+    },
+    {
+      "source_row": 9,
+      "source_day": 14.0,
+      "pdl": 28.0,
+      "included": true
+    },
+    {
+      "source_row": 10,
+      "source_day": 17.0,
+      "pdl": 29.8,
+      "included": true
+    },
+    {
+      "source_row": 11,
+      "source_day": 20.0,
+      "pdl": 32.5,
+      "included": true
+    },
+    {
+      "source_row": 12,
+      "source_day": 23.0,
+      "pdl": 34.14,
+      "included": true
+    },
+    {
+      "source_row": 13,
+      "source_day": 26.0,
+      "pdl": 36.5,
+      "included": true
+    },
+    {
+      "source_row": 14,
+      "source_day": 29.0,
+      "pdl": 38.5,
+      "included": true
+    },
+    {
+      "source_row": 15,
+      "source_day": 32.0,
+      "pdl": 40.4,
+      "included": true
+    },
+    {
+      "source_row": 16,
+      "source_day": 35.0,
+      "pdl": 42.0,
+      "included": true
+    },
+    {
+      "source_row": 17,
+      "source_day": 38.0,
+      "pdl": 43.8,
+      "included": true
+    },
+    {
+      "source_row": 18,
+      "source_day": 42.0,
+      "pdl": 45.7,
+      "included": true
+    },
+    {
+      "source_row": 19,
+      "source_day": 45.0,
+      "pdl": 46.85,
+      "included": true
+    },
+    {
+      "source_row": 20,
+      "source_day": 48.0,
+      "pdl": 48.96,
+      "included": true
+    },
+    {
+      "source_row": 21,
+      "source_day": 51.0,
+      "pdl": 50.83,
+      "included": true
+    },
+    {
+      "source_row": 22,
+      "source_day": 55.0,
+      "pdl": 53.01,
+      "included": true
+    },
+    {
+      "source_row": 23,
+      "source_day": 59.0,
+      "pdl": 55.12,
+      "included": true
+    },
+    {
+      "source_row": 24,
+      "source_day": 63.0,
+      "pdl": 57.3,
+      "included": true
+    },
+    {
+      "source_row": 25,
+      "source_day": 67.0,
+      "pdl": 59.1,
+      "included": true
+    },
+    {
+      "source_row": 26,
+      "source_day": 70.0,
+      "pdl": 60.6,
+      "included": true
+    },
+    {
+      "source_row": 27,
+      "source_day": 74.0,
+      "pdl": 62.3,
+      "included": true
+    },
+    {
+      "source_row": 28,
+      "source_day": 80.0,
+      "pdl": 63.6,
+      "included": true
+    },
+    {
+      "source_row": 29,
+      "source_day": 84.0,
+      "pdl": 64.59,
+      "included": true
+    },
+    {
+      "source_row": 30,
+      "source_day": 91.0,
+      "pdl": 66.7,
+      "included": true
+    },
+    {
+      "source_row": 31,
+      "source_day": 98.0,
+      "pdl": 68.03,
+      "included": true
+    },
+    {
+      "source_row": 32,
+      "source_day": 104.0,
+      "pdl": 69.5,
+      "included": true
+    },
+    {
+      "source_row": 33,
+      "source_day": 112.0,
+      "pdl": 70.02,
+      "included": true
+    },
+    {
+      "source_row": 34,
+      "source_day": 122.0,
+      "pdl": 70.27,
+      "included": true
+    },
+    {
+      "source_row": 35,
+      "source_day": 140.0,
+      "pdl": 70.36,
+      "included": true
+    }
+  ],
+  "points": [
+    {
+      "source_row": 4,
+      "source_day": 1.0,
+      "pdl": 19.0,
+      "included": true
+    },
+    {
+      "source_row": 5,
+      "source_day": 3.0,
+      "pdl": 19.75,
+      "included": true
+    },
+    {
+      "source_row": 6,
+      "source_day": 5.0,
+      "pdl": 22.0,
+      "included": true
+    },
+    {
+      "source_row": 7,
+      "source_day": 7.0,
+      "pdl": 23.4,
+      "included": true
+    },
+    {
+      "source_row": 8,
+      "source_day": 9.0,
+      "pdl": 25.0,
+      "included": true
+    },
+    {
+      "source_row": 9,
+      "source_day": 14.0,
+      "pdl": 28.0,
+      "included": true
+    },
+    {
+      "source_row": 10,
+      "source_day": 17.0,
+      "pdl": 29.8,
+      "included": true
+    },
+    {
+      "source_row": 11,
+      "source_day": 20.0,
+      "pdl": 32.5,
+      "included": true
+    },
+    {
+      "source_row": 12,
+      "source_day": 23.0,
+      "pdl": 34.14,
+      "included": true
+    },
+    {
+      "source_row": 13,
+      "source_day": 26.0,
+      "pdl": 36.5,
+      "included": true
+    },
+    {
+      "source_row": 14,
+      "source_day": 29.0,
+      "pdl": 38.5,
+      "included": true
+    },
+    {
+      "source_row": 15,
+      "source_day": 32.0,
+      "pdl": 40.4,
+      "included": true
+    },
+    {
+      "source_row": 16,
+      "source_day": 35.0,
+      "pdl": 42.0,
+      "included": true
+    },
+    {
+      "source_row": 17,
+      "source_day": 38.0,
+      "pdl": 43.8,
+      "included": true
+    },
+    {
+      "source_row": 18,
+      "source_day": 42.0,
+      "pdl": 45.7,
+      "included": true
+    },
+    {
+      "source_row": 19,
+      "source_day": 45.0,
+      "pdl": 46.85,
+      "included": true
+    },
+    {
+      "source_row": 20,
+      "source_day": 48.0,
+      "pdl": 48.96,
+      "included": true
+    },
+    {
+      "source_row": 21,
+      "source_day": 51.0,
+      "pdl": 50.83,
+      "included": true
+    },
+    {
+      "source_row": 22,
+      "source_day": 55.0,
+      "pdl": 53.01,
+      "included": true
+    },
+    {
+      "source_row": 23,
+      "source_day": 59.0,
+      "pdl": 55.12,
+      "included": true
+    },
+    {
+      "source_row": 24,
+      "source_day": 63.0,
+      "pdl": 57.3,
+      "included": true
+    },
+    {
+      "source_row": 25,
+      "source_day": 67.0,
+      "pdl": 59.1,
+      "included": true
+    },
+    {
+      "source_row": 26,
+      "source_day": 70.0,
+      "pdl": 60.6,
+      "included": true
+    },
+    {
+      "source_row": 27,
+      "source_day": 74.0,
+      "pdl": 62.3,
+      "included": true
+    },
+    {
+      "source_row": 28,
+      "source_day": 80.0,
+      "pdl": 63.6,
+      "included": true
+    },
+    {
+      "source_row": 29,
+      "source_day": 84.0,
+      "pdl": 64.59,
+      "included": true
+    },
+    {
+      "source_row": 30,
+      "source_day": 91.0,
+      "pdl": 66.7,
+      "included": true
+    },
+    {
+      "source_row": 31,
+      "source_day": 98.0,
+      "pdl": 68.03,
+      "included": true
+    },
+    {
+      "source_row": 32,
+      "source_day": 104.0,
+      "pdl": 69.5,
+      "included": true
+    },
+    {
+      "source_row": 33,
+      "source_day": 112.0,
+      "pdl": 70.02,
+      "included": true
+    },
+    {
+      "source_row": 34,
+      "source_day": 122.0,
+      "pdl": 70.27,
+      "included": true
+    },
+    {
+      "source_row": 35,
+      "source_day": 140.0,
+      "pdl": 70.36,
+      "included": true
+    }
+  ],
+  "interpolation": {
+    "method": "PCHIP_source_bound_not_forecast",
+    "knots": [
+      1.0,
+      3.0,
+      5.0,
+      7.0,
+      9.0,
+      14.0,
+      17.0,
+      20.0,
+      23.0,
+      26.0,
+      29.0,
+      32.0,
+      35.0,
+      38.0,
+      42.0,
+      45.0,
+      48.0,
+      51.0,
+      55.0,
+      59.0,
+      63.0,
+      67.0,
+      70.0,
+      74.0,
+      80.0,
+      84.0,
+      91.0,
+      98.0,
+      104.0,
+      112.0,
+      122.0,
+      140.0
+    ],
+    "coefficients": [
+      [
+        -0.046875,
+        -0.2061215753424659,
+        0.05242009132420111,
+        -0.03833333333333366,
+        0.004000000000000012,
+        0.01333333333333332,
+        -0.04442396313364047,
+        0.025768629458952013,
+        -0.022950458715596297,
+        0.00421687271840174,
+        -0.004227377560710825,
+        0.008565203859321382,
+        -0.011345473601467067,
+        0.0003318731393281843,
+        0.016852801916098847,
+        -0.027725402746520675,
+        -0.0002602328093350703,
+        0.0018444077786281543,
+        0.0010759032634032606,
+        -0.0038079968607606374,
+        0.004239949748743664,
+        -0.007098368673687134,
+        -0.005962303629004476,
+        0.0025587927410821243,
+        0.0004060071921713343,
+        -0.0020482994405601456,
+        0.0013836836014782194,
+        -0.0047115942157611185,
+        0.00019342169188364244,
+        -4.386213743705937e-05,
+        -3.400292948315879e-06
+      ],
+      [
+        0.28125,
+        0.6934931506849318,
+        -0.18634703196347085,
+        0.10333333333333439,
+        -0.040000000000000126,
+        -0.03999999999999988,
+        0.19327188940092127,
+        -0.1218117767537121,
+        0.11605137614678884,
+        -0.03099924200841623,
+        0.007269027269027006,
+        -0.040933706816059234,
+        0.04580112668675388,
+        -0.015873706365775758,
+        -0.06348899963565237,
+        0.1522150630452881,
+        -0.011748614804825697,
+        -0.016978455702218703,
+        -0.0064554195804195635,
+        0.017455180916236046,
+        -0.02770100502512532,
+        0.02967031540129572,
+        0.014789136996637947,
+        -0.028135450645116092,
+        0.00222921119284384,
+        0.018912309870737134,
+        -0.01584027026018142,
+        0.033316381773967466,
+        -0.006630311923694713,
+        -0.0007329267427842096,
+        -0.00015536723163841662
+      ],
+      [
+        0.0,
+        0.5625,
+        0.8630136986301365,
+        0.7466666666666666,
+        0.7000000000000003,
+        0.6,
+        0.7200000000000002,
+        0.680184331797235,
+        0.6450666666666667,
+        0.7217125382262997,
+        0.6495726495726493,
+        0.579047619047619,
+        0.5647058823529411,
+        0.5331848552338535,
+        0.42212511499540034,
+        0.49621676891615496,
+        0.6609212730318252,
+        0.5834032983508243,
+        0.5361072261072259,
+        0.5361072261072259,
+        0.4929648241206037,
+        0.47487437185929704,
+        0.46124031007751876,
+        0.29336283185840745,
+        0.2320870401538838,
+        0.2694090749208585,
+        0.23308139534883696,
+        0.21471910112359527,
+        0.10566350710900409,
+        0.036715481171548034,
+        0.008898305084746034
+      ],
+      [
+        19.0,
+        19.75,
+        22.0,
+        23.4,
+        25.0,
+        28.0,
+        29.8,
+        32.5,
+        34.14,
+        36.5,
+        38.5,
+        40.4,
+        42.0,
+        43.8,
+        45.7,
+        46.85,
+        48.96,
+        50.83,
+        53.01,
+        55.12,
+        57.3,
+        59.1,
+        60.6,
+        62.3,
+        63.6,
+        64.59,
+        66.7,
+        68.03,
+        69.5,
+        70.02,
+        70.27
+      ]
+    ]
+  },
+  "findings": [
+    {
+      "id": "GQ01",
+      "text": "原第0天PDL=0，第1天PDL=19；累计起点/偏移原因未知。保留原值并排除第0天，不把19 PD/日当作生理速度。"
+    },
+    {
+      "id": "GQ02",
+      "text": "32个有效时间点来自一条代表性传代记录，不能当作32个独立生物重复，也不生成独立样本置信区间。"
+    },
+    {
+      "id": "GQ03",
+      "text": "PDL是持续传代的累计倍增水平，不是倍增时间，也不能将2^PDL显示为当前培养皿细胞数。"
+    },
+    {
+      "id": "GQ04",
+      "text": "该轨迹没有逐时间的存活、凋亡或RNA配对测量；环境改变后响应未知。"
+    }
+  ],
+  "effective_curve_check": {
+    "full": {
+      "n": 32,
+      "K_pdl": 85.50592021801944,
+      "k_per_day": 0.013138330263834161,
+      "tail_MAE_pdl": 1.6667474206767874,
+      "linear_tail_MAE_pdl": 6.9914191894479885,
+      "interpretation": "经验曲线参数；非生存阈值或真实分子速率。单轨迹、已查看数据后的回顾性检验，非独立验证。"
+    },
+    "retrospective_train": {
+      "n": 26,
+      "K_pdl": 116.55955760199807,
+      "k_per_day": 0.007875460081716567,
+      "tail_MAE_pdl": 6.114774180394908,
+      "linear_tail_MAE_pdl": 17.086926873251645,
+      "interpretation": "经验曲线参数；非生存阈值或真实分子速率。单轨迹、已查看数据后的回顾性检验，非独立验证。"
+    }
+  },
+  "parameter_scope": "仅描述该传代记录的经验参数；不改写M1的9项参数、4个初值",
+  "unavailable_outputs": [
+    "live_cell_count",
+    "apoptosis_fraction",
+    "DNA_damage",
+    "RNA_timecourse",
+    "response_to_changed_environment"
+  ],
+  "catalog": [
+    {
+      "id": "C01",
+      "title": "ATCC MRC-5 CCL-171",
+      "url": "https://www.atcc.org/products/ccl-171",
+      "use": "官方培养参考",
+      "status": "已保存",
+      "limit": "推荐条件不是环境偏离后的死亡响应函数；与论文DMEM方案分开"
+    },
+    {
+      "id": "C02",
+      "title": "JCRB9008 MRC-5批次资料",
+      "url": "https://cellbank.nibn.go.jp/~cellbank/en/search_res_det.cgi?ID=549",
+      "use": "批次、倍增时间与培养差异",
+      "status": "已核查官网",
+      "limit": "官方提示倍增时间为传代中粗略测量，各批次不同；不作为统一生长常数"
+    },
+    {
+      "id": "C03",
+      "title": "Nature Aging · GD3与细胞衰老",
+      "url": "https://doi.org/10.1038/s43587-024-00776-z",
+      "use": "32点PDL培养轨迹",
+      "status": "原始Excel已取得",
+      "limit": "仅一条代表性持续传代记录；原第0天坐标异常单独保留，不换算培养皿细胞数或凋亡率"
+    },
+    {
+      "id": "C04",
+      "title": "培养基优化 · Journal of Biological Engineering",
+      "url": "https://doi.org/10.1186/s13036-025-00606-9",
+      "use": "46组培养因子配方的48 h WST-8终点",
+      "status": "原表已取得，待独立模块复核",
+      "limit": "WST-8不是存活百分比或直接细胞计数；正文有最低值行号差异及培养配方措辞问题"
+    },
+    {
+      "id": "C05",
+      "title": "Molecular Cell · ATM/氧与衰老",
+      "url": "https://doi.org/10.1016/j.molcel.2025.11.006",
+      "use": "氧/衰老机制与活细胞材料候选",
+      "status": "文献与Mendeley目录已核查",
+      "limit": "Mendeley公开目录当前是14个TIFF文件；未发现数值生长表；全文XML接口失败"
+    },
+    {
+      "id": "C06",
+      "title": "Mendeley · Stuart等原始文件",
+      "url": "https://data.mendeley.com/datasets/pcdrvkpk42/1",
+      "use": "原始影像资料目录",
+      "status": "已保存元数据",
+      "limit": "不是14个数值时间序列，不整包下载142 MB的WB图冒充生长数据"
+    },
+    {
+      "id": "C07",
+      "title": "PLOS ONE · 长期静止与衰老",
+      "url": "https://doi.org/10.1371/journal.pone.0115597",
+      "use": "接触抑制、氧条件与增殖研究",
+      "status": "文献候选",
+      "limit": "有生长/标记图；本轮未取得可直接合并的原始数值轨迹"
+    },
+    {
+      "id": "C08",
+      "title": "Frontiers · 乳酸酸化与氧环境",
+      "url": "https://doi.org/10.3389/fonc.2020.00807",
+      "use": "MRC-5计数与Annexin V/7-AAD候选",
+      "status": "数据申请限制已核实",
+      "limit": "原始数据需向作者申请；目前不能用于数值校准，未联系作者"
+    },
+    {
+      "id": "C09",
+      "title": "Fundamental Toxicological Sciences · 高糖代谢",
+      "url": "https://doi.org/10.2131/fts.2.55",
+      "use": "葡萄糖代谢背景",
+      "status": "公开文献候选",
+      "limit": "代谢结果不直接等于细胞存活或死亡时间"
+    },
+    {
+      "id": "C10",
+      "title": "MRC-5细胞周期 · HSP27",
+      "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6187643/",
+      "use": "血清撤除/恢复与周期背景",
+      "status": "后续候选",
+      "limit": "未将其他干预下的周期数据接入当前培养轨迹"
+    },
+    {
+      "id": "C11",
+      "title": "GSE262856 · 年轻与衰老RNA",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE262856",
+      "use": "同论文RNA分子状态候选",
+      "status": "已确认论文中的存储编号",
+      "limit": "年轻/衰老组别不等于每个培养日的RNA时间测量；本轮尚未做新RNA拟合"
+    }
+  ],
+  "limitations": [
+    "首个可用PDL是观察坐标初值，不代表0 h受体或RNA初值。",
+    "插值只适用于该来源1–140天内；不是未知环境响应预测。",
+    "无独立培养批次验证，不能替代真实存活或凋亡实验。"
+  ]
+}

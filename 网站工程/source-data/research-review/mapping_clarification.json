@@ -1,0 +1,69 @@
+{
+  "frozen_utc": "2026-11-28T09:24:25.404106+00:00",
+  "stage": "after header inspection; before extracting five-gene outcomes",
+  "deviation_from_initial_plan": "Full sample titles are absent from count headings. Exact OY-number_S-number tokens map uniquely to GEO sample titles. This clarification replaces only the title-matching rule; groups, genes, predictions, normalization and metrics are unchanged.",
+  "mapping": [
+    {
+      "title": "OY-25394_S2_control",
+      "gsm": "GSM9025234",
+      "group": "control",
+      "column": "star-OY-25394_S2.geneAbundanceSTAR",
+      "unique_library_token": "OY-25394_S2"
+    },
+    {
+      "title": "OY-25944_S3_control",
+      "gsm": "GSM9025235",
+      "group": "control",
+      "column": "star-OY-25944_S3.geneAbundanceSTAR",
+      "unique_library_token": "OY-25944_S3"
+    },
+    {
+      "title": "OY-25946_S4_control",
+      "gsm": "GSM9025236",
+      "group": "control",
+      "column": "star-OY-25946_S4.geneAbundanceSTAR",
+      "unique_library_token": "OY-25946_S4"
+    },
+    {
+      "title": "OY-25947_S5_tgf",
+      "gsm": "GSM9025237",
+      "group": "tgf",
+      "column": "star-OY-25947_S5.geneAbundanceSTAR",
+      "unique_library_token": "OY-25947_S5"
+    },
+    {
+      "title": "OY-25948_S6_tgf",
+      "gsm": "GSM9025238",
+      "group": "tgf",
+      "column": "star-OY-25948_S6.geneAbundanceSTAR",
+      "unique_library_token": "OY-25948_S6"
+    },
+    {
+      "title": "OY-25949_S7_tgf",
+      "gsm": "GSM9025239",
+      "group": "tgf",
+      "column": "star-OY-25949_S7.geneAbundanceSTAR",
+      "unique_library_token": "OY-25949_S7"
+    }
+  ],
+  "count_columns": [
+    "star-OY-25946_S4.geneAbundanceSTAR",
+    "star-OY-25951_S9.geneAbundanceSTAR",
+    "star-OY-25947_S5.geneAbundanceSTAR",
+    "star-OY-25948_S6.geneAbundanceSTAR",
+    "star-OY-25952_S10.geneAbundanceSTAR",
+    "star-OY-25385_S1.geneAbundanceSTAR",
+    "star-OY-25394_S2.geneAbundanceSTAR",
+    "star-OY-25955_S12.geneAbundanceSTAR",
+    "star-OY-25953_S11.geneAbundanceSTAR",
+    "star-OY-25949_S7.geneAbundanceSTAR",
+    "star-OY-25944_S3.geneAbundanceSTAR",
+    "star-OY-25950_S8.geneAbundanceSTAR"
+  ],
+  "annotation_columns": [
+    "GeneID",
+    "GeneSymbol",
+    "GeneBiotype"
+  ],
+  "raw_input_sha256": "84ae77f33be192fcbdb5bdb56250ec68ff1698e87a44eae4c2b3acc53365ed5e"
+}

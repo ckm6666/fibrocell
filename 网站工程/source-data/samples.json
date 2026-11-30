@@ -1,0 +1,224 @@
+[
+  {
+    "sample_id": "Control_rep1",
+    "geo_accession": "GSM2579109",
+    "true_label_text": "对照组",
+    "features_log2_cpm1": {
+      "SIRT3": 3.7005444232,
+      "SIRT6": 3.52397448653,
+      "SIRT7": 3.48133603188,
+      "ACTA2": 8.69882637609,
+      "COL1A1": 10.678566065
+    },
+    "held_out_predictions": {
+      "leave_one_out": {
+        "fold_id": "leave_one_out_01",
+        "predicted_label_text": "对照组",
+        "score_tgf": 0.15936034505653118,
+        "correct": true,
+        "train_n": 5,
+        "test_n": 1
+      },
+      "replicate_label_holdout": {
+        "fold_id": "replicate_label_holdout_01",
+        "predicted_label_text": "对照组",
+        "score_tgf": 0.14060426486993488,
+        "correct": true,
+        "train_n": 4,
+        "test_n": 2
+      }
+    },
+    "loo_logit_contributions": {
+      "SIRT3": -0.4903487307114131,
+      "SIRT6": -0.20328175749886968,
+      "SIRT7": -0.29467826155086474,
+      "ACTA2": -0.6520392982983968,
+      "COL1A1": -0.7013774479583288
+    }
+  },
+  {
+    "sample_id": "Control_rep2",
+    "geo_accession": "GSM2579110",
+    "true_label_text": "对照组",
+    "features_log2_cpm1": {
+      "SIRT3": 3.82694730234,
+      "SIRT6": 3.38642018238,
+      "SIRT7": 3.58543132153,
+      "ACTA2": 8.47195669496,
+      "COL1A1": 10.8654135996
+    },
+    "held_out_predictions": {
+      "leave_one_out": {
+        "fold_id": "leave_one_out_02",
+        "predicted_label_text": "对照组",
+        "score_tgf": 0.13879201469408028,
+        "correct": true,
+        "train_n": 5,
+        "test_n": 1
+      },
+      "replicate_label_holdout": {
+        "fold_id": "replicate_label_holdout_02",
+        "predicted_label_text": "对照组",
+        "score_tgf": 0.1327415027353433,
+        "correct": true,
+        "train_n": 4,
+        "test_n": 2
+      }
+    },
+    "loo_logit_contributions": {
+      "SIRT3": -0.684551758615464,
+      "SIRT6": -0.006623126464884565,
+      "SIRT7": -0.5715231073484931,
+      "ACTA2": -0.750957394727659,
+      "COL1A1": -0.5019774367503825
+    }
+  },
+  {
+    "sample_id": "Control_rep3",
+    "geo_accession": "GSM2579111",
+    "true_label_text": "对照组",
+    "features_log2_cpm1": {
+      "SIRT3": 3.87240527492,
+      "SIRT6": 3.51470340937,
+      "SIRT7": 3.54196621839,
+      "ACTA2": 8.82115998859,
+      "COL1A1": 10.6568226437
+    },
+    "held_out_predictions": {
+      "leave_one_out": {
+        "fold_id": "leave_one_out_03",
+        "predicted_label_text": "对照组",
+        "score_tgf": 0.10740500427175788,
+        "correct": true,
+        "train_n": 5,
+        "test_n": 1
+      },
+      "replicate_label_holdout": {
+        "fold_id": "replicate_label_holdout_03",
+        "predicted_label_text": "对照组",
+        "score_tgf": 0.08552264342321128,
+        "correct": true,
+        "train_n": 4,
+        "test_n": 2
+      }
+    },
+    "loo_logit_contributions": {
+      "SIRT3": -0.792381404249114,
+      "SIRT6": -0.2060875511722334,
+      "SIRT7": -0.45416199126157236,
+      "ACTA2": -0.6030781458665684,
+      "COL1A1": -0.7420904596875009
+    }
+  },
+  {
+    "sample_id": "TGF_rep1",
+    "geo_accession": "GSM2579112",
+    "true_label_text": "TGF-β刺激组",
+    "features_log2_cpm1": {
+      "SIRT3": 2.88637341222,
+      "SIRT6": 3.40346185206,
+      "SIRT7": 3.29337435161,
+      "ACTA2": 12.4099328319,
+      "COL1A1": 12.0879254596
+    },
+    "held_out_predictions": {
+      "leave_one_out": {
+        "fold_id": "leave_one_out_04",
+        "predicted_label_text": "TGF-β刺激组",
+        "score_tgf": 0.79115110430981,
+        "correct": true,
+        "train_n": 5,
+        "test_n": 1
+      },
+      "replicate_label_holdout": {
+        "fold_id": "replicate_label_holdout_01",
+        "predicted_label_text": "TGF-β刺激组",
+        "score_tgf": 0.8092016361942153,
+        "correct": true,
+        "train_n": 4,
+        "test_n": 2
+      }
+    },
+    "loo_logit_contributions": {
+      "SIRT3": 0.605499145205446,
+      "SIRT6": -0.040044951212728226,
+      "SIRT7": 0.18804381825636113,
+      "ACTA2": 0.6296376942945612,
+      "COL1A1": 0.587833654703357
+    }
+  },
+  {
+    "sample_id": "TGF_rep2",
+    "geo_accession": "GSM2579113",
+    "true_label_text": "TGF-β刺激组",
+    "features_log2_cpm1": {
+      "SIRT3": 2.9095124512,
+      "SIRT6": 3.41177225654,
+      "SIRT7": 3.27768362793,
+      "ACTA2": 12.5774884928,
+      "COL1A1": 12.3902866968
+    },
+    "held_out_predictions": {
+      "leave_one_out": {
+        "fold_id": "leave_one_out_05",
+        "predicted_label_text": "TGF-β刺激组",
+        "score_tgf": 0.859389318686675,
+        "correct": true,
+        "train_n": 5,
+        "test_n": 1
+      },
+      "replicate_label_holdout": {
+        "fold_id": "replicate_label_holdout_02",
+        "predicted_label_text": "TGF-β刺激组",
+        "score_tgf": 0.8645119929888762,
+        "correct": true,
+        "train_n": 4,
+        "test_n": 2
+      }
+    },
+    "loo_logit_contributions": {
+      "SIRT3": 0.5773804049888198,
+      "SIRT6": -0.05442458512145679,
+      "SIRT7": 0.21963592233897095,
+      "ACTA2": 0.7080005528726279,
+      "COL1A1": 0.9834207350586073
+    }
+  },
+  {
+    "sample_id": "TGF_rep3",
+    "geo_accession": "GSM2579114",
+    "true_label_text": "TGF-β刺激组",
+    "features_log2_cpm1": {
+      "SIRT3": 2.84194470152,
+      "SIRT6": 3.05752263976,
+      "SIRT7": 3.03227239548,
+      "ACTA2": 12.3484187426,
+      "COL1A1": 11.9128144395
+    },
+    "held_out_predictions": {
+      "leave_one_out": {
+        "fold_id": "leave_one_out_06",
+        "predicted_label_text": "TGF-β刺激组",
+        "score_tgf": 0.9862804016835591,
+        "correct": true,
+        "train_n": 5,
+        "test_n": 1
+      },
+      "replicate_label_holdout": {
+        "fold_id": "replicate_label_holdout_03",
+        "predicted_label_text": "TGF-β刺激组",
+        "score_tgf": 0.9828359169176908,
+        "correct": true,
+        "train_n": 4,
+        "test_n": 2
+      }
+    },
+    "loo_logit_contributions": {
+      "SIRT3": 0.6793029507243117,
+      "SIRT6": 1.714245203232829,
+      "SIRT7": 1.575355318685675,
+      "ACTA2": 0.589520036184802,
+      "COL1A1": 0.3841796958133152
+    }
+  }
+]

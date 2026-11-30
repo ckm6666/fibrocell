@@ -1,0 +1,140 @@
+{
+  "contexts": [
+    {
+      "id": "GSE97829",
+      "cell": "MRC-5",
+      "time_h": 24,
+      "observed_doses_ng_ml": [
+        0,
+        10
+      ],
+      "culture": "本轮已读GEO元数据未给出培养基/血清浓度",
+      "n_per_group": 3,
+      "genes": [
+        {
+          "gene": "SIRT3",
+          "control_mean": 3.79996566682,
+          "tgf_mean": 2.87927685498
+        },
+        {
+          "gene": "SIRT6",
+          "control_mean": 3.47503269276,
+          "tgf_mean": 3.29091891612
+        },
+        {
+          "gene": "SIRT7",
+          "control_mean": 3.53624452393,
+          "tgf_mean": 3.20111012501
+        },
+        {
+          "gene": "ACTA2",
+          "control_mean": 8.66398101988,
+          "tgf_mean": 12.4452800224
+        },
+        {
+          "gene": "COL1A1",
+          "control_mean": 10.7336007694,
+          "tgf_mean": 12.1303421987
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829",
+      "limitations": [
+        "真实RNA终点；保留样本元数据冲突",
+        "终点组均值；非连续响应预测，非实测0 h。",
+        "按来源选择仅查询原研究；不证明用户培养条件与该研究一致。"
+      ]
+    },
+    {
+      "id": "GSE298860",
+      "cell": "MRC-5",
+      "time_h": 24,
+      "observed_doses_ng_ml": [
+        0,
+        10
+      ],
+      "culture": "DMEM + 1% FBS；37°C、5% CO2；传代、密度等尚不完整",
+      "n_per_group": 3,
+      "genes": [
+        {
+          "gene": "SIRT3",
+          "control_mean": 3.8929724038722187,
+          "tgf_mean": 3.336397084005685
+        },
+        {
+          "gene": "SIRT6",
+          "control_mean": 3.179808341522888,
+          "tgf_mean": 3.12765261093874
+        },
+        {
+          "gene": "SIRT7",
+          "control_mean": 3.943284196182382,
+          "tgf_mean": 3.642024615536714
+        },
+        {
+          "gene": "ACTA2",
+          "control_mean": 7.817046321365581,
+          "tgf_mean": 10.390230571086834
+        },
+        {
+          "gene": "COL1A1",
+          "control_mean": 13.85664256672438,
+          "tgf_mean": 14.741333346367394
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298860",
+      "limitations": [
+        "真实RNA终点复核；不等于相同培养背景",
+        "终点组均值；非连续响应预测，非实测0 h。",
+        "按来源选择仅查询原研究；不证明用户培养条件与该研究一致。"
+      ]
+    },
+    {
+      "id": "GSE225159",
+      "cell": "MRC-5",
+      "time_h": 48,
+      "observed_doses_ng_ml": [
+        10
+      ],
+      "culture": "生长DMEM + 10% FBS；无血清DMEM过夜后诱导；刺激期血清比例未独立确认",
+      "n_per_group": 3,
+      "genes": [
+        {
+          "gene": "SIRT3",
+          "control_mean": 3.8388522673414496,
+          "tgf_mean": 3.483795515401247
+        },
+        {
+          "gene": "SIRT6",
+          "control_mean": 4.990312718748567,
+          "tgf_mean": 3.9001005725543116
+        },
+        {
+          "gene": "SIRT7",
+          "control_mean": 4.710891426890964,
+          "tgf_mean": 3.9627190538572994
+        },
+        {
+          "gene": "ACTA2",
+          "control_mean": 8.266317369492747,
+          "tgf_mean": 8.741986348080275
+        },
+        {
+          "gene": "COL1A1",
+          "control_mean": 11.640649005184187,
+          "tgf_mean": 14.185155014166636
+        }
+      ],
+      "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225159",
+      "limitations": [
+        "条件性探索终点；保留mm10/GRCh38原始描述冲突",
+        "终点组均值；非连续响应预测，非实测0 h。",
+        "按来源选择仅查询原研究；不证明用户培养条件与该研究一致。",
+        "未刺激DMSO对照的采样时刻未单独说明；其均值仅作该研究参考，不标为已核实48 h观测。"
+      ],
+      "control_harvest_time_unverified": true,
+      "control_metadata_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225159"
+    }
+  ],
+  "validated_prediction_domains": [],
+  "target_status": "unparameterized_target_cell"
+}

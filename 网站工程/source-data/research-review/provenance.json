@@ -1,0 +1,27 @@
+[
+  {
+    "file": "results/review_summary.json",
+    "snapshot": "summary.json",
+    "sha256": "55ec24fdd1dd6dcb363a0ec8326d528af3c2ebb0998d7a488677d464f7d5eb9c"
+  },
+  {
+    "file": "evidence/frozen_endpoint_test_plan.json",
+    "snapshot": "endpoint_plan.json",
+    "sha256": "8ed4874966623f345c613ac7ace3d0cb85f42031849a1ff5ed819e49abe2d5b9"
+  },
+  {
+    "file": "evidence/frozen_24h_followup_plan.json",
+    "snapshot": "followup_plan.json",
+    "sha256": "752c26e7220087b5bdd73ab17399ccc8384dc9705b18fbfb6c02b3c0da423b13"
+  },
+  {
+    "file": "evidence/24h_mapping_clarification.json",
+    "snapshot": "mapping_clarification.json",
+    "sha256": "8f9ca850c6c8d2f14fbdd3cc151826399445755b06bf805907ce0ef509bd598c"
+  },
+  {
+    "file": "data/PAR_duplicate_evidence.json",
+    "snapshot": "PAR_evidence.json",
+    "sha256": "e4325a426225ec19fabe37e8041d35e962048267d4d97aae2f33da47901a423a"
+  }
+]

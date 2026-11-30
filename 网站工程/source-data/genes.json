@@ -1,0 +1,168 @@
+[
+  {
+    "gene_symbol": "SIRT3",
+    "ncbi_gene_id": 23410,
+    "official_name": "sirtuin 3",
+    "chinese_label": "Sirtuin家族成员3",
+    "encoded_protein": "Sirtuin 3；NAD⁺依赖性蛋白去乙酰化酶",
+    "role": "候选调控因子｜连接线粒体稳态与纤维化研究",
+    "protein_location": "主要在线粒体；此处描述编码蛋白的常见定位，不表示SIRT3基因位于线粒体DNA。",
+    "function": "通过调节线粒体蛋白的乙酰化状态参与代谢和氧化应激应答，有助于理解细胞如何维持线粒体功能。[1]",
+    "why_selected": "原项目关注SIRT3；已有肺成纤维细胞研究将它与TGF-β诱导的肌成纤维细胞分化、氧化应激及线粒体DNA损伤联系起来，因此将其作为机制相关候选指标。[2]",
+    "literature": "一项2017年研究在人肺成纤维细胞中观察到，TGF-β1处理伴随SIRT3减少、氧化应激和纤维化相关指标增加；SIRT3过表达可减轻相关损伤并抑制分化。研究还包含小鼠实验。以上是该研究的结果，不是GSE97829的计算结论。[2]",
+    "project_use": "在MRC-5对照与刺激组中比较SIRT3的RNA表达，并与ACTA2、COL1A1的响应并列展示。它是待研究的调控线索，不是预先确认有效的早筛标志物。",
+    "ui_copy": "SIRT3编码一种主要位于线粒体的去乙酰化酶，参与代谢与氧化应激应答。本实验展示其RNA表达，不直接测量蛋白功能。",
+    "interpretation_limit": "SIRT3转录本变化不能直接代表蛋白量、去乙酰化酶活性或线粒体DNA损伤；文献中的保护作用也不能用于预填本数据中的上调或下调。",
+    "question": "如果SIRT3的RNA水平没有明显变化，能否据此断定它的蛋白活性也没有变化？",
+    "answer": "不能。表达量与蛋白活性属于不同层级，仍需相应检测。",
+    "sources": [
+      {
+        "id": "1",
+        "title": "NCBI Gene：SIRT3（人）",
+        "url": "https://www.ncbi.nlm.nih.gov/gene/23410"
+      },
+      {
+        "id": "2",
+        "title": "原始研究，2017：SIRT3、线粒体DNA损伤与肺纤维化（PMID 27815257）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27815257/",
+        "doi": "10.1152/ajplung.00188.2016"
+      }
+    ]
+  },
+  {
+    "gene_symbol": "SIRT6",
+    "ncbi_gene_id": 51548,
+    "official_name": "sirtuin 6",
+    "chinese_label": "Sirtuin家族成员6",
+    "encoded_protein": "Sirtuin 6；具有NAD⁺依赖性去乙酰化等酶活性的调控蛋白",
+    "role": "候选调控因子｜连接染色质调控与细胞应答",
+    "protein_location": "主要在细胞核，与染色质相关；绘图标注的是编码蛋白的常见位置。",
+    "function": "参与染色质调控、DNA修复和基因组稳定性维持，也与炎症及代谢调节有关。[1]",
+    "why_selected": "原项目关注SIRT6；肺成纤维细胞研究提示它可调节TGF-β相关信号和分化过程，适合与其他SIRT候选基因共同观察，但应保留细胞类型及实验条件的差异。[2]",
+    "literature": "一项2019年发表的研究使用HFL1人胎肺成纤维细胞，发现TGF-β1可使SIRT6蛋白升高；SIRT6过表达又可抑制刺激诱导的分化，并影响Smad2和NF-κB相关信号。这里的细胞是HFL1，不是本项目的MRC-5。[2]",
+    "project_use": "独立展示MRC-5中SIRT6的RNA响应。将“在某研究中有抑制分化作用”与“刺激后表达升高还是降低”作为两个问题，不把SIRT3/6/7设为同向变化。",
+    "ui_copy": "SIRT6编码一种主要位于细胞核的调控蛋白，参与染色质、DNA修复与细胞应答。表达变化和功能作用需要分别判断。",
+    "interpretation_limit": "HFL1中的蛋白结果不能直接替代MRC-5中的RNA结果；RNA增加也不意味着去乙酰化活性增强，或已经抑制了纤维化相关功能。",
+    "question": "一种蛋白具有抑制分化的作用，是否就意味着刺激后其表达一定下降？",
+    "answer": "不是。表达可能受到补偿性或其他调控，方向要由具体实验判断。",
+    "sources": [
+      {
+        "id": "1",
+        "title": "NCBI Gene：SIRT6（人）",
+        "url": "https://www.ncbi.nlm.nih.gov/gene/51548"
+      },
+      {
+        "id": "2",
+        "title": "原始研究，2019：HFL1细胞中的SIRT6与分化调控（PMID 30230565）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/30230565/",
+        "doi": "10.1002/jcb.27128"
+      }
+    ]
+  },
+  {
+    "gene_symbol": "SIRT7",
+    "ncbi_gene_id": 51547,
+    "official_name": "sirtuin 7",
+    "chinese_label": "Sirtuin家族成员7",
+    "encoded_protein": "Sirtuin 7；NAD⁺依赖性蛋白去乙酰化酶",
+    "role": "候选调控因子｜连接核内调控与纤维化研究",
+    "protein_location": "常富集于核仁，也可分布在核内其他区域；位置会随细胞背景和状态变化，不画成永远固定在核仁。[1,3]",
+    "function": "参与核糖体RNA转录、核糖体生成相关过程及染色质调控。核仁是其重要的功能场所之一。[1]",
+    "why_selected": "原项目关注SIRT7；已有患者来源肺成纤维细胞和基因干预研究提供了与纤维化相关的证据，可作为候选调控指标，并与细胞响应指标对照观察。[2]",
+    "literature": "一项2017年研究比较IPF、系统性硬化症相关肺病与对照来源的肺成纤维细胞，报告SIRT7减少；在培养细胞中，SIRT7敲低与胶原、α-SMA增加有关，过表达则降低部分相关指标。该研究涉及RNA和蛋白两类检测。[2]",
+    "project_use": "展示MRC-5中SIRT7的RNA表达，帮助提出后续问题。当前平台不据此生成基因敲低或过表达后的预测值，也不把患者来源细胞的结果当成本数据的标签。",
+    "ui_copy": "SIRT7编码一种常富集于核仁的调控蛋白，与核糖体RNA转录等过程有关。肺成纤维细胞研究提供了值得进一步检验的机制线索。",
+    "interpretation_limit": "总体RNA变化不能显示蛋白从核仁移动到何处，也不能证明SIRT7与胶原变化存在因果；已有干预证据仍需在匹配体系中评价。",
+    "question": "仅凭SIRT7与COL1A1的表达相关，能否证明SIRT7直接调控COL1A1？",
+    "answer": "不能。相关性可提出假设，直接调控需要专门的干预与机制证据。",
+    "sources": [
+      {
+        "id": "1",
+        "title": "NCBI Gene：SIRT7（人）",
+        "url": "https://www.ncbi.nlm.nih.gov/gene/51547"
+      },
+      {
+        "id": "2",
+        "title": "原始研究，2017：SIRT7与肺成纤维细胞纤维化表型（PMID 28385812）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28385812/",
+        "doi": "10.1152/ajplung.00473.2016"
+      },
+      {
+        "id": "3",
+        "title": "定位研究，2013：人SIRT7细胞内分布（PMID 23680022）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/23680022/",
+        "doi": "10.1111/febs.12346"
+      }
+    ]
+  },
+  {
+    "gene_symbol": "ACTA2",
+    "ncbi_gene_id": 59,
+    "official_name": "actin alpha 2, smooth muscle",
+    "chinese_label": "平滑肌α2肌动蛋白基因",
+    "encoded_protein": "平滑肌α2肌动蛋白；常称α-SMA（α-平滑肌肌动蛋白）",
+    "role": "细胞响应指标｜关注收缩相关表型",
+    "protein_location": "编码蛋白属于细胞内肌动蛋白骨架；α-SMA可参与肌成纤维细胞的应力纤维结构，不能把基因本身画在细胞骨架上。[1–3]",
+    "function": "编码肌动蛋白家族成员，参与细胞骨架和收缩相关功能。其表达不限于纤维化细胞，平滑肌细胞中也有重要的生理作用。[1,2]",
+    "why_selected": "α-SMA常用于评价肌成纤维细胞分化；ACTA2转录本可作为相应RNA层级的观察指标，与SIRT候选基因并列展示，帮助理解细胞受刺激后的响应。[3]",
+    "literature": "在人肺成纤维细胞的TGF-β1研究中，α-SMA被作为分化相关指标检测，研究报告其随刺激增加。该发现说明指标选择有依据，不保证每种细胞、剂量、时间点都出现同样变化。[3]",
+    "project_use": "转录组图表统一标为“ACTA2（RNA）”；只有真实蛋白实验时才标“α-SMA蛋白”。当前卡片不把ACTA2用作已验证的分化成功判据。",
+    "ui_copy": "ACTA2编码α-SMA，是观察肌成纤维细胞分化的常用相关指标。本页显示ACTA2的RNA，不能直接代表α-SMA蛋白或细胞收缩能力。",
+    "interpretation_limit": "单一指标升高不足以确认完整细胞表型；RNA增加不等于蛋白增加、应力纤维形成或收缩增强。解释时需结合其他指标及匹配的表型检测。",
+    "question": "RNA-seq显示ACTA2增加，可以直接把虚拟WB中的α-SMA条带画深吗？",
+    "answer": "不可以。WB测量的是蛋白，不能用RNA数值生成看似真实的条带。",
+    "sources": [
+      {
+        "id": "1",
+        "title": "NCBI Gene：ACTA2（人）",
+        "url": "https://www.ncbi.nlm.nih.gov/gene/59"
+      },
+      {
+        "id": "2",
+        "title": "MedlinePlus：ACTA2的名称与正常功能",
+        "url": "https://medlineplus.gov/genetics/gene/acta2/"
+      },
+      {
+        "id": "3",
+        "title": "原始研究，2017：TGF-β1刺激后α-SMA等响应（PMID 27815257）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/27815257/",
+        "doi": "10.1152/ajplung.00188.2016"
+      }
+    ]
+  },
+  {
+    "gene_symbol": "COL1A1",
+    "ncbi_gene_id": 1277,
+    "official_name": "collagen type I alpha 1 chain",
+    "chinese_label": "Ⅰ型胶原α1链基因",
+    "encoded_protein": "Ⅰ型前胶原的pro-α1(I)链，经加工参与形成成熟Ⅰ型胶原",
+    "role": "细胞响应指标｜关注细胞外基质相关表达",
+    "protein_location": "蛋白前体在细胞内合成并经历加工、分泌；成熟胶原纤维位于细胞外基质。绘图可示意细胞外胶原，而不是“细胞外的COL1A1基因”。[1,2]",
+    "function": "为Ⅰ型胶原提供α1链。常见Ⅰ型胶原由两条α1(I)链和一条由COL1A2编码的α2(I)链组成，经加工与装配形成支持组织结构的纤维。[1,2]",
+    "why_selected": "细胞外基质产生与纤维化研究密切相关，COL1A1可作为胶原相关转录响应的观察指标；与ACTA2共同展示，分别帮助理解基质相关表达和分化相关表达。[3]",
+    "literature": "在人肺成纤维细胞的SIRT7干预研究中，研究者同时观察COL1A1等转录本和胶原蛋白的变化。分开检测不同层级，有助于避免将RNA、蛋白和基质沉积当成同一结果。[3]",
+    "project_use": "标为“COL1A1（RNA）”，展示对照与刺激组的样本点和组均值。它属于响应指标，不单独用来判定患者是否患病或药物是否有效。",
+    "ui_copy": "COL1A1编码Ⅰ型胶原的一条α链，可用于观察胶原相关RNA响应。转录本变化并不直接等于成熟胶原的分泌、交联或组织沉积。",
+    "interpretation_limit": "COL1A1不是完整Ⅰ型胶原本身；其RNA量不代表全部胶原量。分泌、加工、降解与交联等过程还会影响最终基质沉积，需独立实验评价。",
+    "question": "COL1A1的RNA升高，能否直接认定细胞外胶原沉积已经增加？",
+    "answer": "不能。RNA只是一个层级，需要检测蛋白及基质沉积等后续过程。",
+    "sources": [
+      {
+        "id": "1",
+        "title": "NCBI Gene：COL1A1（人）",
+        "url": "https://www.ncbi.nlm.nih.gov/gene/1277"
+      },
+      {
+        "id": "2",
+        "title": "MedlinePlus：Ⅰ型胶原链组成与加工",
+        "url": "https://medlineplus.gov/genetics/gene/col1a1/"
+      },
+      {
+        "id": "3",
+        "title": "原始研究，2017：SIRT7干预与胶原相关指标（PMID 28385812）",
+        "url": "https://pubmed.ncbi.nlm.nih.gov/28385812/",
+        "doi": "10.1152/ajplung.00473.2016"
+      }
+    ]
+  }
+]

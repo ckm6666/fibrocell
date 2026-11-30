@@ -1,0 +1,58 @@
+[
+  {
+    "priority": "P0",
+    "question": "基线与培养背景",
+    "required": "查找既有公开刺激前及时间匹配对照；提取培养条件、批次、传代、密度、血清、基质",
+    "why": "区分时间漂移与刺激效应；约束初值",
+    "status": "missing",
+    "ownership": "医学与公开数据负责人"
+  },
+  {
+    "priority": "P0",
+    "question": "信号与RNA时间变化",
+    "required": "检索公开MRC-5早期信号/后期RNA时间序列；可追溯论文图数字化需注明读图误差与统计单位",
+    "why": "区分受体/信号时标与RNA时标；估计速率",
+    "status": "missing",
+    "ownership": "医学与公开数据建模负责人"
+  },
+  {
+    "priority": "P0",
+    "question": "剂量响应",
+    "required": "查找公开同一实验背景的多剂量与对照，记录实际单位；预留完整剂量条件",
+    "why": "约束刺激响应尺度；不能靠跨研究混合拼接剂量曲线",
+    "status": "missing",
+    "ownership": "公开数据负责人"
+  },
+  {
+    "priority": "P0",
+    "question": "独立验证",
+    "required": "冻结模型后预测未用于选择模型/参数的整组时间、剂量或新批次；尽量来自独立研究",
+    "why": "判断能否替代指定读出的探索实验",
+    "status": "not_performed",
+    "ownership": "建模负责人/导师"
+  },
+  {
+    "priority": "P1",
+    "question": "刺激撤除/恢复",
+    "required": "有明确刺激时程的撤除或阻断数据，并有匹配对照",
+    "why": "检验恢复假设，区分诱导与失活",
+    "status": "missing",
+    "ownership": "医学与公开数据建模负责人"
+  },
+  {
+    "priority": "P1",
+    "question": "SIRT因果分支",
+    "required": "查找已公开SIRT干预、效率、对照及恢复数据；蛋白与RNA分开；不安排团队新增实验",
+    "why": "建立因果边及参数，不能用相关性给敲低效果赋值",
+    "status": "other_context_prior_only",
+    "ownership": "医学与文献负责人"
+  },
+  {
+    "priority": "P2",
+    "question": "蛋白/表型",
+    "required": "寻找公开RNA与蛋白配对时间序列；胶原加工、分泌、沉积读出需明确；无数据则延期",
+    "why": "决定哪些WB或表型测定可被支持",
+    "status": "missing",
+    "ownership": "医学与文献负责人"
+  }
+]

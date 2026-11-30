@@ -1,0 +1,67 @@
+[
+  {
+    "key": "states",
+    "source": "data/state_variables.json",
+    "sha256": "b6460b03c1eba9117b8e497bace4af5917b0b8f791138cec28c43f63e8c5c32d"
+  },
+  {
+    "key": "edges",
+    "source": "data/mechanism_edges.json",
+    "sha256": "5d3bdacf66151f9b9378a768ed01b006a68d19d6df6cc818fc59d95e41bb7f8b"
+  },
+  {
+    "key": "sources",
+    "source": "data/sources.json",
+    "sha256": "957c3a5bf02f50c24c1f415d2ea673c582a9e7ee5bb0f13040d05e1cc6872437"
+  },
+  {
+    "key": "samples",
+    "source": "data/sample_audit.json",
+    "sha256": "74a6d4bc7bd786959537cceb5e7592f2878cdcd5286d7c13fb883c7b52009e53"
+  },
+  {
+    "key": "parameter_gaps",
+    "source": "data/parameter_gaps.json",
+    "sha256": "1125450434a4e18149c65f74a9004298d606e76cb525ae2b4234bf1968ba95be"
+  },
+  {
+    "key": "acquisition_plan",
+    "source": "data/data_acquisition_plan.json",
+    "sha256": "ff3344a478d1fdc4ce971d1bdfeedeaaf54b083b6e04be6857335b3b3805d987"
+  },
+  {
+    "key": "quality_findings",
+    "source": "evidence/data_quality_findings.json",
+    "sha256": "b9467e4ce1ae542811aa4b54e25266b245e93a14459d6effb0fdd60c1d530e81"
+  },
+  {
+    "key": "spec",
+    "source": "model/model_spec.json",
+    "sha256": "068996a7a71c07af4c5017a53a375d7169c04296a0be371dce2652764d5d8fe0"
+  },
+  {
+    "key": "validation",
+    "source": "model/validation_plan.json",
+    "sha256": "cecc02f362aa4a36323ba3a3c5c1806d3352f9ac7774f6c3f935eec93a1fa5a1"
+  },
+  {
+    "key": "target_profile",
+    "source": "model/parameters_mrc5_template.json",
+    "sha256": "9b2df831bee0276059a6df4324b5720ddeae6505406cca82c8ba5d46425beee6"
+  },
+  {
+    "key": "software_profile",
+    "source": "model/parameters_software_check.json",
+    "sha256": "bd8759ea72c13611f2e808f2f87affc6626ac922d4b0b436f784a3f69b69d499"
+  },
+  {
+    "key": "verification",
+    "source": "results/numerical_verification.json",
+    "sha256": "d727aaa40d3a49e92a3cd90385846aa655191bd6fafca70e98153e8347b3dbbf"
+  },
+  {
+    "key": "holdout_quality",
+    "source": "evidence/GSE225159_prevalidation_quality.json",
+    "sha256": "63d1e97e0db0afcc6c564326b73882c2521b7e492e6b72f465c1121e4bddb94c"
+  }
+]

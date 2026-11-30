@@ -1,0 +1,13 @@
+{
+  "raw_count_and_plan_hashes": "passed",
+  "Wald_P_recalculation": "passed",
+  "BH_adjustment_max_absolute_error": 1.4059586828096826e-12,
+  "PCA_scores_reconstruction_max_error": 3.552713678800501e-14,
+  "PCA_input_reconstruction_max_error": 1.6431300764452317e-14,
+  "PCA_variance_recalculation": "passed",
+  "heatmap_row_standardization": "passed",
+  "original_CPM_readout_recalculation": "passed",
+  "static_exports": "30 files checked; PNG metadata 600 dpi; SVG/PDF included",
+  "browser_interaction_QA": "not_performed",
+  "virtual_cell_model_biologically_validated": false
+}

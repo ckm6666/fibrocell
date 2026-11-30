@@ -1,0 +1,15 @@
+{
+  "reported_symptoms": [
+    "unstyled HTML",
+    "default browser controls",
+    "broken image",
+    "route script not observed running"
+  ],
+  "source_archive_before_fix": "contained CSS, scripts and images",
+  "native_saved_screenshot_before_fix": "styled v6 observed",
+  "unauthenticated_HTTP_probe": "401 on root and resources; expected gate response, does not establish authenticated user request status",
+  "exact_user_side_root_cause": "not observed; independent resource loading failure is visible",
+  "mitigation": "self-contained main display and non-ZIP exports; no site audience or auth changes",
+  "browser_tool_error": "gaas-browser node_repl sandbox cannot be disabled",
+  "publication_after_fix": "pending"
+}

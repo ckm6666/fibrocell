@@ -1,0 +1,9 @@
+{
+  "name": "three",
+  "version": "0.160.1",
+  "source": "https://cdn.jsdelivr.net/npm/three@0.160.1/build/three.min.js",
+  "sha256": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa",
+  "license": "MIT",
+  "license_source": "https://raw.githubusercontent.com/mrdoob/three.js/r160/LICENSE",
+  "usage": "classic local bundle; no CDN required at runtime"
+}

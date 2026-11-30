@@ -1,0 +1,412 @@
+{
+  "delivery": "self_contained_entry",
+  "origin": "https://fibrocell-lab-2026.thankfultetra4.chatgpt.site/",
+  "static_directory": ".output/public",
+  "critical_network_dependencies": 0,
+  "embedded_files": 71,
+  "inline_programs": [
+    "assets/asset-runtime.js",
+    "assets/data.js",
+    "assets/core.js",
+    "assets/vendor/three-0.160.1.min.js",
+    "assets/cell3d.js",
+    "assets/model-data.js",
+    "assets/model-engine.js",
+    "assets/review-data.js",
+    "assets/model-workbench.js",
+    "assets/model-review.js",
+    "assets/scientific-data.js",
+    "assets/scientific-figures.js",
+    "assets/identification-data.js",
+    "assets/response-domain.js",
+    "assets/identification-workbench.js",
+    "assets/culture-data.js",
+    "assets/culture-engine.js",
+    "assets/culture-workbench.js",
+    "assets/nutrient-data.js",
+    "assets/nutrient-engine.js",
+    "assets/nutrient-workbench.js",
+    "assets/rna-data.js",
+    "assets/rna-engine.js",
+    "assets/rna-workbench.js",
+    "assets/apoptosis-data.js",
+    "assets/apoptosis-engine.js",
+    "assets/apoptosis-workbench.js",
+    "assets/app.js"
+  ],
+  "inline_stylesheets": [
+    "assets/styles.css"
+  ],
+  "static_inline_images": 9,
+  "embedded_file_integrity": [
+    {
+      "file": "assets/fibroblast-illustration.png",
+      "bytes": 1151087,
+      "sha256": "c43df1887a3da6f681a979c1851889e03e3aa447b6fa30c60fc761a3c16e48dd"
+    },
+    {
+      "file": "assets/fibrocell-refined-overview.png",
+      "bytes": 1406117,
+      "sha256": "308a0172d5a1cf3a3ed531d7c081440fbc00d88d26a69f7207c7942c3920e03b"
+    },
+    {
+      "file": "assets/five-gene-cross-study.png",
+      "bytes": 80708,
+      "sha256": "3cedaed801a744589f166fe47a74444a63995ecd9c0bc10c4f4c5f21aea65ec2"
+    },
+    {
+      "file": "assets/icon.svg",
+      "bytes": 343,
+      "sha256": "a49d02edafc6ba1de38125005ed0c710f6c25fbec06369f725a1266af10c505b"
+    },
+    {
+      "file": "figures/caspase-timecourse.pdf",
+      "bytes": 60509,
+      "sha256": "74ff939b87441a4fb1174323f661da522b0b391b6676e2bcd89dde11c6e5c357"
+    },
+    {
+      "file": "figures/caspase-timecourse.svg",
+      "bytes": 95247,
+      "sha256": "d094b4d798b839825272ddbc131cc9207e7d59c06d4d200d2c4ea8e5c6724f8c"
+    },
+    {
+      "file": "figures/culture-growth.pdf",
+      "bytes": 16946,
+      "sha256": "b89dd33880729dad179e3283c819dced1d2486cdf437eb6842665b9f169487bb"
+    },
+    {
+      "file": "figures/culture-growth.svg",
+      "bytes": 26240,
+      "sha256": "f23d8d9919b2637e0ca033751cecfe56c41700dcb2349145c7a41a4d985864de"
+    },
+    {
+      "file": "figures/endpoint-nonidentifiability.pdf",
+      "bytes": 20856,
+      "sha256": "854b69ef2c3fddbdd58cef60fd4630828388ee80d73179ee48073012f5b5782c"
+    },
+    {
+      "file": "figures/endpoint-nonidentifiability.svg",
+      "bytes": 29130,
+      "sha256": "93974d5fa8d36d712e0dcde207f3b6ae0647d597b203920a6d70de2979174e01"
+    },
+    {
+      "file": "figures/expression.pdf",
+      "bytes": 23352,
+      "sha256": "629619646cdd123fcba9a174a259f1f57eaf6eda24b3c82fecb65e67c8f014c6"
+    },
+    {
+      "file": "figures/expression.png",
+      "bytes": 288150,
+      "sha256": "423d60d1f64e9d5b3eadc5aa30c8358a73143105b67c77914fed4e78bbf012d7"
+    },
+    {
+      "file": "figures/expression.svg",
+      "bytes": 32866,
+      "sha256": "63963add8b094106446d14382f7aa0dcd4223170d33387f575110fcf8786a340"
+    },
+    {
+      "file": "figures/heatmap.pdf",
+      "bytes": 57103,
+      "sha256": "68a8dbd4f8e1e7dd57b2806f69bddee9e12f93e7461b7dea3d55fea7e45bf547"
+    },
+    {
+      "file": "figures/heatmap.png",
+      "bytes": 195077,
+      "sha256": "4608324f6937de41a994eebee63d142e936862153e17d9a2cbad7e0e4ae311c8"
+    },
+    {
+      "file": "figures/heatmap.svg",
+      "bytes": 48079,
+      "sha256": "8c85f115a459c33f29f5c5d666c44374c64325bd40469a67fb28740d103517d6"
+    },
+    {
+      "file": "figures/nutrient-surface.pdf",
+      "bytes": 50793,
+      "sha256": "024c5c3a8496782c8d52f643d0449ee735cd77cf87893533fc8d2124df3afb46"
+    },
+    {
+      "file": "figures/nutrient-surface.svg",
+      "bytes": 235156,
+      "sha256": "0d9e088e6e8fb4de11678d42769e7157e8a27a61994ceed4557f07daef1252e6"
+    },
+    {
+      "file": "figures/nutrient-validation.pdf",
+      "bytes": 15062,
+      "sha256": "b13d02d73cebb27433365d0045cf387102c3489f39542e6a618cf412f6be26a5"
+    },
+    {
+      "file": "figures/nutrient-validation.svg",
+      "bytes": 29014,
+      "sha256": "2bdb97b3989c9db0d0987afe5abe5b0c97d8aa5b47099e339ab2856d58b5b6b3"
+    },
+    {
+      "file": "figures/pca-2d.pdf",
+      "bytes": 14713,
+      "sha256": "b4dd717e2d54f7c6d98300124ba5f5e47149ea2b419aa54579951742e40983e2"
+    },
+    {
+      "file": "figures/pca-2d.png",
+      "bytes": 199890,
+      "sha256": "19c9b637ba19bb5377832c84bf15793dd4cb59fae89d6778b83d4aba962bf13b"
+    },
+    {
+      "file": "figures/pca-2d.svg",
+      "bytes": 13059,
+      "sha256": "1cb531670af9cb796a113a7ba02e5a113e3cc3159923a3cbedc4062b3b7dd1f3"
+    },
+    {
+      "file": "figures/pca-3d.pdf",
+      "bytes": 16761,
+      "sha256": "bb60621be311245b0d07c1143df511972a358603312b83f9871412c97f736f4c"
+    },
+    {
+      "file": "figures/pca-3d.png",
+      "bytes": 730386,
+      "sha256": "ab145cff609250a5d7b016f91ed34d96a9b9ae145a3e583121afa4b3b82b6bd3"
+    },
+    {
+      "file": "figures/pca-3d.svg",
+      "bytes": 18697,
+      "sha256": "bc4921f161b822c88c84fc379735bf60fc4c83653de3eb8733462517966c02bc"
+    },
+    {
+      "file": "figures/rna-five-genes.pdf",
+      "bytes": 17795,
+      "sha256": "1205d685314ff3f1d4fcb8e3ef6f6dc55933cc928406a46c09cf3e876e7ca859"
+    },
+    {
+      "file": "figures/rna-five-genes.svg",
+      "bytes": 29471,
+      "sha256": "d60ce90df4c3885ca5b70bfb474ccd3b2f6ba4888684f58c329debcf094583f2"
+    },
+    {
+      "file": "figures/rna-sample-pca.pdf",
+      "bytes": 13902,
+      "sha256": "fb377cec0323a0d6e28c74019ef2c0c6163992d10d92a21ac8b64c9e27813e37"
+    },
+    {
+      "file": "figures/rna-sample-pca.svg",
+      "bytes": 11227,
+      "sha256": "0bafe33cf94650836d847638f665610c8b79e4aa0a7ec94b588ffc724f78acbb"
+    },
+    {
+      "file": "figures/rna-state-heatmap.pdf",
+      "bytes": 70921,
+      "sha256": "b1b023f5ee34752f42903762664dd16b6c6218cebbc5f88d682f4756f85194a7"
+    },
+    {
+      "file": "figures/rna-state-heatmap.svg",
+      "bytes": 75781,
+      "sha256": "b79b33ed3e3cea06cead19ec958d7b202185e895c526e1244235da5355d5a805"
+    },
+    {
+      "file": "figures/volcano.pdf",
+      "bytes": 612316,
+      "sha256": "e2bbe251a8a78ab4135f8290585b1ca3fcb6a9ab8375f41010df1661e5f99369"
+    },
+    {
+      "file": "figures/volcano.png",
+      "bytes": 1096129,
+      "sha256": "c0ace66fd778b354d8fa373bcc82f29e4d94a23758db64031cbe9a8488c29aae"
+    },
+    {
+      "file": "figures/volcano.svg",
+      "bytes": 4452175,
+      "sha256": "106ef94f8e944bb9a185034fbbaa4f6973d4f11520801a78f9a1da9e9557dd4c"
+    },
+    {
+      "file": "downloads/PCA-sample-scores.csv",
+      "bytes": 416,
+      "sha256": "01f9ff7bcb885a660167aac2eae4e7a4e0cbe9c1c1410c26b7f58f4d55b81652"
+    },
+    {
+      "file": "downloads/ai-validation.xlsx",
+      "bytes": 24020,
+      "sha256": "59a6753db9add7ab8f41bc0bbd14464f5033d7f1638e093c7fc3f912ac22a2cb"
+    },
+    {
+      "file": "downloads/apoptosis-assay.json",
+      "bytes": 150421,
+      "sha256": "13d3a9976e405c3c2b10c94bb76fcc39999ae1abb83c288e15c208070776e5ef"
+    },
+    {
+      "file": "downloads/apoptosis-assay.xlsx",
+      "bytes": 31277,
+      "sha256": "3fe03d510d9da36b93e1bdc28cc450d3bf7d15b2b835fc6c9237e375e43581fb"
+    },
+    {
+      "file": "downloads/apoptosis-observations.csv",
+      "bytes": 28453,
+      "sha256": "cbfd6465a4c57260be969fce0beba13d995fe113cff616d80509a27fddcfdacb"
+    },
+    {
+      "file": "downloads/apoptosis-summary.csv",
+      "bytes": 7230,
+      "sha256": "017e4948908e4ad45c7d033eae13a330d2b89995cb8ab1fa59bdcb7913fea0f1"
+    },
+    {
+      "file": "downloads/cell-mechanism-edges.csv",
+      "bytes": 3194,
+      "sha256": "c43c912695caf1e1218a37b82a4a82c608a7d09d66f3f6ef1c44203ebcab7068"
+    },
+    {
+      "file": "downloads/cell-model-guide.pdf",
+      "bytes": 158508,
+      "sha256": "78a7ea7b001450f917fd32486449c50d7f923a436b4cdf6d67fd19fa22cb6fc5"
+    },
+    {
+      "file": "downloads/cell-model-spec.json",
+      "bytes": 1314,
+      "sha256": "068996a7a71c07af4c5017a53a375d7169c04296a0be371dce2652764d5d8fe0"
+    },
+    {
+      "file": "downloads/cell-model-workbook.xlsx",
+      "bytes": 38595,
+      "sha256": "4779fde41eca711c10c95286401969a4b3a4bf7c465fbd77ad6bf0c910831a0c"
+    },
+    {
+      "file": "downloads/cell-state-variables.csv",
+      "bytes": 3222,
+      "sha256": "2604522b7f3278f6619b1379ff461506eefb32732f4e4e6fa7eb100673683df2"
+    },
+    {
+      "file": "downloads/culture-growth.json",
+      "bytes": 17528,
+      "sha256": "b6da755e65e78d2d6fa1b4164cc869bd05100f002b7ba9b5e264792c9fae85e1"
+    },
+    {
+      "file": "downloads/culture-original-rows.csv",
+      "bytes": 669,
+      "sha256": "401b862d903ed36a5f6bae0987156ca34bec00063c703dbceff65302d13625d1"
+    },
+    {
+      "file": "downloads/differential-expression.csv",
+      "bytes": 2322505,
+      "sha256": "a896bdaeac1e187354449f7629ed397570680da18868fd3eb77080c0b2f4bc8a"
+    },
+    {
+      "file": "downloads/endpoint-equivalent-curves.csv",
+      "bytes": 98125,
+      "sha256": "1ad99e24e180ac84ff840ee86b0ee8d170b9589ef6e0fd3eb714092b608cb035"
+    },
+    {
+      "file": "downloads/experiment-card.pdf",
+      "bytes": 190043,
+      "sha256": "51559173d3945a4a435f95dfd03f43e05ec5da321621bc476ddd7f27593daa31"
+    },
+    {
+      "file": "downloads/expression-long.csv",
+      "bytes": 3207,
+      "sha256": "86bc7dbe3f64b2b9811438287c09690c9e835becc22a445889bf75fa67262e91"
+    },
+    {
+      "file": "downloads/expression.xlsx",
+      "bytes": 18706,
+      "sha256": "976a0eef870e4ef24f71b4b7ad3b7ea4dbfcb5c7b5725c3b50cb3875bf825ebe"
+    },
+    {
+      "file": "downloads/five-gene-CPM.csv",
+      "bytes": 2098,
+      "sha256": "3f41c551676a19da4bfca2e524ca297c2e1712db3b38e5ab05e4183eb015fe4e"
+    },
+    {
+      "file": "downloads/five-gene-VST.csv",
+      "bytes": 1700,
+      "sha256": "6d3283f6e1fec66f7f41d7292eafb538849f3292f05d29715080f03ede2e7da1"
+    },
+    {
+      "file": "downloads/gene-cards.pdf",
+      "bytes": 398812,
+      "sha256": "1d0d042eaf3b1195f5ed6339d94a0b9c4c47f23c5937d858f8e1cd99a658c76f"
+    },
+    {
+      "file": "downloads/identifiability.json",
+      "bytes": 8452,
+      "sha256": "47b90b5abc63f8bf71a7d3c84a97c5e447ec2f578f99512c421635300d460c7c"
+    },
+    {
+      "file": "downloads/model-card.json",
+      "bytes": 4992,
+      "sha256": "ba187629062d0a806e0c530b705cb85ee681c260a89e4a0b04d93335ae538ace"
+    },
+    {
+      "file": "downloads/model-review-v02.json",
+      "bytes": 17737,
+      "sha256": "55ec24fdd1dd6dcb363a0ec8326d528af3c2ebb0998d7a488677d464f7d5eb9c"
+    },
+    {
+      "file": "downloads/model-review-v02.pdf",
+      "bytes": 99607,
+      "sha256": "38f279d339569944ea1d5ece47a361975ed58ec50f26c61aa424bbc7fbfd73fa"
+    },
+    {
+      "file": "downloads/model-review-v02.xlsx",
+      "bytes": 35844,
+      "sha256": "d66656b5f687417862c4bfecee525ecb25331faa599714586d2bd9c57d219e5d"
+    },
+    {
+      "file": "downloads/nutrient-response.json",
+      "bytes": 30385,
+      "sha256": "024197b29d5ff9d36ec09fd124813b00786a9ef337dd25f7b18345103525a8d6"
+    },
+    {
+      "file": "downloads/nutrient-source-and-cv.csv",
+      "bytes": 3683,
+      "sha256": "9045f228cb7ba4af83ac81687cbe23cef8e087cd7078a3395d209d708e23416a"
+    },
+    {
+      "file": "downloads/rna-group-summary.csv",
+      "bytes": 1320,
+      "sha256": "69fbefd34ca7944c57befe4ce68b80794fc94f71404f7aeca4af89002c8ea37b"
+    },
+    {
+      "file": "downloads/rna-observations.csv",
+      "bytes": 7085,
+      "sha256": "a53908ddddc72dbae6339794ff40f2a2384558bb01c761580c301bc39e7e463f"
+    },
+    {
+      "file": "downloads/rna-sample-mapping.csv",
+      "bytes": 1891,
+      "sha256": "cc3ac321d3cde2cd9d27c91ba97212b7a65f92b1dc07d51a7e7edc05ea6e68dd"
+    },
+    {
+      "file": "downloads/rna-states.json",
+      "bytes": 56996,
+      "sha256": "abb85b8f1eb33377791dddcb30c8d425fec6d391c15c8f80a5f5c074c7273ce8"
+    },
+    {
+      "file": "downloads/rna-states.xlsx",
+      "bytes": 15355,
+      "sha256": "23e773c5275424a91edcb311f46d7e6faae855dd0d62c4a03c1b7daf010839cb"
+    },
+    {
+      "file": "downloads/scientific-methods.json",
+      "bytes": 8852,
+      "sha256": "bf6fb4ae957f277b6b49a5d568a0e24332f1acd297305a70191f4856dda7df4a"
+    },
+    {
+      "file": "downloads/target-data-audit.json",
+      "bytes": 16518,
+      "sha256": "d7558e34d4924e2fe60e631e807d6a7df7bf2899553e522497cb01077d14b35e"
+    },
+    {
+      "file": "downloads/target-evidence-catalog.csv",
+      "bytes": 3471,
+      "sha256": "704869cb10f28b9d585acbcb3e504898b7b76153f9bc2c530f9df3a1361d86ac"
+    }
+  ],
+  "index_bytes": 21293273,
+  "index_sha256": "762ffbde0a73d2d1b0deb61424d9f94ebbf25a35c364aff65503219cb411525b",
+  "separate_large_downloads": [
+    "cell-structure-v2.zip",
+    "identifiability-source.zip",
+    "dynamics-audit-source.zip",
+    "scientific-figures.zip",
+    "apoptosis-assay-source.zip",
+    "model-review-v02-source.zip",
+    "rna-states-source.zip",
+    "culture-growth-source.zip",
+    "nutrient-response-source.zip",
+    "cell-model-source.zip"
+  ]
+}

@@ -1,0 +1,270 @@
+{
+  "plan": {
+    "analysis_id": "GSE97829_exploratory_transcriptome_v1",
+    "frozen_utc": "2026-11-28T14:47:02.924776+00:00",
+    "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829",
+    "input_sha256": "44a7223824ab2a991f140bd7b7421093d0fde44eb2779be1ac3c3d32be3b53d8",
+    "cell": "MRC-5",
+    "dose_ng_ml": 10,
+    "time_h": 24,
+    "condition_groups": {
+      "control": [
+        "Control_rep1",
+        "Control_rep2",
+        "Control_rep3"
+      ],
+      "tgf": [
+        "TGF_rep1",
+        "TGF_rep2",
+        "TGF_rep3"
+      ]
+    },
+    "count_filter": "raw count >=10 in at least 3 of 6 libraries; no outcome-based filtering",
+    "design": "~ condition; contrast tgf vs control; no assumed pairing",
+    "engine": "PyDESeq2 0.5.4",
+    "fit_type": "parametric with documented library fallback",
+    "size_factors": "median-of-ratios",
+    "test": "Wald, null log2FC=0; unshrunken log2FC",
+    "multiple_testing": "Benjamini-Hochberg with PyDESeq2 independent filtering alpha=0.05 and Cook filtering",
+    "display_thresholds": {
+      "padj": 0.05,
+      "absolute_log2FC": 1
+    },
+    "threshold_note": "display categories use padj <0.05 and |unshrunken log2FC|>=1; not a test of effect exceeding 1",
+    "PCA": "blind VST use_design=False; top 500 variance genes without group selection; center genes, no feature z-scaling; PCA of 6 sample rows",
+    "PCA_sign_convention": "each component loading of largest absolute magnitude made positive; scores flipped identically",
+    "heatmap": "five prespecified genes, blind VST row z-score across all 6 libraries, sample SD ddof=1",
+    "genes_of_interest": [
+      "SIRT3",
+      "SIRT6",
+      "SIRT7",
+      "ACTA2",
+      "COL1A1"
+    ],
+    "limitations": [
+      "Exploratory analysis of six library labels, 3 per group; biological independence, donor origin and pairing not established",
+      "Original human MRC-5 metadata also contains inconsistent mouse strain/age fields; source discrepancy retained",
+      "No batch adjustment: metadata insufficient to establish batch",
+      "These are observed transcriptomes, not predicted virtual-cell results",
+      "No inference of protein abundance, causal SIRT effects or clinical performance",
+      "PCA separation is descriptive and does not constitute classifier validation"
+    ]
+  },
+  "software_versions": {
+    "pydeseq2": "0.5.4",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "anndata": "0.13.4"
+  },
+  "verification": {
+    "raw_count_and_plan_hashes": "passed",
+    "Wald_P_recalculation": "passed",
+    "BH_adjustment_max_absolute_error": 1.4059586828096826e-12,
+    "PCA_scores_reconstruction_max_error": 3.552713678800501e-14,
+    "PCA_input_reconstruction_max_error": 1.6431300764452317e-14,
+    "PCA_variance_recalculation": "passed",
+    "heatmap_row_standardization": "passed",
+    "original_CPM_readout_recalculation": "passed",
+    "static_exports": "30 files checked; PNG metadata 600 dpi; SVG/PDF included",
+    "browser_interaction_QA": "not_performed",
+    "virtual_cell_model_biologically_validated": false
+  },
+  "figure_manifest": [
+    {
+      "file": "expression-ACTA2.pdf",
+      "bytes": 10102,
+      "sha256": "aed2c5bd0896743e01f71a85ae4547c906b39c39f15cfffe51fba2df77dcdeff",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-ACTA2.png",
+      "bytes": 75393,
+      "sha256": "a981568c1b93899a85750c265f47abed4c8f28034a8d3d008d445d5441cab791",
+      "png_dpi": 600
+    },
+    {
+      "file": "expression-ACTA2.svg",
+      "bytes": 9202,
+      "sha256": "bda8d17a1225356f0bc1d19603acba943e824bd3dc96455be6134d9dae3c8452",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-COL1A1.pdf",
+      "bytes": 9940,
+      "sha256": "c7ed3f915606c8713efad9580d88167b48588fdb1de303a31dfddfa4a9ae0d57",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-COL1A1.png",
+      "bytes": 77856,
+      "sha256": "7983aebfd02b588de82c0f32a2f3b4f87f037718d83f73b206b62a9b0f0173d3",
+      "png_dpi": 600
+    },
+    {
+      "file": "expression-COL1A1.svg",
+      "bytes": 8873,
+      "sha256": "b7ba7f5566742fa81334d00a75ec06f04da7e8cd7888bb39786a8e68f3ce6d8b",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-SIRT3.pdf",
+      "bytes": 10700,
+      "sha256": "ec6a0ccfa4b2ce8a37a2c781766327cdea4bb62e617e241544f0268b471c04c9",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-SIRT3.png",
+      "bytes": 86897,
+      "sha256": "b3902fd8de0966099cb0fb10a669e199b0ca0e5b7dabcb972f637cf0ddebde5d",
+      "png_dpi": 600
+    },
+    {
+      "file": "expression-SIRT3.svg",
+      "bytes": 9656,
+      "sha256": "bcb97eab3746fdafe2c081409b040c16743a35d461213922bd185b7e424d4ff0",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-SIRT6.pdf",
+      "bytes": 10619,
+      "sha256": "23ec68752bd4829c2e38928ef86e1bcfb75927bba45f5634322ead9fd5693dfc",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-SIRT6.png",
+      "bytes": 85105,
+      "sha256": "221cb1224a2277f0aea3e87c3d7a88bea6086cc75647ea4116ceeca7e6201be3",
+      "png_dpi": 600
+    },
+    {
+      "file": "expression-SIRT6.svg",
+      "bytes": 9653,
+      "sha256": "40c1be5aaa6d5c359cc6b352c7ca6243d186a89b0a568dcb31e160eb66da4341",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-SIRT7.pdf",
+      "bytes": 10713,
+      "sha256": "fdeec8658226f0b0d2b40108a028765f1a324a4f57672beb5ddc7db5338237a3",
+      "png_dpi": null
+    },
+    {
+      "file": "expression-SIRT7.png",
+      "bytes": 83906,
+      "sha256": "b0b9fb11a86354792b9de8bb2141eceaad7043dc53d0289ed1d51813be2437ab",
+      "png_dpi": 600
+    },
+    {
+      "file": "expression-SIRT7.svg",
+      "bytes": 9658,
+      "sha256": "817d71401b2c39a9f0f5875a4ceff42b3ab421785643eb3c1967040d727082bf",
+      "png_dpi": null
+    },
+    {
+      "file": "expression.pdf",
+      "bytes": 23352,
+      "sha256": "629619646cdd123fcba9a174a259f1f57eaf6eda24b3c82fecb65e67c8f014c6",
+      "png_dpi": null
+    },
+    {
+      "file": "expression.png",
+      "bytes": 288150,
+      "sha256": "423d60d1f64e9d5b3eadc5aa30c8358a73143105b67c77914fed4e78bbf012d7",
+      "png_dpi": 600
+    },
+    {
+      "file": "expression.svg",
+      "bytes": 32866,
+      "sha256": "63963add8b094106446d14382f7aa0dcd4223170d33387f575110fcf8786a340",
+      "png_dpi": null
+    },
+    {
+      "file": "heatmap.pdf",
+      "bytes": 57103,
+      "sha256": "68a8dbd4f8e1e7dd57b2806f69bddee9e12f93e7461b7dea3d55fea7e45bf547",
+      "png_dpi": null
+    },
+    {
+      "file": "heatmap.png",
+      "bytes": 195077,
+      "sha256": "4608324f6937de41a994eebee63d142e936862153e17d9a2cbad7e0e4ae311c8",
+      "png_dpi": 600
+    },
+    {
+      "file": "heatmap.svg",
+      "bytes": 48079,
+      "sha256": "8c85f115a459c33f29f5c5d666c44374c64325bd40469a67fb28740d103517d6",
+      "png_dpi": null
+    },
+    {
+      "file": "pca-2d.pdf",
+      "bytes": 14713,
+      "sha256": "b4dd717e2d54f7c6d98300124ba5f5e47149ea2b419aa54579951742e40983e2",
+      "png_dpi": null
+    },
+    {
+      "file": "pca-2d.png",
+      "bytes": 199890,
+      "sha256": "19c9b637ba19bb5377832c84bf15793dd4cb59fae89d6778b83d4aba962bf13b",
+      "png_dpi": 600
+    },
+    {
+      "file": "pca-2d.svg",
+      "bytes": 13059,
+      "sha256": "1cb531670af9cb796a113a7ba02e5a113e3cc3159923a3cbedc4062b3b7dd1f3",
+      "png_dpi": null
+    },
+    {
+      "file": "pca-3d.pdf",
+      "bytes": 16761,
+      "sha256": "bb60621be311245b0d07c1143df511972a358603312b83f9871412c97f736f4c",
+      "png_dpi": null
+    },
+    {
+      "file": "pca-3d.png",
+      "bytes": 730386,
+      "sha256": "ab145cff609250a5d7b016f91ed34d96a9b9ae145a3e583121afa4b3b82b6bd3",
+      "png_dpi": 600
+    },
+    {
+      "file": "pca-3d.svg",
+      "bytes": 18697,
+      "sha256": "bc4921f161b822c88c84fc379735bf60fc4c83653de3eb8733462517966c02bc",
+      "png_dpi": null
+    },
+    {
+      "file": "volcano.pdf",
+      "bytes": 612316,
+      "sha256": "e2bbe251a8a78ab4135f8290585b1ca3fcb6a9ab8375f41010df1661e5f99369",
+      "png_dpi": null
+    },
+    {
+      "file": "volcano.png",
+      "bytes": 1096129,
+      "sha256": "c0ace66fd778b354d8fa373bcc82f29e4d94a23758db64031cbe9a8488c29aae",
+      "png_dpi": 600
+    },
+    {
+      "file": "volcano.svg",
+      "bytes": 4452175,
+      "sha256": "106ef94f8e944bb9a185034fbbaa4f6973d4f11520801a78f9a1da9e9557dd4c",
+      "png_dpi": null
+    }
+  ],
+  "source": [
+    {
+      "name": "GEO GSE97829",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829"
+    },
+    {
+      "name": "PyDESeq2 documentation",
+      "url": "https://pydeseq2.readthedocs.io/en/stable/auto_examples/plot_minimal_pydeseq2_pipeline.html"
+    },
+    {
+      "name": "DESeq2 official vignette",
+      "url": "https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html"
+    }
+  ]
+}

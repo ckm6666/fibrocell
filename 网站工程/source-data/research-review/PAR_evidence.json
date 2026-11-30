@@ -1,0 +1,1014 @@
+[
+  {
+    "gene_id": "ENSG00000228572",
+    "rows": [
+      57625,
+      60048
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 253743,
+        "end": 255091,
+        "full_id": "ENSG00000228572.7"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 253743,
+        "end": 255091,
+        "full_id": "ENSG00000228572.7_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000182378",
+    "rows": [
+      57626,
+      60049
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 276322,
+        "end": 303356,
+        "full_id": "ENSG00000182378.14"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 276322,
+        "end": 303356,
+        "full_id": "ENSG00000182378.14_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000178605",
+    "rows": [
+      57627,
+      60050
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 304529,
+        "end": 318819,
+        "full_id": "ENSG00000178605.13"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 304529,
+        "end": 318819,
+        "full_id": "ENSG00000178605.13_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000226179",
+    "rows": [
+      57628,
+      60051
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 320990,
+        "end": 321851,
+        "full_id": "ENSG00000226179.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 320990,
+        "end": 321851,
+        "full_id": "ENSG00000226179.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000167393",
+    "rows": [
+      57629,
+      60052
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 333933,
+        "end": 386955,
+        "full_id": "ENSG00000167393.18"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 333933,
+        "end": 386955,
+        "full_id": "ENSG00000167393.18_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000281849",
+    "rows": [
+      57630,
+      60053
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 386980,
+        "end": 405579,
+        "full_id": "ENSG00000281849.3"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 386980,
+        "end": 405579,
+        "full_id": "ENSG00000281849.3_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000275287",
+    "rows": [
+      57631,
+      60054
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 388100,
+        "end": 388389,
+        "full_id": "ENSG00000275287.5"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 388100,
+        "end": 388389,
+        "full_id": "ENSG00000275287.5_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000280767",
+    "rows": [
+      57632,
+      60055
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 419157,
+        "end": 421980,
+        "full_id": "ENSG00000280767.3"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 419157,
+        "end": 421980,
+        "full_id": "ENSG00000280767.3_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000234958",
+    "rows": [
+      57633,
+      60056
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 523775,
+        "end": 524102,
+        "full_id": "ENSG00000234958.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 523775,
+        "end": 524102,
+        "full_id": "ENSG00000234958.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000229232",
+    "rows": [
+      57634,
+      60057
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 545236,
+        "end": 545352,
+        "full_id": "ENSG00000229232.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 545236,
+        "end": 545352,
+        "full_id": "ENSG00000229232.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000185960",
+    "rows": [
+      57635,
+      60058
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 624344,
+        "end": 659411,
+        "full_id": "ENSG00000185960.14"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 624344,
+        "end": 659411,
+        "full_id": "ENSG00000185960.14_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000237531",
+    "rows": [
+      57636,
+      60059
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 990221,
+        "end": 994365,
+        "full_id": "ENSG00000237531.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 990221,
+        "end": 994365,
+        "full_id": "ENSG00000237531.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000225661",
+    "rows": [
+      57637,
+      60060
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1008503,
+        "end": 1010101,
+        "full_id": "ENSG00000225661.7"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1008503,
+        "end": 1010101,
+        "full_id": "ENSG00000225661.7_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000205755",
+    "rows": [
+      57638,
+      60061
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1187549,
+        "end": 1212723,
+        "full_id": "ENSG00000205755.12"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1187549,
+        "end": 1212723,
+        "full_id": "ENSG00000205755.12_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000198223",
+    "rows": [
+      57639,
+      60062
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1268800,
+        "end": 1310381,
+        "full_id": "ENSG00000198223.16"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1268800,
+        "end": 1310381,
+        "full_id": "ENSG00000198223.16_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000265658",
+    "rows": [
+      57640,
+      60063
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1293918,
+        "end": 1293992,
+        "full_id": "ENSG00000265658.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1293918,
+        "end": 1293992,
+        "full_id": "ENSG00000265658.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000223274",
+    "rows": [
+      57641,
+      60064
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1300256,
+        "end": 1300375,
+        "full_id": "ENSG00000223274.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1300256,
+        "end": 1300375,
+        "full_id": "ENSG00000223274.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000185291",
+    "rows": [
+      57642,
+      60065
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1336616,
+        "end": 1382689,
+        "full_id": "ENSG00000185291.12"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1336616,
+        "end": 1382689,
+        "full_id": "ENSG00000185291.12_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000169100",
+    "rows": [
+      57643,
+      60066
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1386152,
+        "end": 1392113,
+        "full_id": "ENSG00000169100.14"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1386152,
+        "end": 1392113,
+        "full_id": "ENSG00000169100.14_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000236871",
+    "rows": [
+      57644,
+      60067
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1396427,
+        "end": 1399402,
+        "full_id": "ENSG00000236871.7"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1396427,
+        "end": 1399402,
+        "full_id": "ENSG00000236871.7_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000236017",
+    "rows": [
+      57645,
+      60068
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1401769,
+        "end": 1414028,
+        "full_id": "ENSG00000236017.8"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1401769,
+        "end": 1414028,
+        "full_id": "ENSG00000236017.8_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000169093",
+    "rows": [
+      57646,
+      60069
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1403139,
+        "end": 1453762,
+        "full_id": "ENSG00000169093.16"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1403139,
+        "end": 1453762,
+        "full_id": "ENSG00000169093.16_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000182162",
+    "rows": [
+      57647,
+      60070
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1462581,
+        "end": 1537185,
+        "full_id": "ENSG00000182162.11"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1462581,
+        "end": 1537185,
+        "full_id": "ENSG00000182162.11_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000197976",
+    "rows": [
+      57648,
+      60071
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1591604,
+        "end": 1602520,
+        "full_id": "ENSG00000197976.12"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1591604,
+        "end": 1602520,
+        "full_id": "ENSG00000197976.12_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000196433",
+    "rows": [
+      57649,
+      60072
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1615059,
+        "end": 1643081,
+        "full_id": "ENSG00000196433.13"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1615059,
+        "end": 1643081,
+        "full_id": "ENSG00000196433.13_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000223511",
+    "rows": [
+      57650,
+      60073
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1732584,
+        "end": 1763212,
+        "full_id": "ENSG00000223511.7"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1732584,
+        "end": 1763212,
+        "full_id": "ENSG00000223511.7_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000234622",
+    "rows": [
+      57651,
+      60074
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 1767347,
+        "end": 1768776,
+        "full_id": "ENSG00000234622.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 1767347,
+        "end": 1768776,
+        "full_id": "ENSG00000234622.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000169084",
+    "rows": [
+      57652,
+      60075
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 2219506,
+        "end": 2502805,
+        "full_id": "ENSG00000169084.15"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 2219506,
+        "end": 2502805,
+        "full_id": "ENSG00000169084.15_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000223571",
+    "rows": [
+      57653,
+      60076
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 2334295,
+        "end": 2336410,
+        "full_id": "ENSG00000223571.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 2334295,
+        "end": 2336410,
+        "full_id": "ENSG00000223571.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000214717",
+    "rows": [
+      57654,
+      60077
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 2486414,
+        "end": 2500976,
+        "full_id": "ENSG00000214717.12"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 2486414,
+        "end": 2500976,
+        "full_id": "ENSG00000214717.12_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000277120",
+    "rows": [
+      57655,
+      60078
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 2609191,
+        "end": 2609254,
+        "full_id": "ENSG00000277120.5"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 2609191,
+        "end": 2609254,
+        "full_id": "ENSG00000277120.5_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000223773",
+    "rows": [
+      57656,
+      60079
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 2609348,
+        "end": 2657229,
+        "full_id": "ENSG00000223773.7"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 2609348,
+        "end": 2657229,
+        "full_id": "ENSG00000223773.7_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000230542",
+    "rows": [
+      57657,
+      60080
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 2612988,
+        "end": 2615347,
+        "full_id": "ENSG00000230542.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 2612988,
+        "end": 2615347,
+        "full_id": "ENSG00000230542.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000002586",
+    "rows": [
+      57658,
+      60081
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 2691187,
+        "end": 2741309,
+        "full_id": "ENSG00000002586.20"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 2691187,
+        "end": 2741309,
+        "full_id": "ENSG00000002586.20_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000237801",
+    "rows": [
+      60038,
+      60604
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 155828585,
+        "end": 155829576,
+        "full_id": "ENSG00000237801.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57015105,
+        "end": 57016096,
+        "full_id": "ENSG00000237801.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000237040",
+    "rows": [
+      60039,
+      60605
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 155875636,
+        "end": 155875885,
+        "full_id": "ENSG00000237040.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57062156,
+        "end": 57062405,
+        "full_id": "ENSG00000237040.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000124333",
+    "rows": [
+      60040,
+      60606
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 155881345,
+        "end": 155943769,
+        "full_id": "ENSG00000124333.16"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57067865,
+        "end": 57130289,
+        "full_id": "ENSG00000124333.16_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000228410",
+    "rows": [
+      60041,
+      60607
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 155978992,
+        "end": 155979325,
+        "full_id": "ENSG00000228410.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57165512,
+        "end": 57165845,
+        "full_id": "ENSG00000228410.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000223484",
+    "rows": [
+      60042,
+      60608
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 155985370,
+        "end": 155986249,
+        "full_id": "ENSG00000223484.7"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57171890,
+        "end": 57172769,
+        "full_id": "ENSG00000223484.7_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000124334",
+    "rows": [
+      60043,
+      60609
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 155997581,
+        "end": 156010817,
+        "full_id": "ENSG00000124334.17"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57184101,
+        "end": 57197337,
+        "full_id": "ENSG00000124334.17_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000270726",
+    "rows": [
+      60044,
+      60610
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 156004218,
+        "end": 156022236,
+        "full_id": "ENSG00000270726.6"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57190738,
+        "end": 57208756,
+        "full_id": "ENSG00000270726.6_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000185203",
+    "rows": [
+      60045,
+      60611
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 156014623,
+        "end": 156016837,
+        "full_id": "ENSG00000185203.12"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57201143,
+        "end": 57203357,
+        "full_id": "ENSG00000185203.12_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000182484",
+    "rows": [
+      60046,
+      60612
+    ],
+    "identical": false,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 156020826,
+        "end": 156025710,
+        "full_id": "ENSG00000182484.15"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57207346,
+        "end": 57212230,
+        "full_id": "ENSG00000182484.15_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  },
+  {
+    "gene_id": "ENSG00000227159",
+    "rows": [
+      60047,
+      60613
+    ],
+    "identical": true,
+    "reference_records": [
+      {
+        "chromosome": "chrX",
+        "start": 156025664,
+        "end": 156027877,
+        "full_id": "ENSG00000227159.8"
+      },
+      {
+        "chromosome": "chrY",
+        "start": 57212184,
+        "end": 57214397,
+        "full_id": "ENSG00000227159.8_PAR_Y"
+      }
+    ],
+    "has_X_and_Y": true
+  }
+]

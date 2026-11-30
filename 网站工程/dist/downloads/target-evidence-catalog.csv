@@ -1,0 +1,17 @@
+﻿dataset,cell,conditions,role,decision,url,kinetic_fit_admitted
+GSE97829,MRC-5,10 ng/mL · 24 h,开发终点,原有固定效应来源；同一研究内部切分不能验证跨研究预测,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829,False
+GSE225159,MRC-5,10 ng/mL · 48 h,条件性探索检验,44组PAR重复已解释注释背景；原始比对参考仍未核实；现已查看结果，不能再当全新留出集,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225159,False
+GSE298860,MRC-5,10 ng/mL · 24 h,独立24 h复核,3对照+3TGF；排除EIPA与联合处理；后续选择，非预先联合确证检验,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE298860,False
+GSE135065,正常/IPF原代肺成纤维细胞,10 ng/mL · 24 h / 5天,背景时间条件候选,mRNA表达芯片，非MRC-5；甲基化在GSE135097；不同背景不能拼成MRC-5时间轨迹,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE135065,False
+GSE339072,MRC-5,多EV条件；含TGF组,未入建模,50个文库不等于50个TGF时间点；TGF1/2/3不能直接视为三个生物重复,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE339072,False
+GSE299164,MRC-5,对照/TGF/APOE,待补条件,12样本；时间信息尚未核实，不进入当前预测检验,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299164,False
+GSE313754,MRC-5,24 h；TGF剂量写4 ng,机制背景候选,8样本、MTHFD2干预；剂量缺体积单位且部分基因型字段可疑,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313754,False
+GSE25200,MRC-5,3 ng/mL · 48 h,不同剂量背景,表达芯片；非当前10 ng/mL匹配时间点，不直接合并,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE25200,False
+GSE124780,MRC-5/NHLF,periostin siRNA,未入建模,4样本，条件重复不足，缺合适MRC-5未刺激组,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124780,False
+GSE124782,MRC-5/NHLF,包含关联子研究,去重登记,超系列，不能与子系列重复计作独立证据,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE124782,False
+GSE305412,IMR-90,2 ng/mL · 24 h及shRNA条件,异细胞背景,61文库不是61个时间点；刺激/未刺激培养条件不同,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE305412,False
+GSE17518,IMR-90,2 ng/mL · 18 h,异细胞背景,3对照+3刺激，单一终点表达芯片，不识别MRC-5时间动力学,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE17518,False
+GSE43992,MRC-5,48 h / 96 h,非本轮mRNA读出,miRNA芯片，不检测五个蛋白编码基因mRNA,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43992,False
+GSE297776,MRC-5,48 h；mRNA/miRNA各3条件文库,终点候选,mRNA对照、TGF、联合干预各1个文库；不是重复时间序列，不用于本轮拟合,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297776,False
+Gong 2021 · 原始补充材料,MRC-5,0/1/2/5/10 ng/mL，24 h；2 ng/mL，0/3/6/12/24/48 h,新下载，质量问题待核实,剂量qPCR为ACTA2/FN1；时间序列为SIRT2蛋白。5份Excel中未发现对应Fig1F/G数值时间表；原始WB以图像提供。qPCR字段不一致，暂不拟合,https://doi.org/10.3389/fphar.2021.756131,False
+Wu 2020 · miR-30a/FAP,MRC-5,TGF-β1剂量/时间实验,文献候选，未获原始数值,全文声明数值需向通讯作者索取；公开补充为DOCX。本轮未从图片估读为精确测量，也未联系作者,https://doi.org/10.1111/jcmm.15020,False

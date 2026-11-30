@@ -1,0 +1,46 @@
+{
+  "dataset": "GSE225159",
+  "rows": 60649,
+  "columns": [
+    "",
+    "FB-1",
+    "FB-2",
+    "FB-3",
+    "MFB-1",
+    "MFB-2",
+    "MFB-3",
+    "MFB-MSC-1",
+    "MFB-MSC-2",
+    "MFB-MSC-3"
+  ],
+  "first_feature_identifiers": [
+    "ENSG00000223972",
+    "ENSG00000227232",
+    "ENSG00000278267",
+    "ENSG00000243485",
+    "ENSG00000284332"
+  ],
+  "unique_feature_ids": 60605,
+  "duplicate_feature_id_groups": 44,
+  "extra_duplicate_rows": 44,
+  "duplicate_groups_with_identical_counts": 27,
+  "duplicate_groups_with_differing_counts": 17,
+  "invalid_cells_or_rows": 0,
+  "negative_cells": 0,
+  "fractional_count_cells": 0,
+  "table_column_totals": {
+    "FB-1": 16553085.0,
+    "FB-2": 15130274.0,
+    "FB-3": 16715528.0,
+    "MFB-1": 19076577.0,
+    "MFB-2": 17782475.0,
+    "MFB-3": 23856876.0,
+    "MFB-MSC-1": 16796251.0,
+    "MFB-MSC-2": 16385444.0,
+    "MFB-MSC-3": 17154884.0
+  },
+  "five_gene_outcomes_inspected": false,
+  "mapping_annotation_conflict": "Sample_data_processing states mouse GrCM38/mm10 but Assembly is GRCh38 and cell line is human MRC-5; unresolved",
+  "release_for_external_validation": "blocked_pending_reference_genome_and_duplicate_id_reconciliation",
+  "not_a_paired_timecourse_with_GSE97829": true
+}

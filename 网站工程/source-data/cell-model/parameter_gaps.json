@@ -1,0 +1,119 @@
+[
+  {
+    "parameter_id": "K_L",
+    "name_zh": "有效刺激半饱和尺度",
+    "unit": "ng/mL",
+    "domain": "正值",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "多个匹配剂量的上游响应；现有单剂量不可识别"
+  },
+  {
+    "parameter_id": "k_r_on",
+    "name_zh": "有效受体激活速率",
+    "unit": "h^-1",
+    "domain": "正值",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "刺激后早期上游响应时间序列"
+  },
+  {
+    "parameter_id": "k_r_off",
+    "name_zh": "有效受体失活速率",
+    "unit": "h^-1",
+    "domain": "正值",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "撤除刺激后恢复或受体相关时间序列"
+  },
+  {
+    "parameter_id": "k_s_on",
+    "name_zh": "SMAD有效激活速率",
+    "unit": "h^-1",
+    "domain": "正值",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "p-SMAD/总SMAD及上游信息"
+  },
+  {
+    "parameter_id": "k_s_off",
+    "name_zh": "SMAD有效失活速率",
+    "unit": "h^-1",
+    "domain": "正值",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "撤除/抑制后p-SMAD恢复过程"
+  },
+  {
+    "parameter_id": "d_acta2",
+    "name_zh": "ACTA2 mRNA有效周转速率",
+    "unit": "h^-1",
+    "domain": "正值",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "转录本生成/降解约束或富集时间点；不能由终点单独估计"
+  },
+  {
+    "parameter_id": "a_acta2",
+    "name_zh": "ACTA2最大有效额外驱动",
+    "unit": "relative_baseline/h",
+    "domain": "非负",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "在信号及周转约束下拟合RNA变化"
+  },
+  {
+    "parameter_id": "d_col1a1",
+    "name_zh": "COL1A1 mRNA有效周转速率",
+    "unit": "h^-1",
+    "domain": "正值",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "同上，目标转录本对应数据"
+  },
+  {
+    "parameter_id": "a_col1a1",
+    "name_zh": "COL1A1最大有效额外驱动",
+    "unit": "relative_baseline/h",
+    "domain": "非负",
+    "current_value": null,
+    "parameter_source": "not_identified_for_MRC5",
+    "required_evidence": "同上，目标转录本对应数据"
+  },
+  {
+    "parameter_id": "r0",
+    "name_zh": "初始有效受体激活",
+    "unit": "relative_or_fraction",
+    "domain": "按状态量约束",
+    "current_value": null,
+    "parameter_source": "initial_state_unmeasured",
+    "required_evidence": "真实刺激前基线；不能默认等于24 h对照"
+  },
+  {
+    "parameter_id": "s0",
+    "name_zh": "初始有效SMAD活性",
+    "unit": "relative_or_fraction",
+    "domain": "按状态量约束",
+    "current_value": null,
+    "parameter_source": "initial_state_unmeasured",
+    "required_evidence": "真实刺激前基线；不能默认等于24 h对照"
+  },
+  {
+    "parameter_id": "m_acta2_0",
+    "name_zh": "初始ACTA2相对量",
+    "unit": "relative_or_fraction",
+    "domain": "按状态量约束",
+    "current_value": null,
+    "parameter_source": "initial_state_unmeasured",
+    "required_evidence": "真实刺激前基线；不能默认等于24 h对照"
+  },
+  {
+    "parameter_id": "m_col1a1_0",
+    "name_zh": "初始COL1A1相对量",
+    "unit": "relative_or_fraction",
+    "domain": "按状态量约束",
+    "current_value": null,
+    "parameter_source": "initial_state_unmeasured",
+    "required_evidence": "真实刺激前基线；不能默认等于24 h对照"
+  }
+]

@@ -1,0 +1,10 @@
+{
+  "name": "fibrocell-lab",
+  "version": "2.4.0",
+  "private": true,
+  "description": "FibroCell AI: 3D cell structure and evidence-backed response model workbench",
+  "scripts": {
+    "check": "node scripts/check-data.cjs && node scripts/check-cell-model.cjs && node scripts/check-research-review.cjs && node scripts/check-scientific-figures.cjs && node scripts/check-identification.cjs && node scripts/check-culture.cjs && node scripts/check-nutrient.cjs && node scripts/check-rna.cjs && node scripts/check-apoptosis.cjs && node scripts/check-self-contained.cjs",
+    "build": "python scripts/build_self_contained.py"
+  }
+}

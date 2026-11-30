@@ -1,0 +1,86 @@
+{
+  "analysis_id": "MRC5_endpoint_transfer_baseline_v0.2",
+  "frozen_utc": "2026-11-28T09:17:39.829167+00:00",
+  "not_M1_parameter_fit": true,
+  "purpose": "conditionally test the simplest 24h-effect-carryover assumption against independent 48h data",
+  "development_dataset": "GSE97829",
+  "heldout_dataset": "GSE225159",
+  "heldout_cell": "MRC-5 as stated in study",
+  "dose_ng_ml": 10,
+  "development_time_h": 24,
+  "heldout_time_h": 48,
+  "primary_genes": [
+    "ACTA2",
+    "COL1A1"
+  ],
+  "secondary_genes": [
+    "SIRT3",
+    "SIRT6",
+    "SIRT7"
+  ],
+  "gene_id_mapping": {
+    "ACTA2": "ENSG00000107796",
+    "COL1A1": "ENSG00000108821",
+    "SIRT3": "ENSG00000142082",
+    "SIRT6": "ENSG00000077463",
+    "SIRT7": "ENSG00000187531"
+  },
+  "control_columns": [
+    "FB-1",
+    "FB-2",
+    "FB-3"
+  ],
+  "tgf_columns": [
+    "MFB-1",
+    "MFB-2",
+    "MFB-3"
+  ],
+  "excluded_columns": [
+    "MFB-MSC-1",
+    "MFB-MSC-2",
+    "MFB-MSC-3"
+  ],
+  "outcome": "mean(log2(CPM+1))_tgf - mean(log2(CPM+1))_control",
+  "primary_normalization": "all supplied feature rows in each sample total; same rule as development dataset",
+  "normalization_sensitivity": [
+    "exclude every row with a duplicated gene ID",
+    "collapse identical duplicate rows; preserve differing rows as supplied"
+  ],
+  "models": {
+    "carry_24h_effect": {
+      "SIRT3": -0.920688811842,
+      "SIRT6": -0.184113776638,
+      "SIRT7": -0.335134398929,
+      "ACTA2": 3.78129900254,
+      "COL1A1": 1.39674142925
+    },
+    "no_response": {
+      "SIRT3": 0.0,
+      "SIRT6": 0.0,
+      "SIRT7": 0.0,
+      "ACTA2": 0.0,
+      "COL1A1": 0.0
+    }
+  },
+  "primary_metrics": [
+    "MAE over two preselected response markers",
+    "RMSE over two preselected response markers"
+  ],
+  "secondary_metrics": "descriptive per-gene errors only; no significance test or general-accuracy claim",
+  "selection_rule": "no model or parameter tuning on heldout outcomes",
+  "limitations": [
+    "different studies and culture/batch backgrounds",
+    "original genome-alignment text still unresolved",
+    "whole-table CPM can have compositional effects",
+    "no supplied outcome-sampling pairing assumed",
+    "only 3 sample labels per group; no estimate of clinical generalization"
+  ],
+  "evidence_for_conditional_readability": "44 duplicated IDs match human X/Y PAR records in official GENCODE v34; five target genes unique and autosomal",
+  "release_status": "conditional exploratory stress test only; not biological validation of M1 or permission to replace wet experiments",
+  "published_qualitative_outcomes_previously_seen": true,
+  "input_files": {
+    "/workspace/deliverables/fibrocell-mechanistic-model/evidence/raw/GSE225159_Raw_Counts.csv.gz": "ddda93ec5c062d9b447e449ba60c388b20300eb30f7f5164f98d007166cb863f",
+    "/workspace/deliverables/fibrocell-mechanistic-model/data/GSE97829_gene_summary.csv": "6b701d2bcaa3f22b7603f988c9ceb7f628a016a4c848ce21e02b932cea26eb8f",
+    "/workspace/deliverables/fibrocell-model-next/data/gencode_v34_selected_genes.json": "d7b44a13985ed5f9803bb7a3ad74a903606b27324cede7dd1261fdb8de7688e5"
+  }
+}

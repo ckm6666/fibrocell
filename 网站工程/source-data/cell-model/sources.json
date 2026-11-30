@@ -1,0 +1,137 @@
+[
+  {
+    "source_id": "D07",
+    "title": "GSE225159：独立MRC-5 48 h研究",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE225159",
+    "cell_context": "人MRC-5",
+    "source_type": "官方SOFT与完整计数/FPKM文件",
+    "evidence_scope": "10 ng/mL、48 h，3对照+3刺激；另3个uMSC共培养样本",
+    "limit": "候选独立研究检验；未经拟合/评估；比对描述mm10与Assembly GRCh38冲突，且计数表基因ID重复；隔离待澄清；不是D01配对时间点；共培养组不能当作单纯72 h"
+  },
+  {
+    "source_id": "D08",
+    "title": "GSE297776：MRC-5 48 h mRNA/miRNA",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297776",
+    "cell_context": "人MRC-5",
+    "source_type": "官方SOFT已下载",
+    "evidence_scope": "6个文库：3个mRNA条件和3个miRNA条件",
+    "limit": "元数据中每条件每层级只见1个文库；不当作n=3生物学重复；不作主要验证"
+  },
+  {
+    "source_id": "P07",
+    "title": "Xu等2023：MRC-5诱导及MSC共培养",
+    "url": "https://link.springer.com/article/10.1186/s10020-023-00630-9",
+    "cell_context": "人MRC-5及共培养",
+    "source_type": "同行评审原始研究，全文方法及数据可用性已查阅",
+    "evidence_scope": "MRC-5 10 ng/mL刺激48 h；文中指向GSE225159",
+    "limit": "研究涉及共培养；只把匹配对照和单纯刺激组列为候选验证"
+  },
+  {
+    "source_id": "D01",
+    "title": "GSE97829：MRC-5转录组",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829",
+    "cell_context": "人MRC-5",
+    "source_type": "GEO元数据及已核对完整计数",
+    "evidence_scope": "10 ng/mL、24 h、3对照+3刺激，终点mRNA",
+    "limit": "无时间序列或SIRT基因干预；元数据中小鼠品系和周龄与人MRC-5描述矛盾"
+  },
+  {
+    "source_id": "D02",
+    "title": "GSE119007：原代肺成纤维细胞",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE119007",
+    "cell_context": "正常及IPF人原代肺成纤维细胞",
+    "source_type": "官方SOFT和附表XLSX已下载",
+    "evidence_scope": "正常3名、IPF3名供者，各有未处理和约16 h TGFβ处理",
+    "limit": "1 nM，不能当作MRC-5时间点；XLSX为log2(CPM)、零值编码-10；Series摘要称TPM，单位有来源内冲突"
+  },
+  {
+    "source_id": "D03",
+    "title": "GSE178518：NHLF药物扰动",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE178518",
+    "cell_context": "正常人肺成纤维细胞NHLF",
+    "source_type": "官方SOFT已下载",
+    "evidence_scope": "30个样本，10组每组3个重复标签，24 h",
+    "limit": "本轮未下载表达矩阵；重复是否独立供者未确认；不能支持连续时间或直接转用MRC-5"
+  },
+  {
+    "source_id": "D04",
+    "title": "GSE43992：MRC-5 miRNA",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE43992",
+    "cell_context": "人MRC-5",
+    "source_type": "官方SOFT含miRNA芯片表已下载",
+    "evidence_scope": "对照、48 h、96 h各3个样本",
+    "limit": "miRNA芯片，不测本项目五个蛋白编码基因的mRNA；对照采样时间未明确"
+  },
+  {
+    "source_id": "D05",
+    "title": "GSE123018：心脏成纤维细胞",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123018",
+    "cell_context": "人心脏成纤维细胞",
+    "source_type": "官方SOFT已下载",
+    "evidence_scope": "40样本：20 RNA-seq、20 Ribo-seq；4名供者",
+    "limit": "器官不同；RNA和核糖体足迹不能混作同一表达层级；不用于MRC-5直接校准"
+  },
+  {
+    "source_id": "D06",
+    "title": "GSE97833：同一研究MRC-5芯片",
+    "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97833",
+    "cell_context": "人MRC-5",
+    "source_type": "官方SOFT含芯片表已下载",
+    "evidence_scope": "10 ng/mL、24 h，2对照+2刺激",
+    "limit": "与D01同属GSE97834；生物样本是否重叠未核实，不能算独立外部验证；同样注释矛盾"
+  },
+  {
+    "source_id": "P01",
+    "title": "Warsinske等2015：成纤维细胞分化动力学",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4637267/",
+    "cell_context": "3T12小鼠细胞及原代小鼠肺成纤维细胞",
+    "source_type": "同行评审原始研究，全文已查阅",
+    "evidence_scope": "TGFβ受体动态、PGE2及α-SMA；有时间及干预验证",
+    "limit": "本项目参考建模原则，不声称复现原方程；参数不可直接当作人MRC-5参数"
+  },
+  {
+    "source_id": "P02",
+    "title": "Bindu等2017：SIRT3、OGG1和肺纤维化",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5283928/",
+    "cell_context": "人IMR-90及小鼠体内",
+    "source_type": "同行评审原始研究，全文已查阅",
+    "evidence_scope": "10 ng/mL TGFβ、48 h；SIRT3过表达和OGG1耗减",
+    "limit": "不是MRC-5；ROS降低不足以解释抗纤维化效应；不提供MRC-5干预参数"
+  },
+  {
+    "source_id": "P03",
+    "title": "SIRT6抑制人胎肺成纤维细胞分化",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/30230565/",
+    "cell_context": "人HFL1",
+    "source_type": "同行评审原始研究，摘要已查阅",
+    "evidence_scope": "SIRT6与TGFβ/Smad2、NF-κB及分化相关",
+    "limit": "未取得全文；非MRC-5；不能把Smad2证据改写成MRC-5直接Smad3机制"
+  },
+  {
+    "source_id": "P04",
+    "title": "Wyman等2017：SIRT7与肺成纤维细胞",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC5495944/",
+    "cell_context": "成人原代正常及IPF肺成纤维细胞",
+    "source_type": "同行评审原始研究，摘要及结果段已查阅",
+    "evidence_scope": "SIRT7敲低/过表达影响胶原与α-SMA；总Smad3水平变化",
+    "limit": "不是MRC-5；总SMAD3和磷酸化比例需区分；不将TGFB1自分泌增加写成已证实"
+  },
+  {
+    "source_id": "P05",
+    "title": "HDAC8/SMAD3/4抑制SIRT7转录",
+    "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7102950/",
+    "cell_context": "主要为乳腺癌；另有F2S、HaCat、A549",
+    "source_type": "同行评审原始研究；公开XML已下载",
+    "evidence_scope": "SMAD3/4、HDAC8、SIRT7启动子关系",
+    "limit": "主要机制并非在MRC-5建立；不直接移植为肺成纤维细胞已知反馈"
+  },
+  {
+    "source_id": "P06",
+    "title": "AI虚拟细胞的研究愿景与路线",
+    "url": "https://pubmed.ncbi.nlm.nih.gov/39672099/",
+    "cell_context": "跨细胞研究路线",
+    "source_type": "Cell Perspective，2024",
+    "evidence_scope": "数据驱动的多尺度细胞行为预测研究目标",
+    "limit": "不是本项目模型已能替代实验的证据"
+  }
+]

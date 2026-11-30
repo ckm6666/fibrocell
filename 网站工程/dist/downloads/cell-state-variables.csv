@@ -1,0 +1,17 @@
+﻿variable_id,name_zh,role,compartment,unit,phase,source_ids,current_status,needed_data
+L_input,外加TGFβ刺激,input,培养环境,ng/mL,M1输入,D01,已有10 ng/mL一次终点；持续恒定为工作假设,培养液游离活性TGFβ随时间测量；培养条件
+R_active,有效受体激活比例,dynamic,细胞膜/信号入口,0—1，模型归一化,M1核心,P01,未测；用有效激活近似，不含受体循环细节,受体结合/占有或等效上游响应数据
+S_active,有效SMAD信号活性,dynamic,胞质—细胞核的合并变量,0—1，模型归一化,M1核心,P01,未测；不能用SMAD3 mRNA代替,p-SMAD2/3及对应总蛋白时间序列，必要时核转位
+M_ACTA2,ACTA2 mRNA,dynamic,转录读出,相对自身初始状态；1为设定基线,M1核心,D01,只有24 h组间RNA终点；未测真实0 h,匹配对照的多个时间点，明确RNA检测单位
+M_COL1A1,COL1A1 mRNA,dynamic,转录读出,相对自身初始状态；1为设定基线,M1核心,D01,只有24 h组间RNA终点；未测真实0 h,同上；独立剂量/时间验证
+M_SIRT3,SIRT3 mRNA,observed_only,研究指标,log2(CPM+1)，D01观测层,观察/暂不驱动方程,D01;P02,RNA已测；蛋白及酶活未知,MRC-5基因干预、蛋白及相关底物读出
+M_SIRT6,SIRT6 mRNA,observed_only,研究指标,log2(CPM+1)，D01观测层,观察/暂不驱动方程,D01;D02;P03,RNA已测；背景间方向不固定,MRC-5干预/恢复及相关信号验证
+M_SIRT7,SIRT7 mRNA,observed_only,研究指标,log2(CPM+1)，D01观测层,观察/暂不驱动方程,D01;P04,RNA已测；不能当作蛋白活性,MRC-5干预及总SMAD3/磷酸化分开测量
+P_SIRT3,SIRT3蛋白/活性,deferred,线粒体相关,待按测量方式定义,SIRT拓展,P02,缺少目标细胞参数,蛋白、活性与OGG1/mtDNA相关联合数据
+P_SIRT6,SIRT6蛋白/活性,deferred,细胞核相关,待按测量方式定义,SIRT拓展,P03,HFL1先验不等于MRC-5参数,蛋白、底物乙酰化或酶活；靶基因干预
+P_SIRT7,SIRT7蛋白/活性,deferred,细胞核/核仁相关,待按测量方式定义,SIRT拓展,P04,原代证据待在目标细胞验证,蛋白、总SMAD3及干预效应
+P_ACTA2,α-SMA蛋白,deferred,表型相关蛋白,WB相对量或定量蛋白单位，待定义,蛋白层拓展,P01;P02;P04,RNA不是蛋白；没有翻译和降解率,成对mRNA/WB时间序列及内参稳定性
+P_COL1,胶原I相关蛋白,deferred,胞内/分泌，需分层,待区分前胶原与成熟胶原及测量单位,蛋白层拓展,P02;P04,COL1A1转录本不等同于成熟胶原I,前胶原/分泌蛋白与链组成相关测量
+ECM_collagen,胞外胶原沉积,deferred,胞外基质,按染色/质量/面积明确单位,表型拓展,P01,不由单个COL1A1 RNA值直接推断,沉积、降解及存活细胞数/面积归一化
+OGG1_mtDNA,OGG1与mtDNA损伤分支,deferred,线粒体相关,待拆分为可测变量,SIRT3机制拓展,P02,非MRC-5先验；不先合成任意损伤分数,OGG1蛋白、损伤测量和机制干预
+culture_context,培养背景记录,context,培养环境,传代、血清、密度、基质等原始单位,所有阶段,D01;D02;P01,关键条件未完整量化；未建力学反馈,保留批次、传代、血清、密度、基质、供者及实验日期

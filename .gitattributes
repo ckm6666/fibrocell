@@ -1,0 +1,15 @@
+# 文本文件统一以 LF 存储和检出，避免跨平台换行差异。
+* text=auto eol=lf
+
+# 归档中的 6 个 CSV 原始字节为 CRLF，保留原样以通过 SHA256 校验。
+*.csv -text
+
+# 二进制资料不做换行转换，也不显示文本 diff。
+*.pdf binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.xlsx binary
+*.xls binary
+*.zip binary

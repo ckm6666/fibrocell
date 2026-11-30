@@ -1,0 +1,25 @@
+{
+  "model": "M1_reduced_TGF_response",
+  "status": "synthetic_software_check_only",
+  "cell_context": "no_biological_cell_claim",
+  "parameters": {
+    "K_L": 2.0,
+    "k_r_on": 0.8,
+    "k_r_off": 0.4,
+    "k_s_on": 0.7,
+    "k_s_off": 0.3,
+    "d_acta2": 0.12,
+    "a_acta2": 0.6,
+    "d_col1a1": 0.08,
+    "a_col1a1": 0.25
+  },
+  "initial": {
+    "r0": 0.0,
+    "s0": 0.0,
+    "m_acta2_0": 1.0,
+    "m_col1a1_0": 1.0
+  },
+  "calibration_datasets": [],
+  "validation_datasets": [],
+  "note": "全部数值为人为选取的求解器检查值，不来自MRC-5拟合或文献参数。"
+}

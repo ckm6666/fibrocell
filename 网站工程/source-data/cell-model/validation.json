@@ -1,0 +1,42 @@
+{
+  "status": "planned_not_executed",
+  "target_cell": "MRC-5",
+  "primary_readouts": [
+    "ACTA2 mRNA",
+    "COL1A1 mRNA"
+  ],
+  "candidate_training_evidence": [
+    "GSE97829, currently endpoint only; no M1 parameter fit performed"
+  ],
+  "candidate_external_study": "GSE225159, quarantined pending data-quality resolution",
+  "splitting_unit": "entire study or biological batch/condition, not individual technical replicates",
+  "must_freeze_before_outcome_evaluation": [
+    "model structure",
+    "parameters and initial state handling",
+    "observation map and normalization",
+    "feature mapping/duplicate policy",
+    "assay-based practical error margin",
+    "baselines and metrics"
+  ],
+  "candidate_baselines": [
+    "no stimulus effect",
+    "carry forward observed 24h effect",
+    "simple empirical response model if sufficient distinct conditions exist"
+  ],
+  "primary_metrics": [
+    "MAE/RMSE of explicitly defined within-study treatment-control effect",
+    "direction and effect magnitude with experimental variability",
+    "sensitivity to plausible parameter and normalization alternatives"
+  ],
+  "uncertainty": "no probability interval from arbitrary scenario ranges; measurement and parameter uncertainty estimated only with supporting data",
+  "replacement_scope": "only tested cell/background/dose/time/readout; no automatic extension from RNA to WB, ECM, patient or cross-tissue evidence",
+  "current_release_gate": {
+    "data_quality_pass": false,
+    "target_parameters_identified": false,
+    "observation_map_calibrated": false,
+    "heldout_prediction_evaluated": false,
+    "practical_error_margin_predeclared": false,
+    "can_replace_wet_experiment": false
+  },
+  "resource_constraint": "public_data_only; no new team wet experiments"
+}

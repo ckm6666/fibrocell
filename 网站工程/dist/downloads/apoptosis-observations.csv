@@ -1,0 +1,307 @@
+﻿condition,source_label,background,medium,time_h,source_series,value,sheet,cell,header_cell,time_cell,assay
+vec_dmem,VEC DMEM,VEC,DMEM,0,1,0.14349,Figure 1,B35,B34,A35,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,0,2,0.089081,Figure 1,C35,C34,A35,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,0,3,0.105582,Figure 1,D35,D34,A35,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,3,1,0.090387,Figure 1,B36,B34,A36,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,3,2,0.082358,Figure 1,C36,C34,A36,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,3,3,0.051852,Figure 1,D36,D34,A36,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,6,1,0.066777,Figure 1,B37,B34,A37,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,6,2,0.036129,Figure 1,C37,C34,A37,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,6,3,0.031411,Figure 1,D37,D34,A37,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,9,1,0.072446,Figure 1,B38,B34,A38,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,9,2,0.029587,Figure 1,C38,C34,A38,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,9,3,0.024711,Figure 1,D38,D34,A38,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,12,1,0.051102,Figure 1,B39,B34,A39,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,12,2,0.025058,Figure 1,C39,C34,A39,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,12,3,0.045475,Figure 1,D39,D34,A39,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,15,1,0.042989,Figure 1,B40,B34,A40,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,15,2,0.049577,Figure 1,C40,C34,A40,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,15,3,0.042627,Figure 1,D40,D34,A40,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,18,1,0.041145,Figure 1,B41,B34,A41,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,18,2,0.030474,Figure 1,C41,C34,A41,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,18,3,0.057828,Figure 1,D41,D34,A41,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,21,1,0.033958,Figure 1,B42,B34,A42,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,21,2,0.046704,Figure 1,C42,C34,A42,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,21,3,0.029693,Figure 1,D42,D34,A42,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,24,1,0.0358,Figure 1,B43,B34,A43,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,24,2,0.028618,Figure 1,C43,C34,A43,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,24,3,0.020759,Figure 1,D43,D34,A43,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,27,1,0.022164,Figure 1,B44,B34,A44,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,27,2,0.038679,Figure 1,C44,C34,A44,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,27,3,0.030383,Figure 1,D44,D34,A44,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,30,1,0.018371,Figure 1,B45,B34,A45,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,30,2,0.034817,Figure 1,C45,C34,A45,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,30,3,0.023593,Figure 1,D45,D34,A45,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,33,1,0.018697,Figure 1,B46,B34,A46,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,33,2,0.026946,Figure 1,C46,C34,A46,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,33,3,0.02653,Figure 1,D46,D34,A46,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,36,1,0.01959,Figure 1,B47,B34,A47,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,36,2,0.028648,Figure 1,C47,C34,A47,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,36,3,0.022399,Figure 1,D47,D34,A47,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,39,1,0.024872,Figure 1,B48,B34,A48,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,39,2,0.024715,Figure 1,C48,C34,A48,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,39,3,0.019928,Figure 1,D48,D34,A48,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,42,1,0.021791,Figure 1,B49,B34,A49,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,42,2,0.02478,Figure 1,C49,C34,A49,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,42,3,0.014838,Figure 1,D49,D34,A49,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,45,1,0.018301,Figure 1,B50,B34,A50,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,45,2,0.025415,Figure 1,C50,C34,A50,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,45,3,0.018545,Figure 1,D50,D34,A50,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,48,1,0.020184,Figure 1,B51,B34,A51,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,48,2,0.028639,Figure 1,C51,C34,A51,Incucyte_Caspase3_7_activity
+vec_dmem,VEC DMEM,VEC,DMEM,48,3,0.015409,Figure 1,D51,D34,A51,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,0,1,0.593264,Figure 1,E35,E34,A35,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,0,2,0.467748,Figure 1,F35,F34,A35,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,0,3,0.516134,Figure 1,G35,G34,A35,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,3,1,0.405175,Figure 1,E36,E34,A36,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,3,2,0.450712,Figure 1,F36,F34,A36,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,3,3,0.58234,Figure 1,G36,G34,A36,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,6,1,0.355852,Figure 1,E37,E34,A37,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,6,2,0.465854,Figure 1,F37,F34,A37,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,6,3,0.438042,Figure 1,G37,G34,A37,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,9,1,0.261386,Figure 1,E38,E34,A38,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,9,2,0.357305,Figure 1,F38,F34,A38,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,9,3,0.335405,Figure 1,G38,G34,A38,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,12,1,0.299942,Figure 1,E39,E34,A39,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,12,2,0.318495,Figure 1,F39,F34,A39,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,12,3,0.286838,Figure 1,G39,G34,A39,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,15,1,0.234017,Figure 1,E40,E34,A40,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,15,2,0.325473,Figure 1,F40,F34,A40,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,15,3,0.267499,Figure 1,G40,G34,A40,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,18,1,0.294132,Figure 1,E41,E34,A41,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,18,2,0.302374,Figure 1,F41,F34,A41,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,18,3,0.319532,Figure 1,G41,G34,A41,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,21,1,0.349953,Figure 1,E42,E34,A42,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,21,2,0.4359,Figure 1,F42,F34,A42,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,21,3,0.348786,Figure 1,G42,G34,A42,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,24,1,0.399378,Figure 1,E43,E34,A43,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,24,2,0.598697,Figure 1,F43,F34,A43,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,24,3,0.47641,Figure 1,G43,G34,A43,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,27,1,0.47919,Figure 1,E44,E34,A44,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,27,2,0.719335,Figure 1,F44,F34,A44,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,27,3,0.53468,Figure 1,G44,G34,A44,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,30,1,0.537293,Figure 1,E45,E34,A45,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,30,2,0.820959,Figure 1,F45,F34,A45,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,30,3,0.60775,Figure 1,G45,G34,A45,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,33,1,0.596432,Figure 1,E46,E34,A46,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,33,2,0.846044,Figure 1,F46,F34,A46,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,33,3,0.610536,Figure 1,G46,G34,A46,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,36,1,0.587664,Figure 1,E47,E34,A47,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,36,2,0.818804,Figure 1,F47,F34,A47,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,36,3,0.537608,Figure 1,G47,G34,A47,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,39,1,0.636569,Figure 1,E48,E34,A48,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,39,2,0.831883,Figure 1,F48,F34,A48,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,39,3,0.627739,Figure 1,G48,G34,A48,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,42,1,0.629669,Figure 1,E49,E34,A49,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,42,2,0.971393,Figure 1,F49,F34,A49,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,42,3,0.772667,Figure 1,G49,G34,A49,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,45,1,0.699982,Figure 1,E50,E34,A50,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,45,2,1.163054,Figure 1,F50,F34,A50,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,45,3,0.859037,Figure 1,G50,G34,A50,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,48,1,0.77334,Figure 1,E51,E34,A51,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,48,2,1.249262,Figure 1,F51,F34,A51,Incucyte_Caspase3_7_activity
+myc_dmem,MYC DMEM,MYC,DMEM,48,3,0.951081,Figure 1,G51,G34,A51,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,0,1,0.029201,Figure 1,H35,H34,A35,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,0,2,0.012774,Figure 1,I35,I34,A35,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,0,3,0.020011,Figure 1,J35,J34,A35,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,3,1,0.027995,Figure 1,H36,H34,A36,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,3,2,0.016878,Figure 1,I36,I34,A36,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,3,3,0.019157,Figure 1,J36,J34,A36,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,6,1,0.023886,Figure 1,H37,H34,A37,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,6,2,0.022976,Figure 1,I37,I34,A37,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,6,3,0.020268,Figure 1,J37,J34,A37,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,9,1,0.02687,Figure 1,H38,H34,A38,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,9,2,0.02117,Figure 1,I38,I34,A38,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,9,3,0.027669,Figure 1,J38,J34,A38,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,12,1,0.02533,Figure 1,H39,H34,A39,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,12,2,0.013887,Figure 1,I39,I34,A39,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,12,3,0.02151,Figure 1,J39,J34,A39,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,15,1,0.022977,Figure 1,H40,H34,A40,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,15,2,0.021015,Figure 1,I40,I34,A40,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,15,3,0.023011,Figure 1,J40,J34,A40,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,18,1,0.022055,Figure 1,H41,H34,A41,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,18,2,0.019781,Figure 1,I41,I34,A41,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,18,3,0.031159,Figure 1,J41,J34,A41,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,21,1,0.024313,Figure 1,H42,H34,A42,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,21,2,0.016948,Figure 1,I42,I34,A42,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,21,3,0.026782,Figure 1,J42,J34,A42,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,24,1,0.021214,Figure 1,H43,H34,A43,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,24,2,0.021274,Figure 1,I43,I34,A43,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,24,3,0.027541,Figure 1,J43,J34,A43,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,27,1,0.017896,Figure 1,H44,H34,A44,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,27,2,0.020331,Figure 1,I44,I34,A44,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,27,3,0.025633,Figure 1,J44,J34,A44,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,30,1,0.015462,Figure 1,H45,H34,A45,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,30,2,0.022927,Figure 1,I45,I34,A45,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,30,3,0.03154,Figure 1,J45,J34,A45,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,33,1,0.014492,Figure 1,H46,H34,A46,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,33,2,0.02373,Figure 1,I46,I34,A46,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,33,3,0.024062,Figure 1,J46,J34,A46,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,36,1,0.01527,Figure 1,H47,H34,A47,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,36,2,0.01523,Figure 1,I47,I34,A47,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,36,3,0.02656,Figure 1,J47,J34,A47,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,39,1,0.012655,Figure 1,H48,H34,A48,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,39,2,0.011937,Figure 1,I48,I34,A48,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,39,3,0.025098,Figure 1,J48,J34,A48,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,42,1,0.010671,Figure 1,H49,H34,A49,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,42,2,0.011808,Figure 1,I49,I34,A49,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,42,3,0.031154,Figure 1,J49,J34,A49,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,45,1,0.015788,Figure 1,H50,H34,A50,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,45,2,0.01746,Figure 1,I50,I34,A50,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,45,3,0.029971,Figure 1,J50,J34,A50,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,48,1,0.014001,Figure 1,H51,H34,A51,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,48,2,0.016063,Figure 1,I51,I34,A51,Incucyte_Caspase3_7_activity
+vec_all,VEC+All,VEC,ALL,48,3,0.020382,Figure 1,J51,J34,A51,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,0,1,0.206024,Figure 1,K35,K34,A35,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,0,2,0.147653,Figure 1,L35,L34,A35,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,0,3,0.125315,Figure 1,M35,M34,A35,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,3,1,0.372339,Figure 1,K36,K34,A36,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,3,2,0.35528,Figure 1,L36,L34,A36,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,3,3,0.378014,Figure 1,M36,M34,A36,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,6,1,0.503459,Figure 1,K37,K34,A37,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,6,2,0.421572,Figure 1,L37,L34,A37,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,6,3,0.593891,Figure 1,M37,M34,A37,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,9,1,0.546756,Figure 1,K38,K34,A38,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,9,2,0.424912,Figure 1,L38,L34,A38,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,9,3,0.64074,Figure 1,M38,M34,A38,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,12,1,0.596926,Figure 1,K39,K34,A39,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,12,2,0.44839,Figure 1,L39,L34,A39,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,12,3,0.744347,Figure 1,M39,M34,A39,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,15,1,0.625563,Figure 1,K40,K34,A40,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,15,2,0.512332,Figure 1,L40,L34,A40,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,15,3,0.81794,Figure 1,M40,M34,A40,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,18,1,0.640275,Figure 1,K41,K34,A41,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,18,2,0.702134,Figure 1,L41,L34,A41,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,18,3,0.934421,Figure 1,M41,M34,A41,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,21,1,0.824127,Figure 1,K42,K34,A42,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,21,2,1.053785,Figure 1,L42,L34,A42,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,21,3,1.170204,Figure 1,M42,M34,A42,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,24,1,1.013912,Figure 1,K43,K34,A43,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,24,2,1.328201,Figure 1,L43,L34,A43,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,24,3,1.263999,Figure 1,M43,M34,A43,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,27,1,1.181291,Figure 1,K44,K34,A44,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,27,2,1.497143,Figure 1,L44,L34,A44,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,27,3,1.415624,Figure 1,M44,M34,A44,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,30,1,1.405401,Figure 1,K45,K34,A45,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,30,2,1.643407,Figure 1,L45,L34,A45,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,30,3,1.651868,Figure 1,M45,M34,A45,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,33,1,1.478004,Figure 1,K46,K34,A46,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,33,2,1.773289,Figure 1,L46,L34,A46,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,33,3,1.785622,Figure 1,M46,M34,A46,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,36,1,1.626057,Figure 1,K47,K34,A47,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,36,2,1.824293,Figure 1,L47,L34,A47,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,36,3,1.701512,Figure 1,M47,M34,A47,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,39,1,1.606984,Figure 1,K48,K34,A48,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,39,2,1.814321,Figure 1,L48,L34,A48,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,39,3,1.661507,Figure 1,M48,M34,A48,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,42,1,1.74328,Figure 1,K49,K34,A49,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,42,2,1.699839,Figure 1,L49,L34,A49,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,42,3,1.575463,Figure 1,M49,M34,A49,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,45,1,1.599736,Figure 1,K50,K34,A50,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,45,2,1.737709,Figure 1,L50,L34,A50,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,45,3,1.580314,Figure 1,M50,M34,A50,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,48,1,1.487608,Figure 1,K51,K34,A51,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,48,2,1.842596,Figure 1,L51,L34,A51,Incucyte_Caspase3_7_activity
+myc_all,MYC+All,MYC,ALL,48,3,1.618233,Figure 1,M51,M34,A51,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,0,1,0.023701,Figure 1,N35,N34,A35,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,0,2,0.003424,Figure 1,O35,O34,A35,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,0,3,0.027223,Figure 1,P35,P34,A35,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,3,1,0.021002,Figure 1,N36,N34,A36,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,3,2,0.008949,Figure 1,O36,O34,A36,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,3,3,0.013249,Figure 1,P36,P34,A36,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,6,1,0.025066,Figure 1,N37,N34,A37,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,6,2,0.007931,Figure 1,O37,O34,A37,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,6,3,0.011581,Figure 1,P37,P34,A37,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,9,1,0.023867,Figure 1,N38,N34,A38,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,9,2,0.012143,Figure 1,O38,O34,A38,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,9,3,0.012582,Figure 1,P38,P34,A38,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,12,1,0.021382,Figure 1,N39,N34,A39,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,12,2,0.010396,Figure 1,O39,O34,A39,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,12,3,0.017911,Figure 1,P39,P34,A39,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,15,1,0.026921,Figure 1,N40,N34,A40,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,15,2,0.007539,Figure 1,O40,O34,A40,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,15,3,0.016583,Figure 1,P40,P34,A40,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,18,1,0.022007,Figure 1,N41,N34,A41,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,18,2,0.008979,Figure 1,O41,O34,A41,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,18,3,0.012706,Figure 1,P41,P34,A41,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,21,1,0.027646,Figure 1,N42,N34,A42,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,21,2,0.013838,Figure 1,O42,O34,A42,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,21,3,0.020236,Figure 1,P42,P34,A42,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,24,1,0.033763,Figure 1,N43,N34,A43,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,24,2,0.026254,Figure 1,O43,O34,A43,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,24,3,0.050292,Figure 1,P43,P34,A43,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,27,1,0.09994,Figure 1,N44,N34,A44,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,27,2,0.093058,Figure 1,O44,O34,A44,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,27,3,0.142311,Figure 1,P44,P34,A44,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,30,1,0.208858,Figure 1,N45,N34,A45,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,30,2,0.22915,Figure 1,O45,O34,A45,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,30,3,0.339327,Figure 1,P45,P34,A45,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,33,1,0.420951,Figure 1,N46,N34,A46,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,33,2,0.555375,Figure 1,O46,O34,A46,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,33,3,0.657868,Figure 1,P46,P34,A46,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,36,1,0.736429,Figure 1,N47,N34,A47,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,36,2,0.961492,Figure 1,O47,O34,A47,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,36,3,1.057417,Figure 1,P47,P34,A47,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,39,1,1.233747,Figure 1,N48,N34,A48,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,39,2,1.432149,Figure 1,O48,O34,A48,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,39,3,1.67576,Figure 1,P48,P34,A48,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,42,1,2.097141,Figure 1,N49,N34,A49,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,42,2,2.025971,Figure 1,O49,O34,A49,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,42,3,2.400328,Figure 1,P49,P34,A49,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,45,1,3.141088,Figure 1,N50,N34,A50,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,45,2,3.027197,Figure 1,O50,O34,A50,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,45,3,3.501826,Figure 1,P50,P34,A50,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,48,1,4.875054,Figure 1,N51,N34,A51,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,48,2,4.263639,Figure 1,O51,O34,A51,Incucyte_Caspase3_7_activity
+vec_gln_minus,VEC-Gln,VEC,GLN_MINUS,48,3,5.14529,Figure 1,P51,P34,A51,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,0,1,0.084333,Figure 1,Q35,Q34,A35,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,0,2,0.060016,Figure 1,R35,R34,A35,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,0,3,0.053775,Figure 1,S35,S34,A35,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,3,1,1.083687,Figure 1,Q36,Q34,A36,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,3,2,0.921854,Figure 1,R36,R34,A36,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,3,3,1.258471,Figure 1,S36,S34,A36,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,6,1,6.883132,Figure 1,Q37,Q34,A37,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,6,2,7.237401,Figure 1,R37,R34,A37,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,6,3,8.183532,Figure 1,S37,S34,A37,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,9,1,14.29772,Figure 1,Q38,Q34,A38,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,9,2,15.19853,Figure 1,R38,R34,A38,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,9,3,16.03184,Figure 1,S38,S34,A38,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,12,1,18.09878,Figure 1,Q39,Q34,A39,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,12,2,18.57527,Figure 1,R39,R34,A39,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,12,3,19.0433,Figure 1,S39,S34,A39,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,15,1,18.80258,Figure 1,Q40,Q34,A40,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,15,2,18.27611,Figure 1,R40,R34,A40,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,15,3,19.45339,Figure 1,S40,S34,A40,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,18,1,18.30779,Figure 1,Q41,Q34,A41,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,18,2,17.83225,Figure 1,R41,R34,A41,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,18,3,18.57817,Figure 1,S41,S34,A41,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,21,1,18.1863,Figure 1,Q42,Q34,A42,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,21,2,17.57004,Figure 1,R42,R34,A42,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,21,3,18.4469,Figure 1,S42,S34,A42,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,24,1,17.934,Figure 1,Q43,Q34,A43,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,24,2,17.79772,Figure 1,R43,R34,A43,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,24,3,17.9159,Figure 1,S43,S34,A43,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,27,1,18.35414,Figure 1,Q44,Q34,A44,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,27,2,19.19805,Figure 1,R44,R34,A44,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,27,3,18.71674,Figure 1,S44,S34,A44,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,30,1,20.26056,Figure 1,Q45,Q34,A45,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,30,2,21.84209,Figure 1,R45,R34,A45,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,30,3,20.3919,Figure 1,S45,S34,A45,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,33,1,21.60289,Figure 1,Q46,Q34,A46,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,33,2,23.05869,Figure 1,R46,R34,A46,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,33,3,21.1759,Figure 1,S46,S34,A46,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,36,1,23.3799,Figure 1,Q47,Q34,A47,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,36,2,23.80776,Figure 1,R47,R34,A47,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,36,3,20.96288,Figure 1,S47,S34,A47,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,39,1,23.30919,Figure 1,Q48,Q34,A48,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,39,2,23.9715,Figure 1,R48,R34,A48,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,39,3,20.74754,Figure 1,S48,S34,A48,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,42,1,24.42811,Figure 1,Q49,Q34,A49,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,42,2,23.92311,Figure 1,R49,R34,A49,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,42,3,21.68933,Figure 1,S49,S34,A49,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,45,1,24.87806,Figure 1,Q50,Q34,A50,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,45,2,23.77563,Figure 1,R50,R34,A50,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,45,3,22.66868,Figure 1,S50,S34,A50,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,48,1,25.48258,Figure 1,Q51,Q34,A51,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,48,2,24.08673,Figure 1,R51,R34,A51,Incucyte_Caspase3_7_activity
+myc_gln_minus,MYC-Gln,MYC,GLN_MINUS,48,3,22.42496,Figure 1,S51,S34,A51,Incucyte_Caspase3_7_activity

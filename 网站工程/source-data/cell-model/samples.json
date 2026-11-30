@@ -1,0 +1,1162 @@
+[
+  {
+    "dataset": "GSE97829",
+    "gsm": "GSM2579109",
+    "title": "MRC5 Control Replicate 1 [RNA-seq]",
+    "organism": "Homo sapiens",
+    "source": "MRC5 human lung fibroblasts, control",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: none | concentration sample (ng/nl): 155.9 | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL18573"
+  },
+  {
+    "dataset": "GSE97829",
+    "gsm": "GSM2579110",
+    "title": "MRC5 Control Replicate 2 [RNA-seq]",
+    "organism": "Homo sapiens",
+    "source": "MRC5 human lung fibroblasts, control",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: none | concentration sample (ng/nl): 161.64 | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL18573"
+  },
+  {
+    "dataset": "GSE97829",
+    "gsm": "GSM2579111",
+    "title": "MRC5 Control Replicate 3 [RNA-seq]",
+    "organism": "Homo sapiens",
+    "source": "MRC5 human lung fibroblasts, control",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: none | concentration sample (ng/nl): 153.98 | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL18573"
+  },
+  {
+    "dataset": "GSE97829",
+    "gsm": "GSM2579112",
+    "title": "MRC5 TGF-β Replicate 1 [RNA-seq]",
+    "organism": "Homo sapiens",
+    "source": "MRC5 human lung fibroblasts, TGF-β",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: TGF-beta | concentration sample (ng/nl): 162.81 | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL18573"
+  },
+  {
+    "dataset": "GSE97829",
+    "gsm": "GSM2579113",
+    "title": "MRC5 TGF-β Replicate 2 [RNA-seq]",
+    "organism": "Homo sapiens",
+    "source": "MRC5 human lung fibroblasts, TGF-β",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: TGF-beta | concentration sample (ng/nl): 159.35 | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL18573"
+  },
+  {
+    "dataset": "GSE97829",
+    "gsm": "GSM2579114",
+    "title": "MRC5 TGF-β Replicate 3 [RNA-seq]",
+    "organism": "Homo sapiens",
+    "source": "MRC5 human lung fibroblasts, TGF-β",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: TGF-beta | concentration sample (ng/nl): 156.26 | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL18573"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356553",
+    "title": "Control 1 Untreated [CtrC1UT]",
+    "organism": "Homo sapiens",
+    "source": "Control Untreated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: Normal HPFs | treatment: Untreated",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356554",
+    "title": "Control 1 TGFβ treated [CtrC1TGF]",
+    "organism": "Homo sapiens",
+    "source": "Control TGFβ treated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: Normal HPFs | treatment: Treated with TGFβ at 1nM for ~16 hrs",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356555",
+    "title": "Control 2 Untreated [CtrC2UT]",
+    "organism": "Homo sapiens",
+    "source": "Control Untreated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: Normal HPFs | treatment: Untreated",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356556",
+    "title": "Control 2 TGFβ treated [CtrC2TGF]",
+    "organism": "Homo sapiens",
+    "source": "Control TGFβ treated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: Normal HPFs | treatment: Treated with TGFβ at 1nM for ~16 hrs",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356557",
+    "title": "Control 3 Untreated [CtrC3UT]",
+    "organism": "Homo sapiens",
+    "source": "Control Untreated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: Normal HPFs | treatment: Untreated",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356558",
+    "title": "Control 3 TGFβ treated [CtrC3TGF]",
+    "organism": "Homo sapiens",
+    "source": "Control TGFβ treated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: Normal HPFs | treatment: Treated with TGFβ at 1nM for ~16 hrs",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356559",
+    "title": "IPF 1 Untreated [IPFC1UT]",
+    "organism": "Homo sapiens",
+    "source": "IPF Untreated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: IPF (Idiopathic Pulmonary Fibrosis) HPFs | treatment: Untreated",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356560",
+    "title": "IPF 1 TGFβ treated [IPFC1TGF]",
+    "organism": "Homo sapiens",
+    "source": "IPF TGFβ treated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: IPF (Idiopathic Pulmonary Fibrosis) HPFs | treatment: Treated with TGFβ at 1nM for ~16 hrs",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356561",
+    "title": "IPF 2 Untreated [IPFC2UT]",
+    "organism": "Homo sapiens",
+    "source": "IPF Untreated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: IPF (Idiopathic Pulmonary Fibrosis) HPFs | treatment: Untreated",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356562",
+    "title": "IPF 2 TGFβ treated [IPFC2TGF]",
+    "organism": "Homo sapiens",
+    "source": "IPF TGFβ treated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: IPF (Idiopathic Pulmonary Fibrosis) HPFs | treatment: Treated with TGFβ at 1nM for ~16 hrs",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356563",
+    "title": "IPF 4 Untreated [IPFC4UT]",
+    "organism": "Homo sapiens",
+    "source": "IPF Untreated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: IPF (Idiopathic Pulmonary Fibrosis) HPFs | treatment: Untreated",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE119007",
+    "gsm": "GSM3356564",
+    "title": "IPF 4 TGFβ treated [IPFC4TGF]",
+    "organism": "Homo sapiens",
+    "source": "IPF TGFβ treated",
+    "characteristics": "tissue: lung | cell type: human lung fibroblasts (HPFs) | sample group: IPF (Idiopathic Pulmonary Fibrosis) HPFs | treatment: Treated with TGFβ at 1nM for ~16 hrs",
+    "treatment_protocol": "Treated with TGFβ at 1nM for ~16 hrs, as indicated per sample",
+    "platform": "GPL20301"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393283",
+    "title": "MS7_1",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: Media | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393284",
+    "title": "MS7_2",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: Media | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393285",
+    "title": "MS7_3",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: Media | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393286",
+    "title": "MS7_4",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393287",
+    "title": "MS7_5",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393288",
+    "title": "MS7_6",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393289",
+    "title": "MS7_7",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Saracatanib | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393290",
+    "title": "MS7_8",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Saracatanib | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393291",
+    "title": "MS7_9",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Saracatanib | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393292",
+    "title": "MS7_10",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Nintedanib | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393293",
+    "title": "MS7_11",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Nintedanib | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393294",
+    "title": "MS7_12",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Nintedanib | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393295",
+    "title": "MS7_13",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Pirfenidone | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393296",
+    "title": "MS7_14",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Pirfenidone | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393297",
+    "title": "MS7_15",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Pirfenidone | stimulation: TGFb | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393298",
+    "title": "MS7_16",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Saracatanib | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393299",
+    "title": "MS7_17",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Saracatanib | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393300",
+    "title": "MS7_18",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Saracatanib | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393301",
+    "title": "MS7_19",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Nintedanib | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393302",
+    "title": "MS7_20",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Nintedanib | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393303",
+    "title": "MS7_21",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Nintedanib | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393304",
+    "title": "MS7_22",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Pirfenidone | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393305",
+    "title": "MS7_23",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Pirfenidone | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393306",
+    "title": "MS7_24",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Pirfenidone | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393307",
+    "title": "MS7_25",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393308",
+    "title": "MS7_26",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393309",
+    "title": "MS7_27",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Vehicle A | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393310",
+    "title": "MS7_28",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Media | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393311",
+    "title": "MS7_29",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Media | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE178518",
+    "gsm": "GSM5393312",
+    "title": "MS7_30",
+    "organism": "Homo sapiens",
+    "source": "Normal Human Lung Fibroblast",
+    "characteristics": "inhibitor: Media | stimulation: Vehicle B | timepoint: 24 Hours",
+    "treatment_protocol": "NHLFs were treated with drugs or vehicle controls with and without TGF-β (10 conditions: 3 replicates each of vehicle A + media; vehicle A + TGF-β; saracatinib + TGF-β; nintedanib + TGF-β; pirfenidone + TGF-β; saracatinib + vehicle B; nintedanib+ vehicle B; pirfenidone + vehicle B; vehicle A + vehicle B; media + vehicle B).",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076149",
+    "title": "No treated control #1",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: untreated | time: control",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076150",
+    "title": "No treated control #2",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: untreated | time: control",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076151",
+    "title": "No treated control #3",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: untreated | time: control",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076152",
+    "title": "TGF beta1 treated for 48h #1",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: TGF beta1 | time: 48h",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076153",
+    "title": "TGF beta1 treated for 48h #2",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: TGF beta1 | time: 48h",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076154",
+    "title": "TGF beta1 treated for 48h #3",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: TGF beta1 | time: 48h",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076155",
+    "title": "TGF beta1 treated for 96h #1",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: TGF beta1 | time: 96h",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076156",
+    "title": "TGF beta1 treated for 96h #2",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: TGF beta1 | time: 96h",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE43992",
+    "gsm": "GSM1076157",
+    "title": "TGF beta1 treated for 96h #3",
+    "organism": "Homo sapiens",
+    "source": "human lung fibroblasts MRC-5 cells",
+    "characteristics": "cell line: lung fibroblasts MRC-5 | agent: TGF beta1 | time: 96h",
+    "treatment_protocol": "After overnight serum starvation, cells were treat with TGF beta1 for 48 h or 96 h",
+    "platform": "GPL11432"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490775",
+    "title": "Primary human fibroblasts at 24hrs after stimulation with TGFB1 Fib_24_24hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490776",
+    "title": "Primary human fibroblasts at 2hrs after stimulation with TGFB1 Fib_24_2hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490777",
+    "title": "Primary human fibroblasts at 45mins after stimulation with TGFB1 Fib_24_45m",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490778",
+    "title": "Primary human fibroblasts at 6hrs after stimulation with TGFB1 Fib_24_6hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490779",
+    "title": "Primary human fibroblasts  Fib_24_bsl",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490780",
+    "title": "Primary human fibroblasts at 24hrs after stimulation with TGFB1 Fib_27_24hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490781",
+    "title": "Primary human fibroblasts at 2hrs after stimulation with TGFB1 Fib_27_2hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490782",
+    "title": "Primary human fibroblasts at 45mins after stimulation with TGFB1 Fib_27_45m",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490783",
+    "title": "Primary human fibroblasts at 6hrs after stimulation with TGFB1 Fib_27_6hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490784",
+    "title": "Primary human fibroblasts  Fib_27_bsl",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490785",
+    "title": "Primary human fibroblasts at 24hrs after stimulation with TGFB1 Fib_34_24hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490786",
+    "title": "Primary human fibroblasts at 2hrs after stimulation with TGFB1 Fib_34_2hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490787",
+    "title": "Primary human fibroblasts at 45mins after stimulation with TGFB1 Fib_34_45m",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490788",
+    "title": "Primary human fibroblasts at 6hrs after stimulation with TGFB1 Fib_34_6hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490789",
+    "title": "Primary human fibroblasts  Fib_34_bsl",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490790",
+    "title": "Primary human fibroblasts at 24hrs after stimulation with TGFB1 Fib_41_24hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490791",
+    "title": "Primary human fibroblasts at 2hrs after stimulation with TGFB1 Fib_41_2hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490792",
+    "title": "Primary human fibroblasts at 45mins after stimulation with TGFB1 Fib_41_45m",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490793",
+    "title": "Primary human fibroblasts at 6hrs after stimulation with TGFB1 Fib_41_6hr",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490794",
+    "title": "Primary human fibroblasts  Fib_41_bsl",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: Ribo-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490795",
+    "title": "Primary human fibroblasts at 24hrs after stimulation with TGFB1 Fib_24_24hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490796",
+    "title": "Primary human fibroblasts at 2hrs after stimulation with TGFB1 Fib_24_2hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490797",
+    "title": "Primary human fibroblasts at 45mins after stimulation with TGFB1 Fib_24_45m_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490798",
+    "title": "Primary human fibroblasts at 6hrs after stimulation with TGFB1 Fib_24_6hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490799",
+    "title": "Primary human fibroblasts  Fib_24_bsl_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 1",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490800",
+    "title": "Primary human fibroblasts at 24hrs after stimulation with TGFB1 Fib_27_24hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490801",
+    "title": "Primary human fibroblasts at 2hrs after stimulation with TGFB1 Fib_27_2hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490802",
+    "title": "Primary human fibroblasts at 45mins after stimulation with TGFB1 Fib_27_45m_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490803",
+    "title": "Primary human fibroblasts at 6hrs after stimulation with TGFB1 Fib_27_6hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490804",
+    "title": "Primary human fibroblasts  Fib_27_bsl_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 2",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490805",
+    "title": "Primary human fibroblasts at 24hrs after stimulation with TGFB1 Fib_34_24hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490806",
+    "title": "Primary human fibroblasts at 2hrs after stimulation with TGFB1 Fib_34_2hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490807",
+    "title": "Primary human fibroblasts at 45mins after stimulation with TGFB1 Fib_34_45m_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490808",
+    "title": "Primary human fibroblasts at 6hrs after stimulation with TGFB1 Fib_34_6hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490809",
+    "title": "Primary human fibroblasts  Fib_34_bsl_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 3",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490810",
+    "title": "Primary human fibroblasts at 24hrs after stimulation with TGFB1 Fib_41_24hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490811",
+    "title": "Primary human fibroblasts at 2hrs after stimulation with TGFB1 Fib_41_2hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490812",
+    "title": "Primary human fibroblasts at 45mins after stimulation with TGFB1 Fib_41_45m_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490813",
+    "title": "Primary human fibroblasts at 6hrs after stimulation with TGFB1 Fib_41_6hr_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE123018",
+    "gsm": "GSM3490814",
+    "title": "Primary human fibroblasts  Fib_41_bsl_RNA",
+    "organism": "Homo sapiens",
+    "source": "Patient 4",
+    "characteristics": "cell type: Cardiac fibroblasts | sequencing: RNA-seq",
+    "treatment_protocol": "",
+    "platform": "GPL11154"
+  },
+  {
+    "dataset": "GSE97833",
+    "gsm": "GSM2579130",
+    "title": "MRC5 control rep1",
+    "organism": "Homo sapiens",
+    "source": "MRC5 control",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: control | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL17077"
+  },
+  {
+    "dataset": "GSE97833",
+    "gsm": "GSM2579131",
+    "title": "MRC5 control rep2",
+    "organism": "Homo sapiens",
+    "source": "MRC5 control",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: control | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL17077"
+  },
+  {
+    "dataset": "GSE97833",
+    "gsm": "GSM2579132",
+    "title": "MRC5 + TGF-β rep1",
+    "organism": "Homo sapiens",
+    "source": "MRC5 + TGF-β",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: TGF-beta | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL17077"
+  },
+  {
+    "dataset": "GSE97833",
+    "gsm": "GSM2579133",
+    "title": "MRC5 + TGF-β rep2",
+    "organism": "Homo sapiens",
+    "source": "MRC5 + TGF-β",
+    "characteristics": "strain: C57BL/6 | age: 9 - 12 wks | cell line: MRC5 | cell type: pulmonary fibroblast cell line | treatment: TGF-beta | rin number: 10",
+    "treatment_protocol": "Human MRC5 pulmonary fibroblasts (CCL-171) were exposed or not to TGF-β at 10 ng/mL. RNA samples were harvested 24 hours after TGF-β exposition.",
+    "platform": "GPL17077"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040245",
+    "title": "Untreated MRC-5 human lung fibroblast cells, sample #1",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: fibroblast | genotype: WT | treatment: DMSO",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040246",
+    "title": "Untreated MRC-5 human lung fibroblast cells, sample #2",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: fibroblast | genotype: WT | treatment: DMSO",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040247",
+    "title": "Untreated MRC-5 human lung fibroblast cells, sample #3",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: fibroblast | genotype: WT | treatment: DMSO",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040248",
+    "title": "MFB cells (FB cells after a 48h treatment of single-dose TGF-β1 at 10ng/mL), sample #1",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: myofibroblast | genotype: WT | treatment: 48h treatment of single-dose TGF-Beta1 at 10ng/mL",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040249",
+    "title": "MFB cells (FB cells after a 48h treatment of single-dose TGF-β1 at 10ng/mL), sample #2",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: myofibroblast | genotype: WT | treatment: 48h treatment of single-dose TGF-Beta1 at 10ng/mL",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040250",
+    "title": "MFB cells (FB cells after a 48h treatment of single-dose TGF-β1 at 10ng/mL), sample #3",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: myofibroblast | genotype: WT | treatment: 48h treatment of single-dose TGF-Beta1 at 10ng/mL",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040251",
+    "title": "MFB cells after a 24h of non-contact co-culture with umbilical cord blood-derived mesenchymal stem cells (uMSC), #1",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: FB-like cell | genotype: WT | treatment: MFB cells after a 24h of non-contact co-culture with",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040252",
+    "title": "MFB cells after a 24h of non-contact co-culture with umbilical cord blood-derived mesenchymal stem cells (uMSC), #2",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: FB-like cell | genotype: WT | treatment: MFB cells after a 24h of non-contact co-culture with",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE225159",
+    "gsm": "GSM7040253",
+    "title": "MFB cells after a 24h of non-contact co-culture with umbilical cord blood-derived mesenchymal stem cells (uMSC), #3",
+    "organism": "Homo sapiens",
+    "source": "lung",
+    "characteristics": "tissue: lung | cell line: MRC-5 | cell type: FB-like cell | genotype: WT | treatment: MFB cells after a 24h of non-contact co-culture with",
+    "treatment_protocol": "For MFB differentiation, FB was serum-starved in FBS-free DMEM overnight and stimulated with 10ng/mL TGF-β1 (PeroTech, USA) for 48h to induce MFB differentiation",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE297776",
+    "gsm": "GSM8999209",
+    "title": "MRC5 cells, control, 48h (mRNA)",
+    "organism": "Homo sapiens",
+    "source": "cell line",
+    "characteristics": "tissue: cell line | cell line: MRC5 | cell type: cell line | genotype: WT | treatment: DMSO",
+    "treatment_protocol": "",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE297776",
+    "gsm": "GSM8999210",
+    "title": "MRC5 cells,TGF-β1 treatment, 48h (mRNA)",
+    "organism": "Homo sapiens",
+    "source": "cell line",
+    "characteristics": "tissue: cell line | cell line: MRC5 | cell type: cell line | genotype: WT | treatment: TGF-β1",
+    "treatment_protocol": "",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE297776",
+    "gsm": "GSM8999211",
+    "title": "MRC5 cells, luteolin plus TGF-β1 treatment in MRC5 cell line,  48h (mRNA)",
+    "organism": "Homo sapiens",
+    "source": "cell line",
+    "characteristics": "tissue: cell line | cell line: MRC5 | cell type: cell line | genotype: WT | treatment: luteolin plus TGF-β1",
+    "treatment_protocol": "",
+    "platform": "GPL24676"
+  },
+  {
+    "dataset": "GSE297776",
+    "gsm": "GSM8999212",
+    "title": "MRC5 cells, control, 48h  (miRNA)",
+    "organism": "Homo sapiens",
+    "source": "cell line",
+    "characteristics": "tissue: cell line | cell line: MRC5 | cell type: cell line | genotype: WT | treatment: DMSO",
+    "treatment_protocol": "",
+    "platform": "GPL18573"
+  },
+  {
+    "dataset": "GSE297776",
+    "gsm": "GSM8999213",
+    "title": "MRC5 cells,TGF-β1 treatment, 48h  (miRNA)",
+    "organism": "Homo sapiens",
+    "source": "cell line",
+    "characteristics": "tissue: cell line | cell line: MRC5 | cell type: cell line | genotype: WT | treatment: TGF-β1",
+    "treatment_protocol": "",
+    "platform": "GPL18573"
+  },
+  {
+    "dataset": "GSE297776",
+    "gsm": "GSM8999214",
+    "title": "MRC5 cells, luteolin plus TGF-β1 treatment in MRC5 cell line,  48h  (miRNA)",
+    "organism": "Homo sapiens",
+    "source": "cell line",
+    "characteristics": "tissue: cell line | cell line: MRC5 | cell type: cell line | genotype: WT | treatment: luteolin plus TGF-β1",
+    "treatment_protocol": "",
+    "platform": "GPL18573"
+  }
+]

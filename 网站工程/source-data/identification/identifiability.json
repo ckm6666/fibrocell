@@ -1,0 +1,217 @@
+{
+  "version": "0.3.1",
+  "checkpoint": "02_identifiability_and_domain",
+  "date": "2026-11-29",
+  "target_cell": "MRC-5",
+  "result_type": "identifiability_analysis_not_calibration",
+  "parameters": [
+    {
+      "id": "K_L",
+      "value": null,
+      "status": "fixed_dose_structural_confounding",
+      "reason": "与k_r_on在固定L下仅以组合k_r_on·L/(K_L+L)进入方程",
+      "required": "同背景多剂量的受体/信号数值序列；合适的观测映射和可识别性检验"
+    },
+    {
+      "id": "k_r_on",
+      "value": null,
+      "status": "fixed_dose_structural_confounding",
+      "reason": "与K_L存在精确不可区分组合",
+      "required": "同上；单个RNA剂量终点不能当作受体结合常数"
+    },
+    {
+      "id": "k_r_off",
+      "value": null,
+      "status": "insufficient_target_observations",
+      "reason": "没有MRC-5有效受体活性时间测量",
+      "required": "早期信号、刺激撤除或其他有信息的输入设计；明确测量尺度"
+    },
+    {
+      "id": "k_s_on",
+      "value": null,
+      "status": "insufficient_target_observations",
+      "reason": "未观测有效R与S动态及其尺度",
+      "required": "同背景受体与pSMAD/总SMAD等定量时间序列；建立观测模型"
+    },
+    {
+      "id": "k_s_off",
+      "value": null,
+      "status": "insufficient_target_observations",
+      "reason": "稳态或单终点无法确定失活速度",
+      "required": "同背景激活及衰减过程；区分总SMAD与磷酸化信号"
+    },
+    {
+      "id": "d_acta2",
+      "value": null,
+      "status": "insufficient_target_observations",
+      "reason": "单一ACTA2终点无法区分RNA周转与诱导幅度",
+      "required": "同背景ACTA2 RNA时间序列与信号输入；必要时独立周转证据"
+    },
+    {
+      "id": "a_acta2",
+      "value": null,
+      "status": "insufficient_target_observations",
+      "reason": "ACTA2观测尺度与有效信号输入未知",
+      "required": "匹配RNA与信号读出；明确从模型状态到测量值的观测映射"
+    },
+    {
+      "id": "d_col1a1",
+      "value": null,
+      "status": "insufficient_target_observations",
+      "reason": "单一COL1A1终点无法区分RNA周转与诱导幅度",
+      "required": "同背景COL1A1 RNA时间序列与信号输入；必要时独立周转证据"
+    },
+    {
+      "id": "a_col1a1",
+      "value": null,
+      "status": "insufficient_target_observations",
+      "reason": "COL1A1观测尺度与有效信号输入未知",
+      "required": "匹配RNA与信号读出；明确观测映射"
+    },
+    {
+      "id": "r0",
+      "value": null,
+      "status": "initial_state_unmeasured",
+      "reason": "缺少刺激前受体活性及其测量尺度",
+      "required": "真实0 h测量和观测映射"
+    },
+    {
+      "id": "s0",
+      "value": null,
+      "status": "initial_state_unmeasured",
+      "reason": "缺少刺激前有效SMAD状态",
+      "required": "真实0 h信号测量；pSMAD比例不自动等于M1归一化活性"
+    },
+    {
+      "id": "m_acta2_0",
+      "value": null,
+      "status": "initial_state_unmeasured",
+      "reason": "24 h未刺激对照不是刺激前初值",
+      "required": "同研究同培养背景0 h RNA；明确相对单位"
+    },
+    {
+      "id": "m_col1a1_0",
+      "value": null,
+      "status": "initial_state_unmeasured",
+      "reason": "48 h未刺激对照不是刺激前初值",
+      "required": "同研究同培养背景0 h RNA；明确相对单位"
+    }
+  ],
+  "identified_kinetic_parameters": 0,
+  "identified_initial_conditions": 0,
+  "fixed_dose_proof": {
+    "formula": "a_R(L)=k_r_on*L/(K_L+L)",
+    "transformation": "K_L_new>0; k_r_on_new=k_r_on*(K_L_new+L)/(K_L+L)",
+    "explanation": "固定L下，改变K_L并按此变换k_r_on会得到完全相同的方程；即便观测无噪声，也不能在这个输入设计下分别识别这两个量。仅此处为精确结构不可识别结论；其他参数列为当前观测不足。",
+    "illustrative_only": true,
+    "profiles": [
+      {
+        "K_L": 2,
+        "k_r_on": 1.2
+      },
+      {
+        "K_L": 20,
+        "k_r_on": 3
+      }
+    ],
+    "dose_ng_ml": 10,
+    "effective_activation_per_h": 1.0,
+    "four_state_max_abs_difference_fixed_dose": 0.0,
+    "four_state_max_abs_difference_other_dose": 0.4852321702191795,
+    "other_dose_ng_ml": 2
+  },
+  "endpoint_counterexample": {
+    "dataset": "GSE97829",
+    "raw_sha256": "44a7223824ab2a991f140bd7b7421093d0fde44eb2779be1ac3c3d32be3b53d8",
+    "summary_sha256": "6b701d2bcaa3f22b7603f988c9ceb7f628a016a4c848ce21e02b932cea26eb8f",
+    "formula": "z(t)=A*(1-exp(-k*t)); A=observed_delta_24h/(1-exp(-24*k))",
+    "unit": "mean log2(CPM+1) TGF minus control",
+    "zero_value": "z(0)=0是该示例函数的假设，不是实测M1初值。",
+    "purpose": "三个任意选择的k均精确经过真实24 h组均值差；说明一个终点不能识别速率。它们不是拟合参数、候选置信区间或可靠预测。",
+    "rate_choices_per_h": [
+      0.02,
+      0.1,
+      0.5
+    ],
+    "families": [
+      {
+        "gene": "ACTA2",
+        "demonstration_rate_per_h": 0.02,
+        "demonstration_half_time_h": 34.657359027997266,
+        "conditional_asymptote": 9.919030077036718,
+        "observed_delta_24h": 3.781299002540811,
+        "residual_at_24h": 0.0,
+        "curve_12h": 2.116444663682514,
+        "curve_48h": 6.121104024766191,
+        "result_type": "nonidentifiability_counterexample_not_prediction"
+      },
+      {
+        "gene": "ACTA2",
+        "demonstration_rate_per_h": 0.1,
+        "demonstration_half_time_h": 6.931471805599452,
+        "conditional_asymptote": 4.1585545609528,
+        "observed_delta_24h": 3.781299002540811,
+        "residual_at_24h": 0.0,
+        "curve_12h": 2.9060219972727284,
+        "curve_48h": 4.12433070882661,
+        "result_type": "nonidentifiability_counterexample_not_prediction"
+      },
+      {
+        "gene": "ACTA2",
+        "demonstration_rate_per_h": 0.5,
+        "demonstration_half_time_h": 1.3862943611198906,
+        "conditional_asymptote": 3.781322235787604,
+        "observed_delta_24h": 3.781299002540811,
+        "residual_at_24h": 0.0,
+        "curve_12h": 3.7719492750649684,
+        "curve_48h": 3.7813222356448537,
+        "result_type": "nonidentifiability_counterexample_not_prediction"
+      },
+      {
+        "gene": "COL1A1",
+        "demonstration_rate_per_h": 0.02,
+        "demonstration_half_time_h": 34.657359027997266,
+        "conditional_asymptote": 3.6639049800699497,
+        "observed_delta_24h": 1.3967414292468554,
+        "residual_at_24h": 0.0,
+        "curve_12h": 0.7817752424464322,
+        "curve_48h": 2.2610218283123813,
+        "result_type": "nonidentifiability_counterexample_not_prediction"
+      },
+      {
+        "gene": "COL1A1",
+        "demonstration_rate_per_h": 0.1,
+        "demonstration_half_time_h": 6.931471805599452,
+        "conditional_asymptote": 1.536092606578671,
+        "observed_delta_24h": 1.3967414292468554,
+        "residual_at_24h": 0.0,
+        "curve_12h": 1.073430404516048,
+        "curve_48h": 1.5234509529826588,
+        "result_type": "nonidentifiability_counterexample_not_prediction"
+      },
+      {
+        "gene": "COL1A1",
+        "demonstration_rate_per_h": 0.5,
+        "demonstration_half_time_h": 1.3862943611198906,
+        "conditional_asymptote": 1.3967500111755287,
+        "observed_delta_24h": 1.3967414292468554,
+        "residual_at_24h": 0.0,
+        "curve_12h": 1.3932878140450686,
+        "curve_48h": 1.3967500111227995,
+        "result_type": "nonidentifiability_counterexample_not_prediction"
+      }
+    ]
+  },
+  "validated_prediction_domains": [],
+  "observation_lookup_only": true,
+  "observation_map_identified": false,
+  "next_public_data_criteria": [
+    "目标MRC-5、相同培养与刺激方案",
+    "刺激前0 h及足以描述上升/衰减的多个时间点；点数本身不保证可识别",
+    "多个剂量并覆盖响应变化区，保留每个条件的未刺激对照",
+    "明确生物重复、传代/血清/培养基/密度及批次；技术孔不冒充独立样本",
+    "数值RNA及受体/信号读出和单位/归一化说明，补齐观测映射",
+    "按整剂量、时间或独立研究留出；先冻结计划，再查看新留出结果",
+    "检查参数区间、参数相关性与外部误差；没通过就缩减模型或拒绝外推"
+  ]
+}

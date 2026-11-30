@@ -1,0 +1,71 @@
+{
+  "analysis": "GSE262856_RNA_state_observations_v1",
+  "date": "2026-11-29",
+  "frozen_before_target_gene_values": true,
+  "source_sha256": "aff9e476d5663f3932667ae9e6576590e8277c25e408907e9eeefeb24f3355af",
+  "primary_genes": [
+    "SIRT3",
+    "SIRT6",
+    "SIRT7",
+    "ACTA2",
+    "COL1A1"
+  ],
+  "context_genes": [
+    "MKI67",
+    "CDKN1A",
+    "CDKN2A",
+    "ST8SIA1",
+    "CCNB1",
+    "TOP2A"
+  ],
+  "selected_samples": [
+    {
+      "gsm": "GSM8180575",
+      "title": "Prolif_PDL30_1",
+      "matrix_sample": "PDL30_1",
+      "group": "young"
+    },
+    {
+      "gsm": "GSM8180576",
+      "title": "Prolif_PDL30_2",
+      "matrix_sample": "PDL30_2",
+      "group": "young"
+    },
+    {
+      "gsm": "GSM8180577",
+      "title": "Prolif_PDL30_3",
+      "matrix_sample": "PDL30_3",
+      "group": "young"
+    },
+    {
+      "gsm": "GSM8180584",
+      "title": "Sen_Rep_1",
+      "matrix_sample": "Sen_Rep_1",
+      "group": "replicative_senescent"
+    },
+    {
+      "gsm": "GSM8180585",
+      "title": "Sen_Rep_2",
+      "matrix_sample": "Sen_Rep_2",
+      "group": "replicative_senescent"
+    },
+    {
+      "gsm": "GSM8180586",
+      "title": "Sen_Rep_3",
+      "matrix_sample": "Sen_Rep_3",
+      "group": "replicative_senescent"
+    }
+  ],
+  "exclude_other_15_samples": "RAS-transduced backgrounds, induction D5/D8 and bleomycin samples are not merged into this comparison.",
+  "measurement": "provided TPM and log2(TPM+1), no TPM renormalization",
+  "summary": "three sample points, group mean log2(TPM+1), difference of group mean log2(TPM+1); not DESeq2 log2FC",
+  "count_policy": "RSEM expected counts may be fractional; do not round to create DESeq2-compatible integer data. No differential p-values planned for this stage.",
+  "missing_policy": "preserve missing; no zero imputation. Exclude genes with missing data from exploratory PCA; do not replace missing target-gene values.",
+  "PCA": "selected six samples only, genes TPM>=1 in at least3 samples, top500 by variance of log2(TPM+1); centered, no feature z-scoring; exploratory only",
+  "limits": [
+    "population bulk RNA, not intracellular live tracking or single-cell samples",
+    "young/senescent classes are not observed timepoints of the PDL growth trace",
+    "GEO5%FBS versus paper10%FBS conflict retained",
+    "no apoptosis or DNA content inference; no transcription/degradation-rate calibration"
+  ]
+}

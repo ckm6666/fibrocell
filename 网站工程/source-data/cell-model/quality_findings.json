@@ -1,0 +1,58 @@
+[
+  {
+    "id": "Q01",
+    "dataset": "GSE97829",
+    "severity": "high",
+    "finding": "单一24 h、单剂量；未测刺激前初值或上游信号",
+    "effect": "不能唯一识别最小M1的9个参数，不能验证时间/剂量外推",
+    "remedy": "增加目标细胞的早期信号、后期RNA、剂量及撤除数据"
+  },
+  {
+    "id": "Q02",
+    "dataset": "GSE97829",
+    "severity": "high",
+    "finding": "人MRC-5描述与C57BL/6/周龄字段矛盾",
+    "effect": "来源注释尚待核实，保留研究身份与比对信息；不作为动物模型训练",
+    "remedy": "检查原论文与比对信息，必要时重新处理公开原始序列"
+  },
+  {
+    "id": "Q03",
+    "dataset": "GSE119007",
+    "severity": "high",
+    "finding": "Series摘要称TPM，附表标为log2(CPM)，零编码-10",
+    "effect": "不能直接与D01的log2(CPM+1)拼接；零编码不可直接反变换成真实计数",
+    "remedy": "本轮仅保留附表原值并做研究内描述性比较；核对处理代码后再重算"
+  },
+  {
+    "id": "Q04",
+    "dataset": "GSE119007",
+    "severity": "medium",
+    "finding": "附表CtrlC3TGF与SOFT CtrC3TGF拼写不同",
+    "effect": "若直接关联会丢失或错配样本",
+    "remedy": "记录精确别名映射，其余列逐项匹配GSM；未用模糊匹配"
+  },
+  {
+    "id": "Q05",
+    "dataset": "GSE225159",
+    "severity": "high",
+    "finding": "数据处理写GrCM38/mm10，但Assembly写GRCh38，细胞为人MRC-5",
+    "effect": "不能在未澄清时宣布外部验证数据已通过；ENSG前缀只是支持线索",
+    "remedy": "核对原始参考基因组/注释与可复现流程；必要时重比对"
+  },
+  {
+    "id": "Q06",
+    "dataset": "GSE225159",
+    "severity": "high",
+    "finding": "60649行，60605唯一ID；44组重复，其中27组计数相同、17组不同",
+    "effect": "任意去重或相加都可能影响基因观测和归一化",
+    "remedy": "保留原表，先解释重复成因，建立与注释一致的聚合/去重政策；未自动更改"
+  },
+  {
+    "id": "Q07",
+    "dataset": "GSE43992;GSE123018;GSE97833;GSE297776",
+    "severity": "high_for_target_use",
+    "finding": "分别涉及miRNA、心脏细胞、同研究潜在重叠、每层级每条件单文库",
+    "effect": "不能充当独立MRC-5 mRNA动力学验证",
+    "remedy": "分类登记，限制用途，不按文件数量计算独立证据量"
+  }
+]

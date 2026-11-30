@@ -1,0 +1,139 @@
+{
+  "project": "纤胞智演",
+  "model_name": "five_gene_logistic_demo_v1",
+  "dataset_id": "GSE97829",
+  "created_at": "2026-11-27T20:52:56.117727+08:00",
+  "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829",
+  "purpose": "教学与探索性演示：基于RNA表达识别同一研究的对照和TGF-β刺激样本",
+  "cell_type": "MRC-5",
+  "time_h": 24,
+  "tgf_dose_ng_ml": 10,
+  "feature_order": [
+    "SIRT3",
+    "SIRT6",
+    "SIRT7",
+    "ACTA2",
+    "COL1A1"
+  ],
+  "input_unit": "log2(CPM+1)",
+  "preprocessing": "CPM按每个样本完整基因矩阵归一化；StandardScaler在每个训练折单独fit",
+  "classifier": "scikit-learn LogisticRegression",
+  "parameters": {
+    "C": 1.0,
+    "l1_ratio": 0.0,
+    "solver": "lbfgs",
+    "max_iter": 1000,
+    "random_state": 42
+  },
+  "class_mapping": {
+    "0": "control",
+    "1": "tgf"
+  },
+  "score_calibrated": false,
+  "threshold": 0.5,
+  "hyperparameter_search": false,
+  "features_selected_before_model_fitting": true,
+  "validation_schemes": {
+    "leave_one_out": "6折，每次5训练/1测试",
+    "replicate_label_holdout": "3折，同rep编号的对照及刺激一起留出，每次4训练/2测试；分组仅作保守检查"
+  },
+  "metrics": [
+    {
+      "validation_scheme": "leave_one_out",
+      "estimator": "logistic_regression",
+      "n_samples": 6,
+      "n_correct": 6.0,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "log_loss": 0.1393746459,
+      "brier_score": 0.0199620384,
+      "tn": 3.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "tp": 3.0
+    },
+    {
+      "validation_scheme": "leave_one_out",
+      "estimator": "training_prior_baseline",
+      "n_samples": 6,
+      "n_correct": 0.0,
+      "accuracy": 0.0,
+      "balanced_accuracy": 0.0,
+      "log_loss": 0.9162907319,
+      "brier_score": 0.36,
+      "tn": 0.0,
+      "fp": 3.0,
+      "fn": 3.0,
+      "tp": 0.0
+    },
+    {
+      "validation_scheme": "leave_one_out",
+      "estimator": "fixed_0.5_score_reference",
+      "n_samples": 6,
+      "n_correct": null,
+      "accuracy": null,
+      "balanced_accuracy": null,
+      "log_loss": 0.6931471806,
+      "brier_score": 0.25,
+      "tn": null,
+      "fp": null,
+      "fn": null,
+      "tp": null
+    },
+    {
+      "validation_scheme": "replicate_label_holdout",
+      "estimator": "logistic_regression",
+      "n_samples": 6,
+      "n_correct": 6.0,
+      "accuracy": 1.0,
+      "balanced_accuracy": 1.0,
+      "log_loss": 0.1263261473,
+      "brier_score": 0.0166266016,
+      "tn": 3.0,
+      "fp": 0.0,
+      "fn": 0.0,
+      "tp": 3.0
+    },
+    {
+      "validation_scheme": "replicate_label_holdout",
+      "estimator": "training_prior_baseline",
+      "n_samples": 6,
+      "n_correct": 3.0,
+      "accuracy": 0.5,
+      "balanced_accuracy": 0.5,
+      "log_loss": 0.6931471806,
+      "brier_score": 0.25,
+      "tn": 3.0,
+      "fp": 0.0,
+      "fn": 3.0,
+      "tp": 0.0
+    },
+    {
+      "validation_scheme": "replicate_label_holdout",
+      "estimator": "fixed_0.5_score_reference",
+      "n_samples": 6,
+      "n_correct": null,
+      "accuracy": null,
+      "balanced_accuracy": null,
+      "log_loss": 0.6931471806,
+      "brier_score": 0.25,
+      "tn": null,
+      "fp": null,
+      "fn": null,
+      "tp": null
+    }
+  ],
+  "baseline_interpretation": "留一法训练集中是3:2，每次留出的样本属于训练折中的少数类，所以仅按训练集多数类猜测会得到0/6。这不是随机猜测准确率；不要把模型对这个基线的优势包装为泛化能力。按重复编号整体留出时训练集为2:2；prior基线按实现的平票规则预测同一类，得到3/6。另提供固定0.5得分的log loss与Brier参考，不为随机过程虚构一次准确率。",
+  "limitations": [
+    "同一研究只有6个样本；两种留出结果都不是独立研究或前瞻验证，不能代表真实泛化性能。",
+    "分类标签是对照/刺激处理；不能解释为健康人/肺纤维化患者或临床诊断。",
+    "score_tgf是predict_proba输出的未校准模型得分，不是置信度、正确率或患病概率。",
+    "replicate_label整体留出只是保守敏感性检查；来源资料未确认同编号是否为配对或同一批次，不能据此保证批次独立。",
+    "全部5个特征在模型训练前固定，C=1，不做参数搜索；仍需要独立数据评价。",
+    "CPM仅作测序深度的初步校正，表达单位与预处理需匹配；不支持不同平台/细胞/时间的直接迁移。",
+    "原始样本说明存在人源MRC5与小鼠品系/年龄字段冲突，已保留和标记；这些字段不进入特征。",
+    "回归系数与局部贡献解释模型的判别分数，不证明任何基因直接调控其他基因或纤维化。",
+    "全6样本拟合的模型仅供接口演示；不能把其在这些训练样本上的输出报告为验证结果。",
+    "不预测48 h、剂量响应、蛋白变化、基因敲低或治疗效果。"
+  ]
+}

@@ -1,0 +1,718 @@
+{
+  "dataset": "GSE97829",
+  "analysis_id": "GSE97829_exploratory_transcriptome_v1",
+  "input_sha256": "44a7223824ab2a991f140bd7b7421093d0fde44eb2779be1ac3c3d32be3b53d8",
+  "plan_sha256": "4e47311abf34ae61ca0fe9320dfc923f2acefc95a82e717a5704e1ef2ca25dc2",
+  "raw_features": 56734,
+  "filtered_features": 21011,
+  "excluded_low_count_features": 35723,
+  "finite_pvalues": 21010,
+  "finite_padj": 21010,
+  "display_up": 1369,
+  "display_down": 1547,
+  "display_not_selected": 18094,
+  "display_excluded_NA": 1,
+  "PCA_feature_count": 500,
+  "PCA_variance_ratio": [
+    0.9761694637748646,
+    0.01136704322709748,
+    0.006805184349057417,
+    0.0034698789100876355,
+    0.002188429738892845
+  ],
+  "PCA_scores": [
+    {
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "PC1": -27.850849951747353,
+      "PC2": 3.034141922373784,
+      "PC3": -2.606549471987788
+    },
+    {
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "PC1": -30.899496015661377,
+      "PC2": -3.7719142780331674,
+      "PC3": 2.4647018970818984
+    },
+    {
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "PC1": -29.318376079640984,
+      "PC2": 0.8124844573942819,
+      "PC3": 0.008962392899495089
+    },
+    {
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "PC1": 28.711740116800833,
+      "PC2": 0.3227030249954935,
+      "PC3": -2.948871692964268
+    },
+    {
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "PC1": 30.349805815380115,
+      "PC2": -4.441707737389194,
+      "PC3": -0.6700549755605921
+    },
+    {
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "PC1": 29.00717611486875,
+      "PC2": 4.044292610658807,
+      "PC3": 3.751811850531254
+    }
+  ],
+  "size_factors": [
+    1.0856628066308287,
+    0.9565720334341802,
+    1.1693009077277807,
+    0.9787075466890381,
+    0.9135586356969355,
+    0.9634346650188742
+  ],
+  "library_totals": {
+    "Control_rep1": 50746010,
+    "Control_rep2": 45256681,
+    "Control_rep3": 55035651,
+    "TGF_rep1": 51453731,
+    "TGF_rep2": 50816422,
+    "TGF_rep3": 48461401
+  },
+  "five_gene_differential": [
+    {
+      "gene": "SIRT3",
+      "baseMean": 472.69004699754646,
+      "log2FoldChange": -0.8575026854932406,
+      "lfcSE": 0.14027417372829012,
+      "stat": -6.113047489085311,
+      "pvalue": 9.774626751074041e-10,
+      "padj": 9.840196839485654e-09,
+      "display_class": "not_selected"
+    },
+    {
+      "gene": "SIRT6",
+      "baseMean": 472.9716498876134,
+      "log2FoldChange": -0.021963642721287462,
+      "lfcSE": 0.15908862687535152,
+      "stat": -0.1380591633272209,
+      "pvalue": 0.8901936595905814,
+      "padj": 0.9310054650802985,
+      "display_class": "not_selected"
+    },
+    {
+      "gene": "SIRT7",
+      "baseMean": 467.48901538225823,
+      "log2FoldChange": -0.19492870466972914,
+      "lfcSE": 0.14954978250746948,
+      "stat": -1.3034368984120266,
+      "pvalue": 0.19242564621178526,
+      "padj": 0.3202013960802795,
+      "display_class": "not_selected"
+    },
+    {
+      "gene": "ACTA2",
+      "baseMean": 157603.4083808201,
+      "log2FoldChange": 3.952569400953721,
+      "lfcSE": 0.13528200738354204,
+      "stat": 29.21725865397365,
+      "pvalue": 1.1706882157396296e-187,
+      "padj": 2.4596159412689616e-184,
+      "display_class": "up"
+    },
+    {
+      "gene": "COL1A1",
+      "baseMean": 160333.00563812107,
+      "log2FoldChange": 1.5832210079521012,
+      "lfcSE": 0.1516045267721106,
+      "stat": 10.443098512038315,
+      "pvalue": 1.575815996186711e-25,
+      "padj": 5.383397411363057e-24,
+      "display_class": "up"
+    }
+  ],
+  "heatmap": [
+    {
+      "gene": "SIRT3",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "blind_VST": 9.196663752569766,
+      "row_z": 0.6483201418931588
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "blind_VST": 9.344205382983105,
+      "row_z": 0.9736699243965743
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "blind_VST": 9.383978349383094,
+      "row_z": 1.0613748381317691
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "blind_VST": 8.499065809030796,
+      "row_z": -0.8899801911680467
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "blind_VST": 8.599905028090607,
+      "row_z": -0.6676157107362413
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "blind_VST": 8.392138841408453,
+      "row_z": -1.1257690025172102
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "blind_VST": 9.013273394381244,
+      "row_z": 0.33308988334934525
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "blind_VST": 8.88627171345711,
+      "row_z": -0.3701906087488249
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "blind_VST": 9.013126086363188,
+      "row_z": 0.3322741551268972
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "blind_VST": 9.048545568220314,
+      "row_z": 0.5284119577849715
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "blind_VST": 9.134885079824457,
+      "row_z": 1.0065229069207486
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "blind_VST": 8.622632948873127,
+      "row_z": -1.8301082944331082
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "blind_VST": 8.968849326036882,
+      "row_z": 0.1766312483690667
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "blind_VST": 9.09385311080091,
+      "row_z": 0.8839510295905095
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "blind_VST": 9.041518338181225,
+      "row_z": 0.5878206365027473
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "blind_VST": 8.932581976766674,
+      "row_z": -0.02858344652765001
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "blind_VST": 8.99323748836378,
+      "row_z": 0.3146289071921048
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "blind_VST": 8.595760731766978,
+      "row_z": -1.9344483751267882
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "blind_VST": 14.243939404140537,
+      "row_z": -0.8984341318409074
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "blind_VST": 14.034247937853461,
+      "row_z": -0.9951059152665594
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "blind_VST": 14.376387398186445,
+      "row_z": -0.837373069021885
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "blind_VST": 18.12605348104003,
+      "row_z": 0.8912948348205931
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "blind_VST": 18.37501693772021,
+      "row_z": 1.0060717582273777
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "blind_VST": 18.000791199378366,
+      "row_z": 0.8335465230813761
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "blind_VST": 16.224823976543497,
+      "row_z": -0.9586307473153112
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "blind_VST": 16.429180477170387,
+      "row_z": -0.7270258148824669
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "blind_VST": 16.213073131690393,
+      "row_z": -0.9719484231410533
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "blind_VST": 17.80401274428755,
+      "row_z": 0.8311234652009989
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "blind_VST": 18.187797791849373,
+      "row_z": 1.2660815396279
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "blind_VST": 17.565140007909076,
+      "row_z": 0.5603999805099243
+    }
+  ],
+  "expression": [
+    {
+      "gene": "SIRT3",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "raw_count": 609,
+      "library_total": 50746010,
+      "CPM": 12.000943522456248,
+      "log2_CPM1": 3.700544423200585
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "raw_count": 597,
+      "library_total": 45256681,
+      "CPM": 13.191422499586304,
+      "log2_CPM1": 3.826947302343683
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "raw_count": 751,
+      "library_total": 55035651,
+      "CPM": 13.645700311603472,
+      "log2_CPM1": 3.8724052749207205
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "raw_count": 329,
+      "library_total": 51453731,
+      "CPM": 6.394094142560818,
+      "log2_CPM1": 2.8863734122215305
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "raw_count": 331,
+      "library_total": 50816422,
+      "CPM": 6.513642381197164,
+      "log2_CPM1": 2.9095124512004205
+    },
+    {
+      "gene": "SIRT3",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "raw_count": 299,
+      "library_total": 48461401,
+      "CPM": 6.16985877069464,
+      "log2_CPM1": 2.841944701517813
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "raw_count": 533,
+      "library_total": 50746010,
+      "CPM": 10.503288829998654,
+      "log2_CPM1": 3.5239744865257454
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "raw_count": 428,
+      "library_total": 45256681,
+      "CPM": 9.457167219133899,
+      "log2_CPM1": 3.3864201823797733
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "raw_count": 574,
+      "library_total": 55035651,
+      "CPM": 10.429603167590404,
+      "log2_CPM1": 3.5147034093681935
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "raw_count": 493,
+      "library_total": 51453731,
+      "CPM": 9.581423745539462,
+      "log2_CPM1": 3.4034618520592166
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "raw_count": 490,
+      "library_total": 50816422,
+      "CPM": 9.642552165518461,
+      "log2_CPM1": 3.411772256536261
+    },
+    {
+      "gene": "SIRT6",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "raw_count": 355,
+      "library_total": 48461401,
+      "CPM": 7.325417604001998,
+      "log2_CPM1": 3.057522639764965
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "raw_count": 516,
+      "library_total": 50746010,
+      "CPM": 10.168287122475245,
+      "log2_CPM1": 3.4813360318812374
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "raw_count": 498,
+      "library_total": 45256681,
+      "CPM": 11.003900175534303,
+      "log2_CPM1": 3.5854313215303
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "raw_count": 586,
+      "library_total": 55035651,
+      "CPM": 10.647643651930274,
+      "log2_CPM1": 3.541966218392279
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "raw_count": 453,
+      "library_total": 51453731,
+      "CPM": 8.804026281398329,
+      "log2_CPM1": 3.2933743516050193
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "raw_count": 442,
+      "library_total": 50816422,
+      "CPM": 8.69797562685543,
+      "log2_CPM1": 3.2776836279290262
+    },
+    {
+      "gene": "SIRT7",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "raw_count": 348,
+      "library_total": 48461401,
+      "CPM": 7.180972749838578,
+      "log2_CPM1": 3.0322723954813338
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "raw_count": 21036,
+      "library_total": 50746010,
+      "CPM": 414.5350540860257,
+      "log2_CPM1": 8.698826376091398
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "raw_count": 16024,
+      "library_total": 45256681,
+      "CPM": 354.069269905144,
+      "log2_CPM1": 8.471956694955102
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "raw_count": 24838,
+      "library_total": 55035651,
+      "CPM": 451.30746250280566,
+      "log2_CPM1": 8.821159988589454
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "raw_count": 279962,
+      "library_total": 51453731,
+      "CPM": 5441.043721396996,
+      "log2_CPM1": 12.409932831912899
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "raw_count": 310552,
+      "library_total": 50816422,
+      "CPM": 6111.2527757267135,
+      "log2_CPM1": 12.577488492752133
+    },
+    {
+      "gene": "ACTA2",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "raw_count": 252672,
+      "library_total": 48461401,
+      "CPM": 5213.881455882796,
+      "log2_CPM1": 12.348418742593353
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "Control_rep1",
+      "label": "C1",
+      "group": "control",
+      "raw_count": 83120,
+      "library_total": 50746010,
+      "CPM": 1637.9612899615163,
+      "log2_CPM1": 10.678566065005462
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "Control_rep2",
+      "label": "C2",
+      "group": "control",
+      "raw_count": 84385,
+      "library_total": 45256681,
+      "CPM": 1864.586578940687,
+      "log2_CPM1": 10.865413599579558
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "Control_rep3",
+      "label": "C3",
+      "group": "control",
+      "raw_count": 88797,
+      "library_total": 55035651,
+      "CPM": 1613.4450739939462,
+      "log2_CPM1": 10.656822643653934
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "TGF_rep1",
+      "label": "T1",
+      "group": "tgf",
+      "raw_count": 223947,
+      "library_total": 51453731,
+      "CPM": 4352.395747550358,
+      "log2_CPM1": 12.08792545964125
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "TGF_rep2",
+      "label": "T2",
+      "group": "tgf",
+      "raw_count": 272754,
+      "library_total": 50816422,
+      "CPM": 5367.4381088853515,
+      "log2_CPM1": 12.3902866968345
+    },
+    {
+      "gene": "COL1A1",
+      "sample": "TGF_rep3",
+      "label": "T3",
+      "group": "tgf",
+      "raw_count": 186809,
+      "library_total": 48461401,
+      "CPM": 3854.7998230591807,
+      "log2_CPM1": 11.912814439503773
+    }
+  ],
+  "actual_fit_type": "parametric",
+  "versions": {
+    "pydeseq2": "0.5.4",
+    "numpy": "2.3.5",
+    "pandas": "3.1.1",
+    "scipy": "1.18.1",
+    "scikit-learn": "1.8.0",
+    "anndata": "0.13.4"
+  },
+  "limitations": [
+    "Exploratory analysis of six library labels, 3 per group; biological independence, donor origin and pairing not established",
+    "Original human MRC-5 metadata also contains inconsistent mouse strain/age fields; source discrepancy retained",
+    "No batch adjustment: metadata insufficient to establish batch",
+    "These are observed transcriptomes, not predicted virtual-cell results",
+    "No inference of protein abundance, causal SIRT effects or clinical performance",
+    "PCA separation is descriptive and does not constitute classifier validation"
+  ],
+  "is_virtual_cell_prediction": false,
+  "biologically_validated_M1": false,
+  "sources": [
+    {
+      "name": "GEO GSE97829",
+      "url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829"
+    },
+    {
+      "name": "PyDESeq2 documentation",
+      "url": "https://pydeseq2.readthedocs.io/en/stable/auto_examples/plot_minimal_pydeseq2_pipeline.html"
+    },
+    {
+      "name": "DESeq2 official vignette",
+      "url": "https://bioconductor.org/packages/release/bioc/vignettes/DESeq2/inst/doc/DESeq2.html"
+    }
+  ]
+}

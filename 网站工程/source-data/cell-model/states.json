@@ -1,0 +1,178 @@
+[
+  {
+    "variable_id": "L_input",
+    "name_zh": "外加TGFβ刺激",
+    "role": "input",
+    "compartment": "培养环境",
+    "unit": "ng/mL",
+    "phase": "M1输入",
+    "source_ids": "D01",
+    "current_status": "已有10 ng/mL一次终点；持续恒定为工作假设",
+    "needed_data": "培养液游离活性TGFβ随时间测量；培养条件"
+  },
+  {
+    "variable_id": "R_active",
+    "name_zh": "有效受体激活比例",
+    "role": "dynamic",
+    "compartment": "细胞膜/信号入口",
+    "unit": "0—1，模型归一化",
+    "phase": "M1核心",
+    "source_ids": "P01",
+    "current_status": "未测；用有效激活近似，不含受体循环细节",
+    "needed_data": "受体结合/占有或等效上游响应数据"
+  },
+  {
+    "variable_id": "S_active",
+    "name_zh": "有效SMAD信号活性",
+    "role": "dynamic",
+    "compartment": "胞质—细胞核的合并变量",
+    "unit": "0—1，模型归一化",
+    "phase": "M1核心",
+    "source_ids": "P01",
+    "current_status": "未测；不能用SMAD3 mRNA代替",
+    "needed_data": "p-SMAD2/3及对应总蛋白时间序列，必要时核转位"
+  },
+  {
+    "variable_id": "M_ACTA2",
+    "name_zh": "ACTA2 mRNA",
+    "role": "dynamic",
+    "compartment": "转录读出",
+    "unit": "相对自身初始状态；1为设定基线",
+    "phase": "M1核心",
+    "source_ids": "D01",
+    "current_status": "只有24 h组间RNA终点；未测真实0 h",
+    "needed_data": "匹配对照的多个时间点，明确RNA检测单位"
+  },
+  {
+    "variable_id": "M_COL1A1",
+    "name_zh": "COL1A1 mRNA",
+    "role": "dynamic",
+    "compartment": "转录读出",
+    "unit": "相对自身初始状态；1为设定基线",
+    "phase": "M1核心",
+    "source_ids": "D01",
+    "current_status": "只有24 h组间RNA终点；未测真实0 h",
+    "needed_data": "同上；独立剂量/时间验证"
+  },
+  {
+    "variable_id": "M_SIRT3",
+    "name_zh": "SIRT3 mRNA",
+    "role": "observed_only",
+    "compartment": "研究指标",
+    "unit": "log2(CPM+1)，D01观测层",
+    "phase": "观察/暂不驱动方程",
+    "source_ids": "D01;P02",
+    "current_status": "RNA已测；蛋白及酶活未知",
+    "needed_data": "MRC-5基因干预、蛋白及相关底物读出"
+  },
+  {
+    "variable_id": "M_SIRT6",
+    "name_zh": "SIRT6 mRNA",
+    "role": "observed_only",
+    "compartment": "研究指标",
+    "unit": "log2(CPM+1)，D01观测层",
+    "phase": "观察/暂不驱动方程",
+    "source_ids": "D01;D02;P03",
+    "current_status": "RNA已测；背景间方向不固定",
+    "needed_data": "MRC-5干预/恢复及相关信号验证"
+  },
+  {
+    "variable_id": "M_SIRT7",
+    "name_zh": "SIRT7 mRNA",
+    "role": "observed_only",
+    "compartment": "研究指标",
+    "unit": "log2(CPM+1)，D01观测层",
+    "phase": "观察/暂不驱动方程",
+    "source_ids": "D01;P04",
+    "current_status": "RNA已测；不能当作蛋白活性",
+    "needed_data": "MRC-5干预及总SMAD3/磷酸化分开测量"
+  },
+  {
+    "variable_id": "P_SIRT3",
+    "name_zh": "SIRT3蛋白/活性",
+    "role": "deferred",
+    "compartment": "线粒体相关",
+    "unit": "待按测量方式定义",
+    "phase": "SIRT拓展",
+    "source_ids": "P02",
+    "current_status": "缺少目标细胞参数",
+    "needed_data": "蛋白、活性与OGG1/mtDNA相关联合数据"
+  },
+  {
+    "variable_id": "P_SIRT6",
+    "name_zh": "SIRT6蛋白/活性",
+    "role": "deferred",
+    "compartment": "细胞核相关",
+    "unit": "待按测量方式定义",
+    "phase": "SIRT拓展",
+    "source_ids": "P03",
+    "current_status": "HFL1先验不等于MRC-5参数",
+    "needed_data": "蛋白、底物乙酰化或酶活；靶基因干预"
+  },
+  {
+    "variable_id": "P_SIRT7",
+    "name_zh": "SIRT7蛋白/活性",
+    "role": "deferred",
+    "compartment": "细胞核/核仁相关",
+    "unit": "待按测量方式定义",
+    "phase": "SIRT拓展",
+    "source_ids": "P04",
+    "current_status": "原代证据待在目标细胞验证",
+    "needed_data": "蛋白、总SMAD3及干预效应"
+  },
+  {
+    "variable_id": "P_ACTA2",
+    "name_zh": "α-SMA蛋白",
+    "role": "deferred",
+    "compartment": "表型相关蛋白",
+    "unit": "WB相对量或定量蛋白单位，待定义",
+    "phase": "蛋白层拓展",
+    "source_ids": "P01;P02;P04",
+    "current_status": "RNA不是蛋白；没有翻译和降解率",
+    "needed_data": "成对mRNA/WB时间序列及内参稳定性"
+  },
+  {
+    "variable_id": "P_COL1",
+    "name_zh": "胶原I相关蛋白",
+    "role": "deferred",
+    "compartment": "胞内/分泌，需分层",
+    "unit": "待区分前胶原与成熟胶原及测量单位",
+    "phase": "蛋白层拓展",
+    "source_ids": "P02;P04",
+    "current_status": "COL1A1转录本不等同于成熟胶原I",
+    "needed_data": "前胶原/分泌蛋白与链组成相关测量"
+  },
+  {
+    "variable_id": "ECM_collagen",
+    "name_zh": "胞外胶原沉积",
+    "role": "deferred",
+    "compartment": "胞外基质",
+    "unit": "按染色/质量/面积明确单位",
+    "phase": "表型拓展",
+    "source_ids": "P01",
+    "current_status": "不由单个COL1A1 RNA值直接推断",
+    "needed_data": "沉积、降解及存活细胞数/面积归一化"
+  },
+  {
+    "variable_id": "OGG1_mtDNA",
+    "name_zh": "OGG1与mtDNA损伤分支",
+    "role": "deferred",
+    "compartment": "线粒体相关",
+    "unit": "待拆分为可测变量",
+    "phase": "SIRT3机制拓展",
+    "source_ids": "P02",
+    "current_status": "非MRC-5先验；不先合成任意损伤分数",
+    "needed_data": "OGG1蛋白、损伤测量和机制干预"
+  },
+  {
+    "variable_id": "culture_context",
+    "name_zh": "培养背景记录",
+    "role": "context",
+    "compartment": "培养环境",
+    "unit": "传代、血清、密度、基质等原始单位",
+    "phase": "所有阶段",
+    "source_ids": "D01;D02;P01",
+    "current_status": "关键条件未完整量化；未建力学反馈",
+    "needed_data": "保留批次、传代、血清、密度、基质、供者及实验日期"
+  }
+]

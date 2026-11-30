@@ -1,0 +1,50 @@
+# ---- 依赖与构建产物 ----
+node_modules/
+.output/
+build/
+.cache/
+.vite/
+
+# 注意：网站工程/dist/ 是可编辑网站源码，不要忽略。
+
+# ---- 环境变量与密钥 ----
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# ---- 日志与临时文件 ----
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+tmp/
+temp/
+~$*
+
+# ---- 编辑器与操作系统 ----
+.DS_Store
+Thumbs.db
+desktop.ini
+.idea/
+.vscode/
+*.swp
+
+# ---- Python（AI / 数据分析侧）----
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# ---- 数据与实验产物 ----
+data/raw/
+outputs/
+*.h5ad
+*.rds
+*.loom

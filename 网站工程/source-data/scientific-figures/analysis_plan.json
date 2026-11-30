@@ -1,0 +1,51 @@
+{
+  "analysis_id": "GSE97829_exploratory_transcriptome_v1",
+  "frozen_utc": "2026-11-28T14:47:02.924776+00:00",
+  "source_url": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE97829",
+  "input_sha256": "44a7223824ab2a991f140bd7b7421093d0fde44eb2779be1ac3c3d32be3b53d8",
+  "cell": "MRC-5",
+  "dose_ng_ml": 10,
+  "time_h": 24,
+  "condition_groups": {
+    "control": [
+      "Control_rep1",
+      "Control_rep2",
+      "Control_rep3"
+    ],
+    "tgf": [
+      "TGF_rep1",
+      "TGF_rep2",
+      "TGF_rep3"
+    ]
+  },
+  "count_filter": "raw count >=10 in at least 3 of 6 libraries; no outcome-based filtering",
+  "design": "~ condition; contrast tgf vs control; no assumed pairing",
+  "engine": "PyDESeq2 0.5.4",
+  "fit_type": "parametric with documented library fallback",
+  "size_factors": "median-of-ratios",
+  "test": "Wald, null log2FC=0; unshrunken log2FC",
+  "multiple_testing": "Benjamini-Hochberg with PyDESeq2 independent filtering alpha=0.05 and Cook filtering",
+  "display_thresholds": {
+    "padj": 0.05,
+    "absolute_log2FC": 1
+  },
+  "threshold_note": "display categories use padj <0.05 and |unshrunken log2FC|>=1; not a test of effect exceeding 1",
+  "PCA": "blind VST use_design=False; top 500 variance genes without group selection; center genes, no feature z-scaling; PCA of 6 sample rows",
+  "PCA_sign_convention": "each component loading of largest absolute magnitude made positive; scores flipped identically",
+  "heatmap": "five prespecified genes, blind VST row z-score across all 6 libraries, sample SD ddof=1",
+  "genes_of_interest": [
+    "SIRT3",
+    "SIRT6",
+    "SIRT7",
+    "ACTA2",
+    "COL1A1"
+  ],
+  "limitations": [
+    "Exploratory analysis of six library labels, 3 per group; biological independence, donor origin and pairing not established",
+    "Original human MRC-5 metadata also contains inconsistent mouse strain/age fields; source discrepancy retained",
+    "No batch adjustment: metadata insufficient to establish batch",
+    "These are observed transcriptomes, not predicted virtual-cell results",
+    "No inference of protein abundance, causal SIRT effects or clinical performance",
+    "PCA separation is descriptive and does not constitute classifier validation"
+  ]
+}
