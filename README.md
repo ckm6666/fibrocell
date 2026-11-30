@@ -44,7 +44,9 @@ python -m http.server 8000 --directory dist
 
 浏览器打开 <http://localhost:8000>。最后一个命令是持续运行的本地静态服务器，结束时按 Ctrl+C。
 
-> 工程记录的原检查环境为 Python 3.12.14、Node.js 24.22.3、npm 11.19.1；本机版本差异与基线结果记录在 [docs/02](docs/02-现有原型与软件工程任务.md)。
+> 工程记录的原检查环境为 Python 3.12.14、Node.js 24.22.3、npm 11.19.1；本机版本差异与基线结果记录在 [docs/02](docs/02-现有原型与软件工程任务.md) 和 [docs/03](docs/03-运行基线-2026-11-30.md)。
+>
+> Windows 构建脚本的 UTF-8/LF 兼容已修复；原生 `npm run build` + `npm run check` 现为 10/10 通过（基线见 [docs/03](docs/03-运行基线-2026-11-30.md)）。
 
 ## 归档校验
 
@@ -56,12 +58,13 @@ python -X utf8 -I verify_backup.py
 
 当前校验结果：**196 个清单条目（194 个网站工程文件 + 2 个根目录文件）、42,411,989 字节，SHA256 全部匹配**。Windows 默认 GBK 下直接运行会报 `UnicodeDecodeError`，需要加 `-X utf8`。
 
-> 开始修改源码后，文件哈希会变化，`verify_backup.py` 只用于确认初始归档未被篡改，不用于日常开发检查；日常检查请用 `npm run check`。
+> 开始修改源码后，文件哈希会变化，`verify_backup.py` 只用于确认初始归档未被篡改，不用于日常开发检查；日常检查请用 `npm run check`。初始快照对应提交 `5f000a6`；当前 HEAD 已包含构建兼容修复，因此 `verify_backup.py` 不再匹配当前工作区。
 
 ## 文档
 
 - [01 · 项目概览](docs/01-项目概览.md)
 - [02 · 现有工程与软件工程任务](docs/02-现有原型与软件工程任务.md)
+- [03 · 运行基线（2026-11-30）](docs/03-运行基线-2026-11-30.md)
 - [软件工程交接](网站工程/docs/HANDOFF.md)
 - [模型能力与验证状态](网站工程/docs/MODEL_STATUS.md)
 - [版本历史](网站工程/docs/HISTORY.md)
@@ -86,7 +89,7 @@ python -X utf8 -I verify_backup.py
 
 ## 下一步
 
-1. 跑通 `npm run build` / `npm run check` 与本地静态服务器，记录基线；
+1. 做一次真实浏览器验收（页面加载、三维渲染、点击、手机布局；基线见 [docs/03](docs/03-运行基线-2026-11-30.md)）；
 2. 梳理培养历史、培养因子、营养撤除三个模块的调用关系；
 3. 定义统一结果接口与实验 I/O 草案；
 4. 选择一个模块完成“运行 / 暂停 / 保存 / 恢复 / 导出”最小闭环。

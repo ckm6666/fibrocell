@@ -20,13 +20,13 @@ for directory in ['assets','figures','downloads']:
   if directory=='downloads' and f.suffix=='.zip':
    dest=OUT/f.relative_to(SOURCE);dest.parent.mkdir(parents=True,exist_ok=True);shutil.copy2(f,dest);dest.chmod(0o644);continue
   register(f)
-page=(SOURCE/'index.html').read_text();styles=[]
+page=(SOURCE/'index.html').read_text(encoding='utf-8');styles=[]
 def css(m):
- path=m[1].split('?')[0];styles.append(path);return '<style data-source="'+html.escape(path)+'">\n'+(SOURCE/path).read_text()+'\n</style>'
+ path=m[1].split('?')[0];styles.append(path);return '<style data-source="'+html.escape(path)+'">\n'+(SOURCE/path).read_text(encoding='utf-8')+'\n</style>'
 page=re.sub(r'<link\s+rel="stylesheet"\s+href="([^"]+)"\s*>',css,page)
 scripts=[]
 def script(m):
- rel=m[1].split('?')[0];code=(SOURCE/rel).read_text();scripts.append((rel,code));return ''
+ rel=m[1].split('?')[0];code=(SOURCE/rel).read_text(encoding='utf-8');scripts.append((rel,code));return ''
 page=re.sub(r'<script\s+defer\s+src="([^"]+)"></script>',script,page)
 assert scripts and scripts[0][0]=='assets/asset-runtime.js'
 # Static fallback images can display even before any JavaScript runs. Reuse their
@@ -55,16 +55,16 @@ page=page.replace('</body>',payload+'\n'+'\n'.join(ordered)+'\n</body>')
 assert not re.search(r'<script\b[^>]*\bsrc=',page,re.I)
 assert not re.search(r'<link\b[^>]*rel="stylesheet"',page,re.I)
 assert not re.search(r'<img\b[^>]*\bsrc="(?!data:)',page.split('<script type="application/json" id="fibro-resource-payload">')[0],re.I)
-(OUT/'index.html').write_text(page);(OUT/'index.html').chmod(0o644)
+(OUT/'index.html').write_text(page,encoding='utf-8',newline='\n');(OUT/'index.html').chmod(0o644)
 shutil.copy2(SOURCE/'assets/vendor/THREE-LICENSE.txt',OUT/'THIRD_PARTY_LICENSES.txt');(OUT/'THIRD_PARTY_LICENSES.txt').chmod(0o644)
 # The historical standalone illustration remains in source/download archives; it is not a display dependency.
 for directory in [OUT,*[f for f in OUT.rglob('*') if f.is_dir()]]:directory.chmod(0o755)
 # Each inline program must remain valid independently, preserving the original
 # classic-script scope and the load order formerly guaranteed by defer.
 for rel,code in scripts:
- result=subprocess.run(['node','--check'],input=code,text=True,capture_output=True)
+ result=subprocess.run(['node','--check'],input=code,text=True,encoding='utf-8',capture_output=True)
  assert result.returncode==0,(rel,result.stderr)
 release={'delivery':'self_contained_entry','origin':ORIGIN,'static_directory':'.output/public','critical_network_dependencies':0,'embedded_files':len(resources),'inline_programs':[x[0] for x in scripts],'inline_stylesheets':styles,'static_inline_images':image_index,'embedded_file_integrity':manifest,'index_bytes':(OUT/'index.html').stat().st_size,'index_sha256':hashlib.sha256((OUT/'index.html').read_bytes()).hexdigest(),'separate_large_downloads':[f.name for f in (OUT/'downloads').iterdir() if f.is_file()]}
 assert release['index_bytes']<25_000_000
-r=ROOT/'source-data/release';r.mkdir(exist_ok=True);(r/'delivery.json').write_text(json.dumps(release,ensure_ascii=False,indent=2)+'\n')
+r=ROOT/'source-data/release';r.mkdir(exist_ok=True);(r/'delivery.json').write_text(json.dumps(release,ensure_ascii=False,indent=2)+'\n',encoding='utf-8',newline='\n')
 print(json.dumps({k:release[k] for k in ['delivery','critical_network_dependencies','embedded_files','inline_programs','index_bytes']},ensure_ascii=False))
