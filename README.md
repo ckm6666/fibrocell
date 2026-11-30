@@ -56,7 +56,7 @@ python -m http.server 8000 --directory dist
 python -X utf8 -I verify_backup.py
 ```
 
-当前校验结果：**196 个清单条目（194 个网站工程文件 + 2 个根目录文件）、42,411,989 字节，SHA256 全部匹配**。Windows 默认 GBK 下直接运行会报 `UnicodeDecodeError`，需要加 `-X utf8`。
+初始快照（提交 `5f000a6`）校验结果：**196 个清单条目（194 个网站工程文件 + 2 个根目录文件）、42,411,989 字节，SHA256 全部匹配**。Windows 默认 GBK 下直接运行会报 `UnicodeDecodeError`，需要加 `-X utf8`。
 
 > 开始修改源码后，文件哈希会变化，`verify_backup.py` 只用于确认初始归档未被篡改，不用于日常开发检查；日常检查请用 `npm run check`。初始快照对应提交 `5f000a6`；当前 HEAD 已包含构建兼容修复，因此 `verify_backup.py` 不再匹配当前工作区。
 
