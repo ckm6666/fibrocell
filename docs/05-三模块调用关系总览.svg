@@ -1,0 +1,147 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="880" viewBox="0 0 1200 880" role="img" aria-labelledby="title desc">
+  <title id="title">纤胞智演三模块调用关系总览</title>
+  <desc id="desc">三条横向管道：培养历史、培养因子、营养撤除与凋亡。每条都从输入流到工作台、引擎和输出，差别主要在引擎。</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/>
+    </marker>
+  </defs>
+
+  <rect width="1200" height="880" fill="#f7fafc"/>
+
+  <g font-family="'Microsoft YaHei','Noto Sans CJK SC','PingFang SC',sans-serif">
+    <text x="36" y="46" font-size="28" font-weight="700" fill="#102a43">纤胞智演 · 三模块调用关系总览</text>
+    <text x="36" y="74" font-size="15" fill="#486581">三条管道结构相同：输入 → 工作台 → 引擎 → 输出。差别在引擎做什么、支持哪些状态。</text>
+
+    <rect x="36" y="96" width="1128" height="54" rx="12" fill="#e8f1f8" stroke="#bcccdc"/>
+    <text x="52" y="118" font-size="15" font-weight="700" fill="#102a43">同一个 page-culture 页面</text>
+    <text x="52" y="138" font-size="13" fill="#486581">app.js 在加载时 mount 三个工作台；route() 只切换页面可见性。</text>
+    <text x="1148" y="127" font-size="12" fill="#627d98" text-anchor="end">没有共享的实验对象</text>
+
+    <!-- 通道 1：培养历史 -->
+    <rect x="36" y="170" width="1128" height="190" rx="14" fill="#ecfeff" stroke="#bae6fd"/>
+    <rect x="48" y="192" width="100" height="146" rx="10" fill="#0e7490"/>
+    <text x="98" y="240" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">培养历史</text>
+    <text x="98" y="262" font-size="11" fill="#cffafe" text-anchor="middle">32 PDL 点</text>
+    <text x="98" y="322" font-size="10" fill="#cffafe" text-anchor="middle" font-family="Consolas,'Courier New',monospace">growth.json</text>
+
+    <rect x="166" y="192" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="182" y="218" font-size="15" font-weight="700" fill="#0e7490">输入</text>
+    <text x="182" y="246" font-size="13" fill="#334e68">培养基 / 温度 / FBS</text>
+    <text x="182" y="268" font-size="13" fill="#334e68">CO₂ / O₂ / pH</text>
+    <text x="182" y="290" font-size="13" fill="#334e68">时间 0–139 天</text>
+    <text x="182" y="312" font-size="13" fill="#334e68">播放 / 重置 / 导出</text>
+
+    <rect x="416" y="192" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="432" y="218" font-size="15" font-weight="700" fill="#0e7490">工作台</text>
+    <text x="432" y="238" font-size="11" fill="#0e7490" font-family="Consolas,'Courier New',monospace">FibroCultureUI.mount()</text>
+    <text x="432" y="260" font-size="13" fill="#334e68">收集 7 个字段</text>
+    <text x="432" y="282" font-size="13" fill="#334e68">播放 / 暂停</text>
+    <text x="432" y="304" font-size="13" fill="#334e68">记录 events</text>
+    <text x="432" y="326" font-size="13" fill="#334e68">导出 JSON</text>
+
+    <rect x="666" y="192" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="682" y="218" font-size="15" font-weight="700" fill="#0e7490">引擎</text>
+    <text x="682" y="238" font-size="11" fill="#0e7490" font-family="Consolas,'Courier New',monospace">evaluate()</text>
+    <text x="682" y="260" font-size="13" fill="#334e68">条件 / 时间校验</text>
+    <text x="682" y="282" font-size="13" fill="#334e68">精确点 → observed</text>
+    <text x="682" y="304" font-size="13" fill="#334e68">区间内 → PCHIP</text>
+    <text x="682" y="326" font-size="13" fill="#334e68">越界 → unsupported</text>
+
+    <rect x="916" y="192" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="932" y="218" font-size="15" font-weight="700" fill="#0e7490">输出</text>
+    <text x="932" y="246" font-size="13" fill="#334e68">PDL（累积倍增）</text>
+    <text x="932" y="268" font-size="13" fill="#334e68">PDL / 天</text>
+    <text x="932" y="290" font-size="13" fill="#334e68">SVG 曲线</text>
+    <text x="932" y="312" font-size="13" fill="#334e68">回放 JSON</text>
+
+    <line x1="398" y1="265" x2="414" y2="265" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="648" y1="265" x2="664" y2="265" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="898" y1="265" x2="914" y2="265" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- 通道 2：培养因子 -->
+    <rect x="36" y="380" width="1128" height="190" rx="14" fill="#faf5ff" stroke="#e9d5ff"/>
+    <rect x="48" y="402" width="100" height="146" rx="10" fill="#6d28d9"/>
+    <text x="98" y="450" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">培养因子</text>
+    <text x="98" y="472" font-size="11" fill="#ede9fe" text-anchor="middle">46 行 / 41 配方</text>
+    <text x="98" y="532" font-size="10" fill="#ede9fe" text-anchor="middle" font-family="Consolas,'Courier New',monospace">nutrient.json</text>
+
+    <rect x="166" y="402" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="182" y="428" font-size="15" font-weight="700" fill="#6d28d9">输入</text>
+    <text x="182" y="456" font-size="13" fill="#334e68">5 个因子</text>
+    <text x="182" y="478" font-size="13" fill="#334e68">EGF / IGF / ITS / PDGF</text>
+    <text x="182" y="500" font-size="13" fill="#334e68">48 h 终点</text>
+    <text x="182" y="522" font-size="13" fill="#334e68">none / tgf</text>
+
+    <rect x="416" y="402" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="432" y="428" font-size="15" font-weight="700" fill="#6d28d9">工作台</text>
+    <text x="432" y="448" font-size="11" fill="#6d28d9" font-family="Consolas,'Courier New',monospace">FibroNutrientUI.mount()</text>
+    <text x="432" y="470" font-size="13" fill="#334e68">收集输入</text>
+    <text x="432" y="492" font-size="13" fill="#334e68">输入变化 → 清空</text>
+    <text x="432" y="514" font-size="13" fill="#334e68">导出 JSON</text>
+
+    <rect x="666" y="402" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="682" y="428" font-size="15" font-weight="700" fill="#6d28d9">引擎</text>
+    <text x="682" y="448" font-size="11" fill="#6d28d9" font-family="Consolas,'Courier New',monospace">evaluate()</text>
+    <text x="682" y="470" font-size="13" fill="#334e68">时间 / 背景 / 范围校验</text>
+    <text x="682" y="492" font-size="13" fill="#334e68">21 个二次项系数</text>
+    <text x="682" y="514" font-size="13" fill="#334e68">原表 → source_observed</text>
+    <text x="682" y="536" font-size="13" fill="#334e68">范围内 → 数学近似</text>
+
+    <rect x="916" y="402" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="932" y="428" font-size="15" font-weight="700" fill="#6d28d9">输出</text>
+    <text x="932" y="456" font-size="13" fill="#334e68">WST-8 相关读数</text>
+    <text x="932" y="478" font-size="13" fill="#334e68">训练 R² / 留出 MAE</text>
+    <text x="932" y="500" font-size="13" fill="#334e68">原表均值 / run</text>
+    <text x="932" y="522" font-size="13" fill="#334e68">JSON（非存活率）</text>
+
+    <line x1="398" y1="475" x2="414" y2="475" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="648" y1="475" x2="664" y2="475" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="898" y1="475" x2="914" y2="475" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <!-- 通道 3：营养撤除与凋亡 -->
+    <rect x="36" y="590" width="1128" height="190" rx="14" fill="#fffbeb" stroke="#fde68a"/>
+    <rect x="48" y="612" width="100" height="146" rx="10" fill="#b45309"/>
+    <text x="98" y="660" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">营养撤除</text>
+    <text x="98" y="682" font-size="18" font-weight="700" fill="#ffffff" text-anchor="middle">与凋亡</text>
+    <text x="98" y="704" font-size="11" fill="#fef3c7" text-anchor="middle">306 条观测</text>
+    <text x="98" y="742" font-size="10" fill="#fef3c7" text-anchor="middle" font-family="Consolas,'Courier New',monospace">assay.json</text>
+
+    <rect x="166" y="612" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="182" y="638" font-size="15" font-weight="700" fill="#b45309">输入</text>
+    <text x="182" y="666" font-size="13" fill="#334e68">背景 MYC / VEC</text>
+    <text x="182" y="688" font-size="13" fill="#334e68">GLN− / ALL / DMEM</text>
+    <text x="182" y="710" font-size="13" fill="#334e68">17 个时点（0–48 h）</text>
+    <text x="182" y="732" font-size="13" fill="#334e68">播放 / 导出</text>
+
+    <rect x="416" y="612" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="432" y="638" font-size="15" font-weight="700" fill="#b45309">工作台</text>
+    <text x="432" y="658" font-size="11" fill="#b45309" font-family="Consolas,'Courier New',monospace">FibroApoptosisUI.mount()</text>
+    <text x="432" y="680" font-size="13" fill="#334e68">播放 / 暂停</text>
+    <text x="432" y="702" font-size="13" fill="#334e68">当前时点结果</text>
+    <text x="432" y="724" font-size="13" fill="#334e68">导出 JSON</text>
+
+    <rect x="666" y="612" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="682" y="638" font-size="15" font-weight="700" fill="#b45309">引擎</text>
+    <text x="682" y="658" font-size="11" fill="#b45309" font-family="Consolas,'Courier New',monospace">query()</text>
+    <text x="682" y="680" font-size="13" fill="#334e68">仅查 17 个原观测时点</text>
+    <text x="682" y="702" font-size="13" fill="#334e68">不插值、不外推</text>
+    <text x="682" y="724" font-size="13" fill="#334e68">命中 → source_observed</text>
+    <text x="682" y="746" font-size="13" fill="#334e68">越界 → unsupported</text>
+
+    <rect x="916" y="612" width="230" height="146" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="932" y="638" font-size="15" font-weight="700" fill="#b45309">输出</text>
+    <text x="932" y="666" font-size="13" fill="#334e68">均值 ± SD</text>
+    <text x="932" y="688" font-size="13" fill="#334e68">SVG 均值曲线</text>
+    <text x="932" y="710" font-size="13" fill="#334e68">6 条件对比</text>
+    <text x="932" y="732" font-size="13" fill="#334e68">JSON</text>
+
+    <line x1="398" y1="685" x2="414" y2="685" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="648" y1="685" x2="664" y2="685" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+    <line x1="898" y1="685" x2="914" y2="685" stroke="#64748b" stroke-width="2" marker-end="url(#arrow)"/>
+
+    <rect x="36" y="806" width="1128" height="48" rx="10" fill="#ffffff" stroke="#cbd5e1"/>
+    <text x="52" y="826" font-size="13" fill="#334e68">共同点：三个工作台各自实现 esc / Blob 下载，不使用 core.js；没有共享的 ExperimentSpec / Result。</text>
+    <text x="52" y="844" font-size="12" fill="#627d98">隐式耦合：培养历史读取 rna-data.js，改写来源目录 C11。</text>
+  </g>
+</svg>
